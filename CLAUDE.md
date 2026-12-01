@@ -16,7 +16,7 @@ Besitzer: Mehran (Fotograf, Video-Creator, Schriftsteller). Antworte auf Deutsch
 
 ## Arbeitsweise
 - Änderungen auf einem eigenen Branch, dann Pull Request; nie ungefragt auf main.
-- Nach jeder Änderung an reisen.json: python3 .github/check_reisen.py ausführen.
+- Nach jeder Änderung an reisen.json: python3 .github/check_reisen.py ausführen, danach python3 .github/noscript_bauen.py (aktualisiert die Reiseliste für Google und Browser ohne JavaScript).
 - Neue Reisen: Land per Ländercode (cc), Titel (t), Datum (d, z. B. 05.2027), Link (u). Orte als [Name, Breite, Länge, optionaler Video-Link].
 - SEO beachten: Titel, Beschreibung, Open Graph, sitemap.xml aktuell halten.
 - Keine Passwörter, Zugangsdaten oder Tokens in Dateien schreiben.
