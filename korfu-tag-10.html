@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korfu · Tag 10 · Der Uhu, der aus Farbe geboren wurde · Mit Mehran unterwegs</title>
+<meta name="description" content="Die zehnte Nacht auf Korfu, erzählt von Molana: ein Vogel auf dem Finger, ein Uhu aus Farbe und Steine, die Fragen stellen. Auf Deutsch, Englisch und Persisch.">
+<link href="fonts/n/fonts.css" rel="stylesheet">
+<style>
+/* VOICE: ein Märchen, nachts erzählt – geheimnisvoll, warm, kostbar
+   IDEA: die aufgeschlagene Seite einer persischen Miniatur-Handschrift: Spitzbogen, Goldrand, Lapis-Nacht
+   PICTURE: Mondnacht am Ionischen Meer im Bogen, Mister Uhu mit leuchtenden Augen, bemalte Steine, Kerze und Ney, goldene Windspiralen (Molana)
+   COLOUR and TYPE: Lapislazuli #0d1b4c, Nachttürkis, Blattgold #d9a441, Granatrot als Akzent; Cinzel Decorative + Marcellus + Spectral + Vazirmatn/Lalezar
+   LAYOUT: Miniatur-Bild oben, Hörleiste mit Sprachen, ruhige Lesespalte, Wissen und Rätsel als Felder, Prüfnotizen am Ende */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f5eedf,#0a1233);--paper:light-dark(#fffaf0,#0f1a42);--ink:light-dark(#1d1f2a,#ede4d3);
+ --mute:light-dark(#5a5d6a,#aab0c6);--lapis:#0d1b4c;--gold:#d9a441;--gold2:#f3d27a;--garnet:#b3263e;--turq:#1f8a8a;
+ --rule:light-dark(#e3d5b9,#25336b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Spectral,Georgia,serif;overflow-x:clip}
+.hero{background:radial-gradient(120% 90% at 50% 0%,#1b2a6b 0%,#0d1b4c 55%,#070e2b 100%);color:#f6ecd8;padding:clamp(18px,3vw,36px) max(4vw,12px) clamp(18px,3vw,32px)}
+.hero .in{max-width:1100px;margin:0 auto}
+.mini{display:block;width:100%;height:auto}
+.mtitle{display:none;text-align:center}.mtitle p{margin:0}.fa-t{font:400 44px/1.2 Lalezar,Vazirmatn,sans-serif;color:var(--gold2)}.m1{font:400 18px Cinzel Decorative,Marcellus,serif;color:#f6ecd8}.m2{font:400 28px/1.15 Marcellus,serif;margin-top:6px!important;text-wrap:balance}.m3{font-size:14px;color:#d8ccb4;margin-top:8px!important}
+@media(max-width:700px){.mtitle{display:block;margin-top:14px}}
+.vcast{max-width:1100px;margin:22px auto 6px;padding:0 max(4vw,12px)}.vh{font:600 22px/1.3 Marcellus,serif;color:var(--lapis);margin:0 0 10px}[dir=rtl].vh{font-family:Vazirmatn,sans-serif}.vcast video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;border:2px solid var(--gold);background:#0b1430}
+.kicker{font:600 14px/1.4 Spectral,serif;color:var(--gold2);text-align:center;margin:14px 0 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);padding:12px max(5vw,16px)}
+.bar .in{max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.bar audio{flex:1 1 300px;height:44px}
+.langs{display:flex;gap:6px}
+.langs button{font:600 15px Spectral,serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--lapis);color:var(--gold2);border-color:var(--gold)}
+.langs button:focus-visible{outline:3px solid var(--garnet);outline-offset:2px}
+.note{font-size:14px;color:var(--mute);margin:0;flex-basis:100%}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.etitle{font:400 clamp(28px,4.4vw,44px)/1.12 Marcellus,serif;margin:0 0 .6em;text-wrap:balance;color:light-dark(var(--lapis),var(--gold2))}
+[lang=fa] .etitle,[lang=fa] h2,[lang=fa] h3{font-family:Lalezar,Vazirmatn,sans-serif;font-weight:400}
+[lang=fa]{font-family:Vazirmatn,sans-serif;line-height:2}
+.recap{font-style:italic;color:var(--mute);border-inline-start:3px solid var(--gold);padding-inline-start:16px}
+h2{font:400 clamp(24px,3vw,30px)/1.2 Marcellus,serif;margin:2.2em 0 .6em;color:light-dark(var(--lapis),var(--gold2))}
+h2::before{content:"✦ ";color:var(--gold)}
+h3{font:600 19px/1.3 Spectral,serif;margin:1.6em 0 .4em;color:light-dark(var(--garnet),#f08a9c)}
+blockquote{margin:1.6em 0;padding:18px 22px;background:light-dark(#ece3cf,#14215a);border:1px solid var(--gold);border-radius:4px}
+blockquote p{margin:.3em 0}
+.fa{font:600 22px/1.9 Vazirmatn,sans-serif;text-align:right;color:light-dark(var(--lapis),var(--gold2))}
+.shortv{margin:1.6em 0;max-width:300px}.shortv video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#0d1b4c;display:block;border:2px solid var(--gold)}
+.shortv figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.facts,.riddle,.review{margin:2.4em 0;padding:clamp(18px,3vw,30px);border-radius:6px}
+.facts{background:var(--lapis);color:#f1e8d8;border:1px solid var(--gold)}.facts h2{color:var(--gold2);margin-top:0}.facts h2::before{content:""}
+.facts li{margin:.5em 0}.facts strong{color:var(--gold2)}
+.riddle{background:light-dark(#f8e2e2,#3a1220);border:2px dashed var(--garnet)}.riddle h2{margin-top:0;color:var(--garnet)}
+.foot{font-size:15px;color:var(--mute);border-top:1px solid var(--rule);padding-top:14px;margin-top:2.4em}
+.review{background:var(--paper);border:1px solid var(--rule)}
+.review h2{margin-top:0}
+.review ol li,.review ul li{margin:.4em 0}
+.copy{font:600 14px Spectral,serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.box{background:light-dark(#f1e7d2,#0b1538);padding:12px 14px;border-radius:4px;margin:.4em 0}
+
+/* series list */
+.series{margin:0 0 2.2em}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
+.sh h2{margin:0;font-size:22px}.sh h2::before{content:""}.sh p{margin:0;color:var(--mute);font-size:14px}
+.nights{list-style:none;margin:0;padding:4px 2px 10px;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+.night{flex:none;scroll-snap-align:start;width:74px;padding:10px 6px;border-radius:10px;text-align:center;border:1px solid var(--rule);background:var(--paper);display:grid;gap:2px}
+.night .nn{font:400 17px/1.1 Marcellus,serif}.night .nd{font-size:13px;color:var(--mute)}.night .ns{font-size:12px;color:var(--mute)}
+.night.later{opacity:.55}
+.night.soon{border-style:dashed;border-color:var(--gold)}
+.night.now{background:var(--lapis);color:var(--gold2);border-color:var(--gold);box-shadow:0 0 0 3px light-dark(#f3d27a66,#d9a44155)}
+.night.now .nd,.night.now .ns{color:#f6ecd8}
+/* book */
+main{max-width:1080px}
+.etitle{max-width:760px}
+.book{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.toc{position:sticky;top:96px}
+.toch{font:600 13px Spectral,serif;color:var(--mute);margin:0 0 8px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.toc button{width:100%;display:flex;gap:10px;align-items:center;text-align:start;min-height:44px;padding:6px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--ink);font:15px/1.3 Spectral,serif;cursor:pointer}
+[lang=fa] .toc button{font-family:Vazirmatn,sans-serif}
+.toc .n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-content:center;border:1px solid var(--gold);font:600 13px Spectral,serif;color:light-dark(var(--lapis),var(--gold2))}
+.toc button:hover{background:light-dark(#efe4cd,#14215a)}
+.toc button[aria-current=true]{background:var(--lapis);color:var(--gold2);border-color:var(--gold)}
+.toc button[aria-current=true] .n{background:var(--gold);color:var(--lapis)}
+.toc button.read .n{background:light-dark(#e9d9b5,#25336b)}
+.toc button:focus-visible,.pb:focus-visible{outline:3px solid var(--garnet);outline-offset:2px}
+.leaf{position:relative;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:clamp(20px,3.4vw,44px);box-shadow:0 18px 40px -28px #0d1b4c80}
+.leaf::before{content:"";position:absolute;inset:8px;border:1px solid light-dark(#e3d5b980,#25336b80);border-radius:6px;pointer-events:none}
+.prog{height:3px;background:var(--rule);border-radius:2px;margin-bottom:18px;overflow:hidden}
+.prog span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--garnet));transition:width .5s ease}
+.page h2{margin-top:0}
+.page>h2+p::first-letter,.page>p.recap+figure+p::first-letter{font:400 3.1em/.8 Marcellus,serif;float:inline-start;margin:.08em .12em 0 0;color:var(--garnet)}
+[lang=fa] .page>h2+p::first-letter{float:none;font:inherit;margin:0;color:inherit}
+.page.facts{background:var(--lapis);color:#f1e8d8;margin:-4px;padding:20px;border-radius:8px;border:1px solid var(--gold)}
+.page.facts h2{color:var(--gold2)}.page.facts strong{color:var(--gold2)}.page.facts h2::before{content:"✦ ";color:var(--gold)}
+.page.riddle{background:light-dark(#f8e2e2,#3a1220);border:2px dashed var(--garnet);margin:-4px;padding:20px;border-radius:8px}
+.page.riddle h2{color:var(--garnet)}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:28px;padding-top:16px;border-top:1px solid var(--rule)}
+.pb{font:600 15px Spectral,serif;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer}
+[lang=fa] .pb{font-family:Vazirmatn,sans-serif}
+.pb.nextb{background:var(--lapis);color:var(--gold2)}
+.pb:disabled{opacity:.35;cursor:default}
+.cnt{font-size:14px;color:var(--mute)}
+@media(max-width:820px){
+ .book{grid-template-columns:minmax(0,1fr)}
+ .toc{position:sticky;top:68px;z-index:4;background:var(--bg);margin:0 calc(-1*max(5vw,16px));padding:6px max(5vw,16px)}
+ .toch{display:none}
+ .toc ol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;padding-bottom:4px}
+ .toc li{flex:none;scroll-snap-align:start}
+ .toc button{width:auto;white-space:nowrap;border-color:var(--rule);border-radius:22px}
+ .toc button .t{max-width:160px;overflow:hidden;text-overflow:ellipsis}
+ .bar{position:static}
+}
+@media(prefers-reduced-motion:no-preference){
+ .page.enter{animation:turn .6s cubic-bezier(.2,.7,.2,1)}
+ .page.enter.back{animation-name:turnb}
+ @keyframes turn{from{opacity:0;transform:translateX(28px) rotateY(-8deg);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+ @keyframes turnb{from{opacity:0;transform:translateX(-28px) rotateY(8deg);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+ .leaf{perspective:1200px}
+ .page.enter h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:8px;animation:line .9s ease forwards;transform-origin:left;transform:scaleX(0)}
+ [lang=fa] .page.enter h2::after{transform-origin:right;background:linear-gradient(270deg,var(--gold),transparent)}
+ @keyframes line{to{transform:scaleX(1)}}
+ .night.now{animation:pulse 3s ease-in-out infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 3px #d9a44155}50%{box-shadow:0 0 0 7px #d9a44122}}
+}
+
+@media(max-width:600px){body{font-size:16px}.fa{font-size:19px}}
+@media(prefers-reduced-motion:no-preference){
+ .tw{animation:tw 3s ease-in-out infinite}.tw:nth-child(3n){animation-delay:1s}.tw:nth-child(3n+1){animation-delay:2s}
+ @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+ .flame{transform-origin:center bottom;transform-box:fill-box;animation:fl 1.6s ease-in-out infinite}@keyframes fl{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.12) skewX(3deg)}}
+ .wind{stroke-dasharray:14 10;animation:wd 6s linear infinite}@keyframes wd{to{stroke-dashoffset:-240}}
+ .eyes{animation:gl 4s ease-in-out infinite}@keyframes gl{0%,100%{opacity:.85}50%{opacity:1}}
+}
+.nightnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:1100px;margin:18px auto;padding:0 max(4vw,12px)}.nightnav .pn{border:1px solid var(--gold);color:var(--lapis);border-radius:22px;padding:9px 16px;text-decoration:none;font-weight:600}.nightnav .all{background:var(--gold);color:#0d1b4c}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<svg class="mini" viewBox="0 0 1100 640" role="img" aria-label="Persische Miniatur: Mondnacht am Meer in einem goldenen Spitzbogen, Mister Uhu mit leuchtenden Augen zwischen bemalten Steinen, Kerze und Ney, goldene Windspiralen">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1440"/><stop offset=".6" stop-color="#16306e"/><stop offset="1" stop-color="#1f5b7a"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4f72"/><stop offset="1" stop-color="#0c2447"/></linearGradient>
+  <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a26a"/><stop offset="1" stop-color="#7d5a35"/></linearGradient>
+  <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8e"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#a8741f"/></linearGradient>
+  <radialGradient id="moonG"><stop offset="0" stop-color="#fff6d8"/><stop offset=".7" stop-color="#f3d27a" stop-opacity=".35"/><stop offset="1" stop-color="#f3d27a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="eyeG"><stop offset="0" stop-color="#fff8c9"/><stop offset=".55" stop-color="#ffd34d"/><stop offset="1" stop-color="#e08a16"/></radialGradient>
+  <radialGradient id="candleG"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+  <clipPath id="arch"><path d="M300 610 V250 C300 140 430 80 550 40 C670 80 800 140 800 250 V610Z"/></clipPath>
+  <pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#0f2161"/><path d="M20 2 L38 20 L20 38 L2 20Z" fill="none" stroke="#d9a441" stroke-width="1.2" opacity=".55"/><circle cx="20" cy="20" r="4" fill="#1f8a8a"/><circle cx="0" cy="0" r="3" fill="#b3263e"/><circle cx="40" cy="0" r="3" fill="#b3263e"/><circle cx="0" cy="40" r="3" fill="#b3263e"/><circle cx="40" cy="40" r="3" fill="#b3263e"/></pattern>
+  <g id="star"><path d="M0 -6 L1.6 -1.6 L6 0 L1.6 1.6 L0 6 L-1.6 1.6 L-6 0 L-1.6 -1.6Z" fill="#f6dc8e"/></g>
+ </defs>
+ <!-- page with tile margins -->
+ <rect x="10" y="10" width="1080" height="620" rx="6" fill="url(#tile)"/>
+ <rect x="10" y="10" width="1080" height="620" rx="6" fill="none" stroke="url(#goldG)" stroke-width="6"/>
+ <rect x="26" y="26" width="1048" height="588" rx="4" fill="none" stroke="#d9a441" stroke-width="1.5" opacity=".7"/>
+ <!-- side panels with title -->
+ <g fill="#f6ecd8" text-anchor="middle">
+  <text x="160" y="150" font-family="Lalezar,Vazirmatn,sans-serif" font-size="58" fill="#f3d27a">کورفو</text>
+  <text x="160" y="196" font-family="Cinzel Decorative,Marcellus,serif" font-size="20" letter-spacing="1">Korfu · Tag 10</text>
+  <path d="M90 222 H230" stroke="#d9a441" stroke-width="1.5"/>
+  <text x="160" y="268" font-family="Marcellus,serif" font-size="30">Der Uhu,</text>
+  <text x="160" y="306" font-family="Marcellus,serif" font-size="30">der aus Farbe</text>
+  <text x="160" y="344" font-family="Marcellus,serif" font-size="30">geboren wurde</text>
+  <use href="#star" x="160" y="392" transform="translate(0 0)"/>
+  <text x="160" y="440" font-family="Spectral,serif" font-style="italic" font-size="17" fill="#d8ccb4">Molana erzählt</text>
+  <text x="160" y="464" font-family="Spectral,serif" font-style="italic" font-size="17" fill="#d8ccb4">drei Wunder einer Insel</text>
+  <text x="940" y="150" font-family="Cinzel Decorative,Marcellus,serif" font-size="22" fill="#f3d27a">Mit Mehran</text>
+  <text x="940" y="180" font-family="Cinzel Decorative,Marcellus,serif" font-size="22" fill="#f3d27a">unterwegs</text>
+  <path d="M870 204 H1010" stroke="#d9a441" stroke-width="1.5"/>
+  <text x="940" y="244" font-family="Marcellus,serif" font-size="20">Sonntag</text>
+  <text x="940" y="274" font-family="Marcellus,serif" font-size="20">4. Oktober 2026</text>
+  <text x="940" y="332" font-family="Lalezar,Vazirmatn,sans-serif" font-size="30" fill="#f3d27a">بشنو این نی</text>
+  <text x="940" y="372" font-family="Spectral,serif" font-style="italic" font-size="16" fill="#d8ccb4">Höre die Rohrflöte</text>
+  
+ </g>
+ <!-- arch scene -->
+ <g clip-path="url(#arch)">
+  <rect x="300" y="30" width="500" height="600" fill="url(#sky)"/>
+  <circle cx="660" cy="170" r="90" fill="url(#moonG)"/>
+  <path d="M660 128 A42 42 0 1 0 660 212 A32 32 0 1 1 660 128Z" fill="#fff1c4"/>
+  <g>
+   <use class="tw" href="#star" x="360" y="140"/><use class="tw" href="#star" x="420" y="100"/><use class="tw" href="#star" x="500" y="160"/>
+   <use class="tw" href="#star" x="560" y="90"/><use class="tw" href="#star" x="740" y="230"/><use class="tw" href="#star" x="460" y="230"/>
+   <use class="tw" href="#star" x="380" y="260"/><use class="tw" href="#star" x="610" y="250"/><use class="tw" href="#star" x="760" y="120"/>
+  </g>
+  <path d="M300 330 C380 300 460 312 520 326 C580 310 640 296 700 316 C740 306 780 312 800 320 V360 H300Z" fill="#132a58"/>
+  <rect x="300" y="350" width="500" height="120" fill="url(#sea)"/>
+  <path d="M630 362 H690 M610 380 H710 M640 398 H680 M620 416 H700" stroke="#f3d27a" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M300 456 C420 440 520 452 620 446 C700 440 760 450 800 444 V630 H300Z" fill="url(#sand)"/>
+  <!-- wind of Molana -->
+  <g fill="none" stroke="#f3d27a" stroke-width="2.2" stroke-linecap="round" opacity=".85">
+   <path class="wind" d="M310 220 C380 180 430 260 500 220 S620 170 680 230 S780 260 800 210"/>
+   <path class="wind" d="M300 290 C360 270 400 320 470 300 C520 286 540 250 580 262 C620 274 610 310 650 300"/>
+   <path d="M500 220 C520 200 545 212 540 230 C536 244 516 244 514 232" stroke-width="2"/>
+   <path d="M650 300 C668 286 690 296 686 312 C682 324 664 324 662 314" stroke-width="2"/>
+  </g>
+  <!-- bird in flight toward moon -->
+  <path d="M560 270 q14 -12 26 0 q12 -12 26 0" fill="none" stroke="#fff6d8" stroke-width="3" stroke-linecap="round"/>
+  <!-- painted stones -->
+  <g transform="translate(372 540)"><ellipse cx="0" cy="18" rx="44" ry="10" fill="#000" opacity=".3"/><ellipse rx="42" ry="28" fill="#b3263e"/><circle cx="-14" cy="-6" r="8" fill="#f3d27a"/><circle cx="14" cy="-6" r="8" fill="#f3d27a"/><path d="M-22 10 Q0 24 22 10" stroke="#fff" stroke-width="3" fill="none"/></g>
+  <g transform="translate(460 590) scale(.8)"><ellipse cx="0" cy="18" rx="44" ry="10" fill="#000" opacity=".3"/><ellipse rx="42" ry="28" fill="#1f8a8a"/><path d="M-26 0 Q-13 -18 0 0 T26 0" stroke="#f6dc8e" stroke-width="4" fill="none"/></g>
+  <g transform="translate(728 556) scale(.9)"><ellipse cx="0" cy="18" rx="44" ry="10" fill="#000" opacity=".3"/><ellipse rx="42" ry="28" fill="#6a3fa0"/><path d="M-12 -14 L12 -14 L0 12Z" fill="#f3d27a"/><circle cx="0" cy="-3" r="4" fill="#b3263e"/></g>
+  <g transform="translate(645 604) scale(.7)"><ellipse cx="0" cy="18" rx="44" ry="10" fill="#000" opacity=".3"/><ellipse rx="42" ry="28" fill="#e8b13a"/><circle r="12" fill="#b3263e"/><path d="M0 -24 V-16 M0 16 V24 M-24 0 H-16 M16 0 H24" stroke="#b3263e" stroke-width="3"/></g>
+  <!-- Mister Uhu -->
+  <g transform="translate(550 520)">
+   <ellipse cx="0" cy="62" rx="92" ry="18" fill="#000" opacity=".35"/>
+   <path d="M-78 30 C-86 -60 -40 -96 0 -96 C40 -96 86 -60 78 30 C72 66 -72 66 -78 30Z" fill="#6b4529"/>
+   <path d="M-78 30 C-86 -60 -40 -96 0 -96 C-30 -80 -60 -40 -50 40Z" fill="#8a5c36" opacity=".8"/>
+   <path d="M-56 -70 L-72 -112 L-30 -86Z M56 -70 L72 -112 L30 -86Z" fill="#6b4529"/>
+   <path d="M-46 8 Q-30 18 -14 8 M14 8 Q30 18 46 8 M-40 26 Q-24 36 -8 26 M8 26 Q24 36 40 26 M-26 44 Q-10 52 6 44" stroke="#d9a441" stroke-width="3" fill="none"/>
+   <circle cx="-30" cy="-42" r="27" fill="#f6ecd8"/><circle cx="30" cy="-42" r="27" fill="#f6ecd8"/>
+   <g class="eyes"><circle cx="-30" cy="-42" r="19" fill="url(#eyeG)"/><circle cx="30" cy="-42" r="19" fill="url(#eyeG)"/></g>
+   <circle cx="-27" cy="-44" r="8" fill="#140c05"/><circle cx="33" cy="-44" r="8" fill="#140c05"/>
+   <circle cx="-24" cy="-48" r="3" fill="#fff"/><circle cx="36" cy="-48" r="3" fill="#fff"/>
+   <path d="M-8 -18 L0 -2 L8 -18Z" fill="#e8892b"/>
+   <path d="M-66 -12 C-60 -2 -60 10 -66 20 M66 -12 C60 -2 60 10 66 20" stroke="#b3263e" stroke-width="4" fill="none"/>
+  </g>
+  <!-- candle and ney -->
+  <g transform="translate(796 500)">
+   <circle cx="-34" cy="-30" r="44" fill="url(#candleG)"/>
+   <rect x="-44" y="-10" width="20" height="56" rx="3" fill="#f4ead0"/>
+   <path class="flame" d="M-34 -32 C-26 -22 -28 -12 -34 -10 C-40 -12 -42 -22 -34 -32Z" fill="#ffcf5a"/>
+  </g>
+  <g transform="translate(330 470) rotate(-18)"><rect x="0" y="-6" width="150" height="12" rx="6" fill="#c58f45"/><rect x="0" y="-7" width="12" height="14" fill="#d9a441"/><rect x="138" y="-7" width="12" height="14" fill="#d9a441"/><circle cx="60" cy="0" r="2.4" fill="#4a2c12"/><circle cx="78" cy="0" r="2.4" fill="#4a2c12"/><circle cx="96" cy="0" r="2.4" fill="#4a2c12"/><circle cx="114" cy="0" r="2.4" fill="#4a2c12"/></g>
+ </g>
+ <!-- arch frame -->
+ <path d="M300 610 V250 C300 140 430 80 550 40 C670 80 800 140 800 250 V610" fill="none" stroke="url(#goldG)" stroke-width="10"/>
+ <path d="M286 610 V246 C286 130 420 66 550 24 C680 66 814 130 814 246 V610" fill="none" stroke="#d9a441" stroke-width="2"/>
+ <circle cx="550" cy="24" r="7" fill="#f3d27a"/>
+ <g fill="#d9a441"><circle cx="300" cy="610" r="6"/><circle cx="800" cy="610" r="6"/></g>
+</svg>
+<div class="mtitle"><p class="fa-t" lang="fa" dir="rtl">کورفو</p><p class="m1">Korfu · Tag 10 · Sonntag, 4. Oktober 2026</p><p class="m2">Der Uhu, der aus Farbe geboren wurde</p><p class="m3">Mit Mehran unterwegs</p></div>
+<p class="kicker"><a href="index.html" style="color:inherit">← mehranunterwegs.de</a> · <a href="naechte.html?modus=lesen#tag-10" style="color:inherit">Alle Nächte</a></p>
+</div></header>
+
+<div class="bar"><div class="in">
+ <div class="langs" role="group" aria-label="Sprache">
+  <button data-l="de" aria-pressed="true">Deutsch</button>
+  <button data-l="en" aria-pressed="false">English</button>
+  <button data-l="fa" aria-pressed="false">فارسی</button>
+ </div>
+</div></div>
+
+<main>
+<nav class="series nightnav" aria-label="Nächte"><a class="pn" href="naechte.html?modus=lesen#tag-9" data-k="prev">‹ Vorige Nacht</a><a class="pn all" href="naechte.html?modus=lesen#tag-10" data-k="all">Alle Nächte</a><a class="pn" href="naechte.html?modus=lesen#tag-11" data-k="next">Nächste Nacht ›</a></nav>
+<div class="lang" data-l="de" lang="de"><h1 class="etitle">Korfu · Tag 10 · Sonntag, 4. Oktober 2026 – Der Uhu, der aus Farbe geboren wurde</h1><div class="book"><nav class="toc" aria-label="Kapitel"><p class="toch">Kapitel</p><ol><li><button type="button" data-i="0"><span class="n">1</span><span class="t">Prolog</span></button></li><li><button type="button" data-i="1"><span class="n">2</span><span class="t">Die Nacht beginnt</span></button></li><li><button type="button" data-i="2"><span class="n">3</span><span class="t">Der Vogel auf dem Finger</span></button></li><li><button type="button" data-i="3"><span class="n">4</span><span class="t">Der Uhu, der aus Farbe geboren wurde</span></button></li><li><button type="button" data-i="4"><span class="n">5</span><span class="t">Die Steine, die Fragen stellten</span></button></li><li><button type="button" data-i="5"><span class="n">6</span><span class="t">Das tägliche Silvester</span></button></li><li><button type="button" data-i="6"><span class="n">7</span><span class="t">Wissen zum Land: Korfu</span></button></li><li><button type="button" data-i="7"><span class="n">8</span><span class="t">Das Rätsel der Woche</span></button></li><li><button type="button" data-i="8"><span class="n">9</span><span class="t">Und als der Morgen dämmerte …</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><p class="recap"><strong>Bisher geschah …</strong> Vor zehn Tagen landeten Mehran und Andrea auf Korfu, der Insel, die zweimal fragt. Am Canal d'Amour stellte sie ihnen die erste Frage. Heute Nacht erzählt Molana, wie die Insel ihre zweite Frage vorbereitete.</p>
+
+</section><section class="page" data-i="1" hidden><h2>Die Nacht beginnt</h2>
+<p>O du, der du zuhörst, rück näher ans Licht. Die Kerze brennt, die Ney liegt bereit, und der Wind hat mir heute eine Geschichte gebracht, die zu kostbar ist, um sie allein zu tragen.</p>
+<p>Man nannte mich Dschalāl ad-Dīn. Meine Schüler nannten mich Molana, unseren Meister. Seit achthundert Jahren bin ich Wind, und der Wind ist der älteste Erzähler der Welt. Er war überall dabei. Er hat jedes Geheimnis gehört. Und manchmal, in Nächten wie dieser, erzählt er weiter.</p>
+<p>Höre also von dem Tag, an dem auf einer grünen Insel im Ionischen Meer drei Wunder geschahen: das Wunder des Vogels, das Wunder des Uhus und das Wunder der Steine.</p>
+</section><section class="page" data-i="2" hidden><h2>Das erste Wunder: Der Vogel auf dem Finger</h2>
+<p>Es war ein Sonntag, der vierte Tag des Oktobermonats, in Agios Gordios an der Westküste der Insel. In einem kleinen Haus über dem Meer klingelte ein Wecker. Gestellt hatte ihn Andrea, die mit der Nacht befreundet ist. Sie bleibt wach, wenn die Sterne einander Geschichten erzählen, und doch ist sie es, die dem Morgen die Tür öffnet. Mehran wartete auf sie, geduldig wie ein Kamel vor der Oase. Um zwanzig nach acht traten die beiden hinaus.</p>
+<p>Die Stadt schlief noch. Die Läden hatten die Augen geschlossen. Nur das Meer war wach, denn das Meer schläft nie. „Ob wir es wollen oder nicht“, sagte Mehran, „das passiert automatisch.“ Und schon trug ihn das Wasser. So ist es mit allem, was die Seele wirklich liebt: Es geschieht von selbst, wie der Fisch schwimmt, ohne zu fragen.</p>
+<p>Am Strand warteten die Vögel. Mehran streute Krümel, und da geschah das erste Wunder: Ein Vogel flog nicht davon. Er setzte sich auf Mehrans Finger. Ein Gewicht, leichter als ein Gedanke. Mehran hielt still, und die ganze Insel hielt mit ihm den Atem an.</p>
+<p>Ich aber, der Wind, musste lächeln. Denn ich kannte diesen Blick. Es war derselbe Blick, den einst ein Papagei hatte. Und weil du mir zuhörst, o Freund, erzähle ich dir seine Geschichte.</p>
+<h3>Die Geschichte vom Kaufmann und dem Papagei</h3>
+<p><em>Diese Geschichte steht wirklich in meinem Masnavi, im ersten Buch. Hier erzähle ich sie mit eigenen Worten nach.</em></p>
+<p>Es war einmal ein Kaufmann, der einen Papagei in einem goldenen Käfig hielt. Eines Tages wollte er nach Indien reisen und fragte jeden im Haus, was er mitbringen solle. Der Papagei sagte: „Wenn du in Indien die freien Papageien in den Bäumen siehst, dann grüße sie von mir. Sag ihnen, dass ich hier im Käfig sitze und mich nach ihnen sehne.“</p>
+<p>Der Kaufmann tat es. Doch kaum hatte er die Botschaft gesprochen, fiel einer der wilden Papageien zitternd vom Ast und lag still, als wäre er tot. Der Kaufmann erschrak und reiste traurig heim. Als er seinem Papagei davon erzählte, zitterte auch der, fiel von der Stange und lag still.</p>
+<p>Weinend öffnete der Kaufmann den Käfig und legte den kleinen Körper hinaus. Da flatterte der Papagei auf, flog auf einen hohen Ast und rief: „Mein Bruder in Indien hat mir keine Trauer geschickt. Er hat mir einen Rat geschickt. Werde still, lass das Glänzen sein, mit dem du dein Gefängnis schmückst, und du wirst frei.“ Und er flog davon.</p>
+<p>Verstehst du nun, o Zuhörer, warum der Vogel sich auf Mehrans Finger setzte? Weil Mehran still war. Wer still wird, dem kommt die Welt entgegen. Wer greift, dem fliegt sie davon.</p>
+</section><section class="page" data-i="3" hidden><h2>Das zweite Wunder: Der Uhu, der aus Farbe geboren wurde</h2>
+<p>Um zwölf kehrten die beiden heim, um zu kochen und zu frühstücken. Ja, Frühstück am Mittag, denn auf Reisen gehört die Uhr dem Tag, nicht der Tag der Uhr. Und was für ein Frühstück! Gurke, kühl wie ein Brunnen in Konya. Kiwi, grün wie die Gärten meiner Träume. Tomate, rot wie die Wangen der Verliebten. Und Knoblauch, den Mehran zärtlich „Knobi“ nennt, scharf wie eine Wahrheit, die man nicht hören will und doch braucht. Danach eine Stunde Ruhe, denn auch die Ney schweigt zwischen den Tönen, und erst das Schweigen macht die Töne zur Melodie.</p>
+<p>Um halb drei kehrten sie zum Strand zurück. „Wir machen hier keinen Urlaub“, verkündete Mehran mit dem Ernst eines Großwesirs. „Wir sind nicht hier, um Urlaub zu machen. Wir sind hier, um zu arbeiten.“ Dann seufzte er das Seufzen aller Rentner der Welt: „Immer bin ich müde, so viel wie ich immer mache.“ Andrea lächelte und tauchte den Pinsel in die Farbe.</p>
+<p>Und nun höre genau hin, denn jetzt kommt das zweite Wunder.</p>
+<p>Die Steine am Strand hatten tausend Jahre geschlafen, rund geschliffen vom Meer, stumm wie Gelehrte, die alles wissen und nichts sagen. Andrea nahm einen von ihnen in die Hand. Sie gab ihm zwei runde Augen, Federn aus Farbe, einen kleinen Schnabel. Und da, ich schwöre es beim Atem der Ney, blinzelte der Stein. Ein Uhu war geboren. Sie nannten ihn „Mister Uhu“ und nahmen ihn auf als neues Familienmitglied.</p>
+<p>Zu meiner Zeit, o Freund, wohnten Eulen in Ruinen, und die Menschen hielten sie für Boten des Unglücks. In meinem Masnavi erzählte ich von einem Falken, der unter Eulen in eine Ruine fiel. Die Eulen hielten den Schutt für ihr Königreich. Dieser Uhu aber wurde nicht in Trümmern geboren. Er wurde aus Farbe geboren, am hellen Tag, mitten im Lachen. Siehst du? Selbst ein altes, dunkles Bild kann neu geboren werden, wenn eine liebende Hand es berührt.</p>
+</section><section class="page" data-i="4" hidden><h2>Das dritte Wunder: Die Steine, die Fragen stellten</h2>
+<p>Andrea und Mehran legten die bemalten Steine in den Sand. „Ein Bild zum Rumspielen ist das dann“, sagte Mehran. Und die Menschen kamen, wie die Vögel zum Brot.</p>
+<p>Da geschah das dritte Wunder, und nur der Wind hat es bemerkt: Die Steine stellten jedem Vorbeigehenden eine Frage. Ohne Worte. Nur mit ihren Farben.</p>
+<p>Manche schauten heimlich aus der Ecke, wie Kinder, die sich nicht trauen, nach dem Namen zu fragen. Ihre Antwort war: <em>Ich wünschte, ich wäre mutiger.</em> Manche fotografierten. Ihre Antwort war: <em>Ich will das Staunen nicht vergessen.</em> Manche spielten, Kinder und Erwachsene, und für einen Augenblick war kein Unterschied mehr zwischen ihnen. Manche hoben einen Stein auf, betrachteten ihn lange und legten ihn behutsam zurück. Ihre Antwort war die schönste: <em>Was schön ist, muss man nicht besitzen.</em> Und manche steckten einen ein, offen oder heimlich.</p>
+<p>Ein bemalter Stein ist ein Spiegel, der nur so tut, als wäre er ein Stein. Wer ihn aufhebt, hebt in Wahrheit sich selbst auf.</p>
+<p>Weißt du, wer mich das gelehrt hat? Mein alter Meister Attar aus Nischapur. Er erzählte von unzähligen Vögeln, die sich auf eine gefährliche Reise machten, um den Simurgh zu finden, den König aller Vögel. Am Ende kamen nur dreißig an. Und als sie den Simurgh endlich sahen, erblickten sie ihr eigenes Spiegelbild. Denn „Si Morgh“ heißt in unserer Sprache „dreißig Vögel“. Das Wunder, das sie suchten, waren sie selbst.</p>
+</section><section class="page" data-i="5" hidden><h2>Das tägliche Silvester</h2>
+<p>Als die Sonne hinter dem Ortholithi ins Meer sank, dem steinernen Wächter, der seit Urzeiten aufrecht in der Bucht steht, setzte sich Mehran und schaute. Er sagte, jeder Sonnenuntergang sei für ihn wie ein kleines Silvester. Man feiert, was vollbracht ist, und trauert ein wenig um das, was vergangen ist. Jeden Abend ein neues Jahr.</p>
+<p>Da nahm ich, der Wind, die Ney und spielte leise, so wie ich mein Masnavi begann:</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p>„Höre die Rohrflöte. Sie klagt nicht, um von Trennung zu erzählen – ihre Klage ist schon die Geschichte der Trennung.“
+<em>(Masnavi, Buch 1, Vers 1 · Übersetzung: Mehran)</em></p>
+</blockquote>
+<p>Jeder Sonnenuntergang ist eine kleine Trennung. Und wer ihn mit offenem Herzen erlebt, versteht, dass Abschied und Feier Geschwister sind.</p>
+<p>Bevor das Wasser stieg, sammelte Andrea alle Steine ein, einen nach dem anderen, wie eine Mutter ihre Kinder vor dem Regen. Mister Uhu kam mit nach Hause. Die anderen auch. Bis auf die, die nun in fremden Taschen reisen.</p>
+</section><section class="page facts" data-i="6" hidden><h2>Wissen zum Land: Korfu</h2>
+<ul>
+<li><strong>Venezianisches Erbe:</strong> Von 1386 bis 1797 wurde Korfu von venezianischen Adligen regiert. Viele Gassen und mehrstöckige Häuser der Stadt Korfu erzählen noch heute davon.</li>
+<li><strong>Welterbe:</strong> Die Altstadt von Korfu mit ihren beiden Festungen steht seit 2007 auf der UNESCO-Welterbeliste.</li>
+<li><strong>Ein Meer mit sanften Gezeiten:</strong> Im Ionischen Meer beträgt der Tidenhub meist nur wenige Dutzend Zentimeter. An flachen Ufern merkt man den Unterschied trotzdem.</li>
+<li><strong>Agios Gordios:</strong> Der Ort liegt an der Westküste, etwa 15 km von Korfu-Stadt. Am Südende der Bucht ragt der Ortholithi aus dem Meer, auf Griechisch „stehender Fels“. Weil die Bucht nach Westen schaut, sind die Sonnenuntergänge hier besonders schön.</li>
+<li><strong>Das ganze Video vom Tag:</strong> <a href="https://www.youtube.com/watch?v=aM6C9FyvVp8">Korfu: Kunst am Strand von Agios Gordios</a></li>
+<li><strong>Ein Wort zum Mitnehmen:</strong> <em>Kaliméra</em> (Καλημέρα) heißt „Guten Morgen“.</li>
+</ul>
+<h2>Wissen aus dem Orient</h2>
+<ul>
+<li><strong>Das Masnavi</strong> ist Rumis großes Werk aus Geschichten und Gleichnissen. Er erzählt Geschichten, um eine Wahrheit zu zeigen, und unterbricht sie oft mit Nebengeschichten. Genau so erzählt Molana in dieser Serie.</li>
+<li><strong>Attar und der Simurgh:</strong> Attar aus Nischapur schrieb um 1177 „Die Konferenz der Vögel“. Rumi verehrte ihn als Meister.</li>
+</ul>
+</section><section class="page riddle" data-i="7" hidden><h2>Das Rätsel der Woche</h2>
+<p><strong>Welcher Stein wird schwerer, je länger man ihn heimlich bei sich trägt?</strong>
+Schreibt eure Antwort in die Kommentare. Molana verrät die Lösung an Tag 11.</p>
+</section><section class="page" data-i="8" hidden><h2>Und als der Morgen dämmerte …</h2>
+<p>Die Steine schliefen im Haus, Mister Uhu mit offenen Augen, wie es sich für einen Uhu gehört. In der Stunde vor Mitternacht hörte ich die Insel flüstern. Sie übte ihre zweite Frage, leise wie ein Vers, der noch keinen Dichter hat:</p>
+<p><em>„Wer von euch beiden hat heute mehr verschenkt?“</em></p>
+<p>Und dann, o Zuhörer, geschah etwas, das ich in achthundert Jahren noch nie gesehen habe. Mister Uhu öffnete den Schnabel und antwortete der Insel. Was er sagte, war so seltsam und so schön, dass selbst ich, der Wind, stehen blieb.</p>
+<p>Doch sieh, der Himmel über dem Meer wird schon blass, und die erste Möwe ruft den Morgen. Eine Geschichte, die man im Tageslicht erzählt, verliert ihren Zauber.</p>
+<p>Und als der Morgen über Korfu dämmerte, legte Molana die Ney beiseite und schwieg.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">هر کسی کو دور ماند از اصل خویش<br>باز جوید روزگار وصل خویش</p>
+<p>„Wer fern von seinem Ursprung lebt, sucht wieder die Zeit, in der er mit ihm eins war.“
+<em>(Masnavi, Buch 1, Vers 4 · Übersetzung: Mehran)</em></p>
+</blockquote><div class="foot"><p><strong>Tag 11 erscheint am Sonntag.</strong> Abonniere den Newsletter, damit du hörst, was Mister Uhu der Insel geantwortet hat.</p>
+<p><em>Molana erzählt in dieser Serie als Figur. Seine Worte in der Geschichte sind Dichtung in seinem Geist. Echte Rumi-Verse und Geschichten aus dem Masnavi sind gekennzeichnet.</em></p></div></section><div class="pager"><button type="button" class="pb prev">← Zurück</button><span class="cnt" data-of="von" data-fa="0" data-n="9"></span><button type="button" class="pb nextb">Weiter →</button></div></div></div></div>
+<div class="lang" data-l="en" lang="en" hidden><h1 class="etitle">Corfu · Day 10 · Sunday, 4 October 2026 – The Owl Who Was Born of Colour</h1><div class="book"><nav class="toc" aria-label="Chapters"><p class="toch">Chapters</p><ol><li><button type="button" data-i="0"><span class="n">1</span><span class="t">Prologue</span></button></li><li><button type="button" data-i="1"><span class="n">2</span><span class="t">The night begins</span></button></li><li><button type="button" data-i="2"><span class="n">3</span><span class="t">The bird on the finger</span></button></li><li><button type="button" data-i="3"><span class="n">4</span><span class="t">The owl who was born of colour</span></button></li><li><button type="button" data-i="4"><span class="n">5</span><span class="t">The stones that asked questions</span></button></li><li><button type="button" data-i="5"><span class="n">6</span><span class="t">The daily New Year's Eve</span></button></li><li><button type="button" data-i="6"><span class="n">7</span><span class="t">Knowledge of the land: Corfu</span></button></li><li><button type="button" data-i="7"><span class="n">8</span><span class="t">Riddle of the week</span></button></li><li><button type="button" data-i="8"><span class="n">9</span><span class="t">And as the morning dawned …</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><p class="recap"><strong>Previously …</strong> Ten days ago, Mehran and Andrea landed on Corfu, the island that asks twice. At the Canal d'Amour it asked them its first question. Tonight, Molana tells how the island prepared its second.</p>
+
+</section><section class="page" data-i="1" hidden><h2>The night begins</h2>
+<p>O you who listen, come closer to the light. The candle is burning, the ney is waiting, and today the wind has brought me a story too precious to carry alone.</p>
+<p>They called me Jalāl ad-Dīn. My students called me Molana, our master. For eight hundred years I have been wind, and the wind is the oldest storyteller in the world. It has been everywhere. It has overheard every secret. And sometimes, on nights like this one, it tells them on.</p>
+<p>Hear, then, of the day when three wonders happened on a green island in the Ionian Sea: the wonder of the bird, the wonder of the owl, and the wonder of the stones.</p>
+</section><section class="page" data-i="2" hidden><h2>The first wonder: the bird on the finger</h2>
+<p>It was a Sunday, the fourth day of the month of October, in Agios Gordios on the island's west coast. In a small house above the sea, an alarm clock rang. Andrea had set it, Andrea who is a friend of the night. She stays awake while the stars tell each other stories, and yet she is the one who opens the door to the morning. Mehran waited for her, patient as a camel before an oasis. At twenty past eight, the two of them stepped outside.</p>
+<p>The town was still asleep. The shops had their eyes closed. Only the sea was awake, for the sea never sleeps. "Whether we want to or not," said Mehran, "it just happens by itself." And already the water was carrying him. So it is with everything the soul truly loves: it happens by itself, the way a fish swims without asking.</p>
+<p>On the beach, the birds were waiting. Mehran scattered crumbs, and then the first wonder happened: one bird did not fly away. It settled on Mehran's finger. A weight lighter than a thought. Mehran held still, and the whole island held its breath with him.</p>
+<p>But I, the wind, had to smile. For I knew that look. It was the same look a parrot once had. And because you are listening to me, my friend, I will tell you his story.</p>
+<h3>The tale of the merchant and the parrot</h3>
+<p><em>This story really is in my Masnavi, in the first book. Here I retell it in my own words.</em></p>
+<p>Once upon a time there was a merchant who kept a parrot in a golden cage. One day he was about to travel to India, and he asked everyone in his house what he should bring back. The parrot said: "When you see the free parrots in the trees of India, greet them from me. Tell them that I sit here in a cage, longing for them."</p>
+<p>The merchant did so. But no sooner had he spoken the message than one of the wild parrots trembled, fell from its branch and lay still, as if dead. The merchant was shaken and travelled home in sorrow. When he told his parrot what had happened, it too trembled, fell from its perch and lay still.</p>
+<p>Weeping, the merchant opened the cage and laid the little body outside. At once the parrot fluttered up, flew to a high branch and called: "My brother in India did not send me grief. He sent me advice. Grow still, give up the sparkle with which you decorate your prison, and you will be free." And it flew away.</p>
+<p>Do you understand now, o listener, why the bird settled on Mehran's finger? Because Mehran was still. The world comes towards those who grow still. It flies away from those who grab.</p>
+</section><section class="page" data-i="3" hidden><h2>The second wonder: the owl who was born of colour</h2>
+<p>At noon the two went home to cook and to have breakfast. Yes, breakfast at midday, for when you travel the clock belongs to the day, not the day to the clock. And what a breakfast! Cucumber, cool as a well in Konya. Kiwi, green as the gardens of my dreams. Tomato, red as the cheeks of lovers. And garlic, which Mehran tenderly calls "Knobi", sharp as a truth you don't want to hear and need all the same. Then an hour of rest, for the ney too falls silent between its notes, and only the silence turns the notes into a melody.</p>
+<p>At half past two they returned to the beach. "We are not on holiday here," Mehran announced with the gravity of a grand vizier. "We are not here to have a holiday. We are here to work." Then he sighed the sigh of every pensioner in the world: "I'm always tired, with everything I always do." Andrea smiled and dipped her brush into the paint.</p>
+<p>And now listen closely, for here comes the second wonder.</p>
+<p>The stones on the beach had slept for a thousand years, polished round by the sea, silent as scholars who know everything and say nothing. Andrea took one of them in her hand. She gave it two round eyes, feathers of colour, a little beak. And then, I swear by the breath of the ney, the stone blinked. An owl was born. They named him "Mister Uhu" and welcomed him as a new member of the family.</p>
+<p>In my time, my friend, owls lived in ruins, and people took them for messengers of misfortune. In my Masnavi I told of a falcon that fell among owls in a ruin. The owls thought the rubble was their kingdom. But this owl was not born in ruins. He was born of colour, in broad daylight, in the middle of laughter. Do you see? Even an old, dark image can be born anew when a loving hand touches it.</p>
+</section><section class="page" data-i="4" hidden><h2>The third wonder: the stones that asked questions</h2>
+<p>Andrea and Mehran laid the painted stones in the sand. "That makes a picture to play with," said Mehran. And people came, the way birds come to bread.</p>
+<p>Then the third wonder happened, and only the wind noticed it: the stones asked every passer-by a question. Without words. Only with their colours.</p>
+<p>Some watched secretly from a corner, like children who don't dare ask someone's name. Their answer was: <em>I wish I were braver.</em> Some took photographs. Their answer was: <em>I don't want to forget this wonder.</em> Some played, children and grown-ups alike, and for a moment there was no difference between them. Some picked up a stone, looked at it for a long time, and gently put it back. Their answer was the most beautiful: <em>What is beautiful does not need to be owned.</em> And some slipped one into a pocket, openly or in secret.</p>
+<p>A painted stone is a mirror that only pretends to be a stone. Whoever picks it up is really picking up themselves.</p>
+<p>Do you know who taught me this? My old master, Attar of Nishapur. He told of countless birds who set out on a perilous journey to find the Simurgh, the king of all birds. In the end only thirty arrived. And when at last they beheld the Simurgh, they saw their own reflection. For "si morgh" in our language means "thirty birds". The wonder they were searching for was themselves.</p>
+</section><section class="page" data-i="5" hidden><h2>The daily New Year's Eve</h2>
+<p>As the sun sank into the sea behind the Ortholithi, the stone guardian that has stood upright in the bay since time began, Mehran sat down and watched. He said that every sunset feels to him like a small New Year's Eve. You celebrate what has been accomplished and grieve a little for what has passed. A new year every evening.</p>
+<p>So I, the wind, took up the ney and played softly, the way I began my Masnavi:</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p>"Listen to the reed flute. It does not lament in order to tell of separation – its lament already is the story of separation."
+<em>(Masnavi, Book 1, verse 1 · from Mehran's German translation)</em></p>
+</blockquote>
+<p>Every sunset is a small separation. And whoever lives it with an open heart understands that farewell and celebration are siblings.</p>
+<p>Before the water rose, Andrea gathered up all the stones, one after another, like a mother bringing her children in from the rain. Mister Uhu came home with them. So did the others. All except those now travelling in strangers' pockets.</p>
+</section><section class="page facts" data-i="6" hidden><h2>Knowledge of the land: Corfu</h2>
+<ul>
+<li><strong>Venetian heritage:</strong> From 1386 to 1797, Corfu was ruled by Venetian nobility. Many lanes and multi-storey houses in Corfu Town still tell of that era.</li>
+<li><strong>World Heritage:</strong> The Old Town of Corfu with its two fortresses has been on the UNESCO World Heritage List since 2007.</li>
+<li><strong>A sea with gentle tides:</strong> In the Ionian Sea the tidal range is usually only a few tens of centimetres. On shallow shores you still notice the difference.</li>
+<li><strong>Agios Gordios:</strong> The village lies on the west coast, about 15 km from Corfu Town. At the southern end of the bay the Ortholithi rises from the sea – Greek for "standing rock". Because the bay faces west, its sunsets are especially beautiful.</li>
+<li><strong>The full video of the day:</strong> <a href="https://www.youtube.com/watch?v=aM6C9FyvVp8">Corfu: Art on the beach of Agios Gordios</a></li>
+<li><strong>A word to take with you:</strong> <em>Kaliméra</em> (Καλημέρα) means "good morning".</li>
+</ul>
+<h2>Knowledge of the Orient</h2>
+<ul>
+<li><strong>The Masnavi</strong> is Rumi's great work of stories and parables. He tells stories to reveal a truth and often interrupts them with side stories. That is exactly how Molana tells this series.</li>
+<li><strong>Attar and the Simurgh:</strong> Attar of Nishapur wrote "The Conference of the Birds" around 1177. Rumi revered him as a master.</li>
+</ul>
+</section><section class="page riddle" data-i="7" hidden><h2>Riddle of the week</h2>
+<p><strong>Which stone grows heavier the longer you secretly carry it?</strong>
+Write your answer in the comments. Molana will reveal it on Day 11.</p>
+</section><section class="page" data-i="8" hidden><h2>And as the morning dawned …</h2>
+<p>The stones slept in the house, Mister Uhu with his eyes open, as befits an owl. In the hour before midnight I heard the island whispering. It was practising its second question, soft as a verse that has not yet found its poet:</p>
+<p><em>"Which of you two gave away more today?"</em></p>
+<p>And then, o listener, something happened that I had never seen in eight hundred years. Mister Uhu opened his beak and answered the island. What he said was so strange and so beautiful that even I, the wind, stood still.</p>
+<p>But look, the sky above the sea is already growing pale, and the first gull is calling up the morning. A story told in daylight loses its magic.</p>
+<p>And as the morning dawned over Corfu, Molana laid the ney aside and fell silent.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">هر کسی کو دور ماند از اصل خویش<br>باز جوید روزگار وصل خویش</p>
+<p>"Whoever lives far from their origin seeks again the time when they were one with it."
+<em>(Masnavi, Book 1, verse 4 · from Mehran's German translation)</em></p>
+</blockquote><div class="foot"><p><strong>Day 11 appears on Sunday.</strong> Subscribe to the newsletter to hear what Mister Uhu answered the island.</p>
+<p><em>In this series Molana narrates as a character. His words in the story are poetry in his spirit. Genuine Rumi verses and stories from the Masnavi are marked.</em></p></div></section><div class="pager"><button type="button" class="pb prev">← Back</button><span class="cnt" data-of="of" data-fa="0" data-n="9"></span><button type="button" class="pb nextb">Next →</button></div></div></div></div>
+<div class="lang" data-l="fa" lang="fa" dir="rtl" hidden><h1 class="etitle">کورفو · روز ۱۰ · یکشنبه ۴ اکتبر ۲۰۲۶ – جغدی که از رنگ زاده شد</h1><div class="book"><nav class="toc" aria-label="فصل‌ها"><p class="toch">فصل‌ها</p><ol><li><button type="button" data-i="0"><span class="n">۱</span><span class="t">پیش‌درآمد</span></button></li><li><button type="button" data-i="1"><span class="n">۲</span><span class="t">شب آغاز می‌شود</span></button></li><li><button type="button" data-i="2"><span class="n">۳</span><span class="t">پرنده‌ای بر انگشت</span></button></li><li><button type="button" data-i="3"><span class="n">۴</span><span class="t">جغدی که از رنگ زاده شد</span></button></li><li><button type="button" data-i="4"><span class="n">۵</span><span class="t">سنگ‌هایی که می‌پرسیدند</span></button></li><li><button type="button" data-i="5"><span class="n">۶</span><span class="t">شب سال نوِ هر روز</span></button></li><li><button type="button" data-i="6"><span class="n">۷</span><span class="t">دانستنی‌های سرزمین: کورفو</span></button></li><li><button type="button" data-i="7"><span class="n">۸</span><span class="t">معمای هفته</span></button></li><li><button type="button" data-i="8"><span class="n">۹</span><span class="t">و چون سپیده دمید …</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><p class="recap"><strong>پیش‌تر گفتیم …</strong> ده روز پیش مهران و آندره‌آ به کورفو رسیدند، جزیره‌ای که دو بار می‌پرسد. در «کانال عشق» نخستین پرسشش را از آنان کرد. امشب مولانا روایت می‌کند که جزیره چگونه پرسش دومش را آماده کرد.</p>
+
+</section><section class="page" data-i="1" hidden><h2>شب آغاز می‌شود</h2>
+<p>ای آن که گوش می‌سپاری، نزدیک‌تر بیا، کنار روشنایی. شمع می‌سوزد، نی آماده است، و باد امروز قصه‌ای برایم آورده که گران‌بهاتر از آن است که تنها به دوشش بکشم.</p>
+<p>مرا جلال‌الدین می‌خواندند. شاگردانم مرا مولانا گفتند، سرور ما. هشتصد سال است که بادم، و باد کهن‌ترین قصه‌گوی جهان است. همه‌جا بوده. هر رازی را شنیده. و گاهی، در شب‌هایی چون امشب، آن را باز می‌گوید.</p>
+<p>پس بشنو از روزی که بر جزیره‌ای سبز در دریای ایونی سه شگفتی رخ داد: شگفتی پرنده، شگفتی جغد و شگفتی سنگ‌ها.</p>
+</section><section class="page" data-i="2" hidden><h2>شگفتی نخست: پرنده‌ای بر انگشت</h2>
+<p>یکشنبه بود، چهارمین روز از ماه اکتبر، در آگیوس گوردیوس بر کرانهٔ غربی جزیره. در خانه‌ای کوچک بر فراز دریا، ساعتی زنگ زد. آندره‌آ کوکش کرده بود، آندره‌آ که با شب دوست است. وقتی ستارگان برای هم قصه می‌گویند، او بیدار می‌ماند، و با این همه، همو در را به روی صبح می‌گشاید. مهران چشم‌به‌راهش ماند، شکیبا چون شتری پیش از واحه. ساعت هشت و بیست دقیقه هر دو بیرون آمدند.</p>
+<p>شهر هنوز در خواب بود. مغازه‌ها چشم بسته بودند. تنها دریا بیدار بود، که دریا هرگز نمی‌خوابد. مهران گفت: «چه بخواهیم چه نخواهیم، خودبه‌خود پیش می‌آید.» و آب او را در آغوش گرفت. چنین است هر آنچه جان به راستی دوست دارد: خودبه‌خود رخ می‌دهد، همچون ماهی که بی‌پرسش شنا می‌کند.</p>
+<p>بر ساحل، پرندگان منتظر بودند. مهران خرده‌نان پاشید، و آنگاه شگفتی نخست رخ داد: پرنده‌ای نپرید. بر انگشت مهران نشست. وزنی سبک‌تر از یک اندیشه. مهران بی‌حرکت ماند، و همهٔ جزیره با او نفس در سینه حبس کرد.</p>
+<p>اما من، باد، لبخند زدم. زیرا این نگاه را می‌شناختم. همان نگاهی بود که روزگاری طوطی‌ای داشت. و چون به من گوش می‌سپاری، ای دوست، قصه‌اش را برایت می‌گویم.</p>
+<h3>قصهٔ بازرگان و طوطی</h3>
+<p><em>این قصه به راستی در دفتر نخست مثنوی من آمده است. اینجا آن را به زبان خود باز می‌گویم.</em></p>
+<p>بازرگانی بود که طوطی‌ای در قفسی زرین داشت. روزی آهنگ سفر هندوستان کرد و از همهٔ اهل خانه پرسید چه سوغاتی بیاورد. طوطی گفت: «چون طوطیان آزاد را بر درختان هند دیدی، سلام مرا به آنان برسان. بگو که من اینجا در قفسم و در آرزوی ایشان.»</p>
+<p>بازرگان چنین کرد. اما هنوز پیغام را به پایان نرسانده بود که یکی از طوطیان وحشی لرزید، از شاخه افتاد و بی‌جان بر خاک ماند. بازرگان هراسان شد و اندوهگین به خانه بازگشت. چون ماجرا را برای طوطی خود گفت، او نیز لرزید، از چوب‌دست افتاد و بی‌حرکت ماند.</p>
+<p>بازرگان گریان در قفس را گشود و پیکر کوچک را بیرون نهاد. ناگاه طوطی پر زد، بر شاخه‌ای بلند نشست و گفت: «برادرم در هند برایم غم نفرستاد. پند فرستاد. خاموش شو، آن درخششی را که زندانت را با آن می‌آرایی رها کن، تا آزاد شوی.» و پرواز کرد و رفت.</p>
+<p>اکنون دریافتی، ای شنونده، چرا پرنده بر انگشت مهران نشست؟ چون مهران آرام بود. جهان به سوی آن که آرام شود می‌آید. و از آن که چنگ می‌زند می‌گریزد.</p>
+</section><section class="page" data-i="3" hidden><h2>شگفتی دوم: جغدی که از رنگ زاده شد</h2>
+<p>نیمروز آن دو به خانه بازگشتند تا آشپزی کنند و صبحانه بخورند. آری، صبحانه در نیمروز، که در سفر ساعت از آنِ روز است، نه روز از آنِ ساعت. و چه صبحانه‌ای! خیار، خنک چون چاهی در قونیه. کیوی، سبز چون باغ‌های رؤیاهایم. گوجه، سرخ چون گونهٔ عاشقان. و سیر، که مهران با مهر «کنوبی» می‌خواندش، تند چون حقیقتی که نمی‌خواهی بشنوی و با این همه بدان نیازمندی. سپس یک ساعت آسایش، که نی نیز میان نغمه‌هایش خاموش می‌ماند، و تنها خاموشی است که نغمه‌ها را آهنگ می‌کند.</p>
+<p>ساعت دو و نیم به ساحل بازگشتند. مهران با وقار وزیری اعظم اعلام کرد: «ما اینجا به تعطیلات نیامده‌ایم. برای مرخصی نیامده‌ایم. آمده‌ایم که کار کنیم.» سپس آهِ همهٔ بازنشستگان جهان را کشید: «همیشه خسته‌ام، با این همه کاری که همیشه می‌کنم.» آندره‌آ لبخند زد و قلم‌مو را در رنگ فرو برد.</p>
+<p>و اکنون نیک گوش کن، که شگفتی دوم در راه است.</p>
+<p>سنگ‌های ساحل هزار سال خفته بودند، دریا آنان را گرد و صیقلی کرده بود، خاموش چون دانشمندانی که همه‌چیز می‌دانند و هیچ نمی‌گویند. آندره‌آ یکی از آنان را در دست گرفت. دو چشم گرد به او داد، پرهایی از رنگ، منقاری کوچک. و آنگاه، سوگند به نفس نی، سنگ پلک زد. جغدی زاده شد. او را «میستر اوهو» نامیدند و چون عضوی تازه به خانواده پذیرفتند.</p>
+<p>در روزگار من، ای دوست، جغدها در ویرانه‌ها می‌زیستند و مردم آنان را پیک بدشگونی می‌پنداشتند. در مثنوی‌ام از بازی گفتم که در ویرانه‌ای میان جغدان افتاد. جغدان آن آوار را پادشاهی خود می‌دانستند. اما این جغد در ویرانه زاده نشد. از رنگ زاده شد، در روز روشن، در میانهٔ خنده. می‌بینی؟ حتی تصویری کهنه و تیره نیز می‌تواند دوباره زاده شود، اگر دستی عاشق آن را لمس کند.</p>
+</section><section class="page" data-i="4" hidden><h2>شگفتی سوم: سنگ‌هایی که می‌پرسیدند</h2>
+<p>آندره‌آ و مهران سنگ‌های رنگین را بر شن چیدند. مهران گفت: «این می‌شود تصویری برای بازی.» و مردم آمدند، همچون پرندگان به سوی نان.</p>
+<p>آنگاه شگفتی سوم رخ داد، و تنها باد آن را دید: سنگ‌ها از هر رهگذری پرسشی کردند. بی‌سخن. تنها با رنگ‌هایشان.</p>
+<p>برخی پنهانی از گوشه‌ای نگاه می‌کردند، چون کودکانی که جرئت پرسیدن نام را ندارند. پاسخشان این بود: <em>کاش دلیرتر بودم.</em> برخی عکس گرفتند. پاسخشان این بود: <em>نمی‌خواهم این شگفتی را از یاد ببرم.</em> برخی بازی کردند، کودک و بزرگ، و دمی میانشان هیچ تفاوتی نماند. برخی سنگی برداشتند، دیری در آن نگریستند و آرام به جایش بازگرداندند. پاسخ آنان زیباترین بود: <em>آنچه زیباست، نیازی به داشتن ندارد.</em> و برخی، آشکار یا پنهان، سنگی در جیب گذاشتند.</p>
+<p>سنگ رنگین آینه‌ای است که تنها وانمود می‌کند سنگ است. هر که برش دارد، در حقیقت خود را برداشته است.</p>
+<p>می‌دانی چه کسی این را به من آموخت؟ استاد دیرینه‌ام، عطار نیشابوری. او از پرندگان بی‌شماری گفت که سفری پرخطر آغاز کردند تا سیمرغ، شاه همهٔ پرندگان، را بیابند. در پایان تنها سی مرغ رسیدند. و چون سرانجام سیمرغ را دیدند، تصویر خود را دیدند. زیرا «سی‌مرغ» در زبان ما یعنی سی پرنده. شگفتی‌ای که در جستجویش بودند، خودشان بودند.</p>
+</section><section class="page" data-i="5" hidden><h2>شب سال نوِ هر روز</h2>
+<p>چون خورشید پشت اورتولیتی، آن نگهبان سنگی که از آغاز زمان در خلیج ایستاده است، در دریا فرو رفت، مهران نشست و نگریست. گفت هر غروب برایش چون شب سال نوی کوچکی است. آنچه به انجام رسیده را جشن می‌گیری و اندکی بر آنچه گذشته سوگواری می‌کنی. هر شب سالی نو.</p>
+<p>پس من، باد، نی را برداشتم و آرام نواختم، همان‌گونه که مثنوی‌ام را آغاز کردم:</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p><em>(مثنوی معنوی، دفتر اول، بیت ۱)</em></p>
+</blockquote>
+<p>هر غروب جدایی کوچکی است. و هر که با دلی گشوده آن را زندگی کند، درمی‌یابد که بدرود و جشن خواهر و برادرند.</p>
+<p>پیش از آنکه آب بالا آید، آندره‌آ همهٔ سنگ‌ها را یکی‌یکی گرد آورد، چون مادری که فرزندانش را از باران به خانه می‌برد. میستر اوهو با آنان به خانه آمد. دیگران نیز. جز آنها که اکنون در جیب غریبه‌ها سفر می‌کنند.</p>
+</section><section class="page facts" data-i="6" hidden><h2>دانستنی‌های سرزمین: کورفو</h2>
+<ul>
+<li><strong>میراث ونیزی:</strong> از سال ۱۳۸۶ تا ۱۷۹۷ میلادی، اشراف ونیزی بر کورفو فرمان می‌راندند. بسیاری از کوچه‌ها و خانه‌های چندطبقهٔ شهر کورفو هنوز از آن دوران می‌گویند.</li>
+<li><strong>میراث جهانی:</strong> شهر کهنهٔ کورفو با دو دژش از سال ۲۰۰۷ در فهرست میراث جهانی یونسکو جای دارد.</li>
+<li><strong>دریایی با جزر و مد آرام:</strong> در دریای ایونی دامنهٔ جزر و مد معمولاً تنها چند ده سانتی‌متر است. با این همه در ساحل‌های کم‌عمق تفاوتش پیداست.</li>
+<li><strong>آگیوس گوردیوس:</strong> این روستا بر کرانهٔ غربی، حدود ۱۵ کیلومتری شهر کورفو است. در انتهای جنوبی خلیج، صخرهٔ اورتولیتی از دریا سر برآورده است؛ به یونانی یعنی «سنگ ایستاده». چون خلیج رو به غرب است، غروب‌هایش بسیار زیباست.</li>
+<li><strong>ویدیوی کامل این روز:</strong> <a href="https://www.youtube.com/watch?v=aM6C9FyvVp8">کورفو: هنر بر ساحل آگیوس گوردیوس</a></li>
+<li><strong>واژه‌ای برای سفر:</strong> <em>کالیمِرا</em> (Καλημέρα) یعنی «صبح به خیر».</li>
+</ul>
+<h2>دانستنی‌های شرق</h2>
+<ul>
+<li><strong>مثنوی</strong> اثر بزرگ مولانا از قصه‌ها و تمثیل‌هاست. او قصه می‌گوید تا حقیقتی را نشان دهد و اغلب آن را با قصه‌های فرعی می‌برد. مولانا در این مجموعه نیز درست همین‌گونه روایت می‌کند.</li>
+<li><strong>عطار و سیمرغ:</strong> عطار نیشابوری «منطق‌الطیر» را حدود سال ۱۱۷۷ میلادی سرود. مولانا او را استاد می‌دانست.</li>
+</ul>
+</section><section class="page riddle" data-i="7" hidden><h2>معمای هفته</h2>
+<p><strong>کدام سنگ هر چه بیشتر پنهانی همراهت باشد، سنگین‌تر می‌شود؟</strong>
+پاسخ خود را در بخش نظرات بنویسید. مولانا در روز ۱۱ آن را آشکار می‌کند.</p>
+</section><section class="page" data-i="8" hidden><h2>و چون سپیده دمید …</h2>
+<p>سنگ‌ها در خانه خفتند، میستر اوهو با چشمان باز، چنان که شایستهٔ جغد است. در ساعتی پیش از نیمه‌شب شنیدم که جزیره نجوا می‌کند. پرسش دومش را تمرین می‌کرد، آرام چون بیتی که هنوز شاعرش را نیافته:</p>
+<p><em>«کدام‌یک از شما دو نفر امروز بیشتر بخشید؟»</em></p>
+<p>و آنگاه، ای شنونده، چیزی رخ داد که در هشتصد سال ندیده بودم. میستر اوهو منقار گشود و به جزیره پاسخ داد. آنچه گفت چنان شگفت و چنان زیبا بود که حتی من، باد، از رفتن بازماندم.</p>
+<p>اما بنگر، آسمان بر فراز دریا رنگ می‌بازد و نخستین مرغ دریایی صبح را فرا می‌خواند. قصه‌ای که در روشنای روز گفته شود، جادویش را از دست می‌دهد.</p>
+<p>و چون سپیده بر کورفو دمید، مولانا نی را کنار نهاد و خاموش ماند.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">هر کسی کو دور ماند از اصل خویش<br>باز جوید روزگار وصل خویش</p>
+<p><em>(مثنوی معنوی، دفتر اول، بیت ۴)</em></p>
+</blockquote><div class="foot"><p><strong>روز ۱۱ یکشنبه منتشر می‌شود.</strong> در خبرنامه عضو شوید تا بشنوید میستر اوهو به جزیره چه پاسخ داد.</p>
+<p><em>مولانا در این مجموعه در نقش یک شخصیت روایت می‌کند. سخنان او در قصه شعری است به روح او. ابیات و قصه‌های اصیل مثنوی مشخص شده‌اند.</em></p></div></section><div class="pager"><button type="button" class="pb prev">→ قبلی</button><span class="cnt" data-of="از" data-fa="1" data-n="9"></span><button type="button" class="pb nextb">بعدی ←</button></div></div></div></div>
+
+<nav class="series nightnav bottom" aria-label="Nächte"><a class="pn" href="naechte.html?modus=lesen#tag-9" data-k="prev">‹ Vorige Nacht</a><a class="pn all" href="naechte.html?modus=lesen#tag-10" data-k="all">Alle Nächte</a><a class="pn" href="naechte.html?modus=lesen#tag-11" data-k="next">Nächste Nacht ›</a></nav>
+</main>
+<script>
+{
+ const notes={de:'Hörfassung auf Deutsch, 10 Minuten, gesprochen von deinem Stimmklon „Mehran Erzähler“.',en:'English narration, 11 minutes, in your cloned voice.',fa:'روایت فارسی، ۱۲ دقیقه، با صدای شبیه‌سازی‌شدهٔ خودت.'};
+ const media={de:['Korfu-Tag-10.mp3','vc-de.mp4','Videocast mit Mister Uhu'],en:['Corfu-Day-10-EN.mp3','vc-en.mp4','Videocast with Mister Uhu'],fa:['Korfu-Tag-10-FA.mp3','vc-fa.mp4','ویدیوکست با میستر اوهو']};
+ const show=l=>{
+  for(const d of document.querySelectorAll('.lang'))d.hidden=d.dataset.l!==l;
+  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===l);
+  const n=document.getElementById('anote');if(n){n.textContent=notes[l];n.dir=l==='fa'?'rtl':'ltr';}{const K={de:{prev:'‹ Vorige Nacht',all:'Alle Nächte',next:'Nächste Nacht ›'},en:{prev:'‹ Previous night',all:'All nights',next:'Next night ›'},fa:{prev:'شب قبل ›',all:'همهٔ شب‌ها',next:'‹ شب بعد'}}[l];document.querySelectorAll('.nightnav [data-k]').forEach(e=>e.textContent=K[e.dataset.k]);document.querySelectorAll('.nightnav').forEach(e=>e.dir=l==='fa'?'rtl':'ltr');}
+  try{localStorage.setItem('s01e10-lang',l)}catch(e){}
+ };
+ for(const b of document.querySelectorAll('.langs button'))b.addEventListener('click',()=>show(b.dataset.l));
+ let start='de';try{start=localStorage.getItem('s01e10-lang')||(/^fa/.test(navigator.language)?'fa':/^de/.test(navigator.language)?'de':'en')}catch(e){}
+ show(start);
+ {const ol=document.querySelector('.nights'),now=ol&&ol.querySelector('.now');if(now)ol.scrollLeft=now.offsetLeft-ol.offsetLeft-ol.clientWidth/2+now.clientWidth/2;}
+ const svg=document.querySelector('.mini');const fit=()=>svg.setAttribute('viewBox',innerWidth<=700?'270 14 560 616':'0 0 1100 640');fit();addEventListener('resize',fit);
+
+ for(const L of document.querySelectorAll('.lang')){
+  const pages=[...L.querySelectorAll('.page')],btns=[...L.querySelectorAll('.toc button')];
+  const prev=L.querySelector('.prev'),next=L.querySelector('.nextb'),cnt=L.querySelector('.cnt'),bar=L.querySelector('.prog span');
+  const fa=cnt.dataset.fa==='1',dig=s=>fa?String(s).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]):s;
+  let cur=0;
+  const go=(i,scroll)=>{
+   if(i<0||i>=pages.length)return;
+   const dir=i<cur;pages[cur].hidden=true;btns[cur].classList.add('read');cur=i;
+   const p=pages[i];p.hidden=false;p.classList.remove('enter','back');void p.offsetWidth;p.classList.add('enter');if(dir)p.classList.add('back');
+   btns.forEach((b,k)=>b.setAttribute('aria-current',k===i));
+   prev.disabled=i===0;next.disabled=i===pages.length-1;
+   cnt.textContent=dig(i+1)+' '+cnt.dataset.of+' '+dig(pages.length);
+   bar.style.width=((i+1)/pages.length*100)+'%';
+   {const ol=btns[i].closest('ol');if(ol)ol.scrollLeft=btns[i].offsetLeft-ol.offsetLeft-ol.clientWidth/2+btns[i].clientWidth/2;}
+   if(scroll){const top=L.querySelector('.leaf').getBoundingClientRect().top+scrollY-90;if(scrollY>top)scrollTo({top,behavior:'smooth'})}
+  };
+  btns.forEach((b,k)=>b.addEventListener('click',()=>go(k,true)));
+  prev.addEventListener('click',()=>go(cur-1,true));next.addEventListener('click',()=>go(cur+1,true));
+  L.addEventListener('keydown',e=>{if(e.target.closest('video,audio'))return;if(e.key==='ArrowRight')go(fa?cur-1:cur+1,true);if(e.key==='ArrowLeft')go(fa?cur+1:cur-1,true)});
+  go(0,false);
+ }
+ for(const b of document.querySelectorAll('.copy')){
+  b.addEventListener('click',async()=>{
+   const t=document.getElementById(b.dataset.c).textContent;
+   try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent='Kopiert';setTimeout(()=>b.textContent=o,1500)}catch(e){b.textContent='Bitte markieren und kopieren'}
+  });
+ }
+}
+</script>
+</body>
+</html>
