@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korfu · Tag 2 · Die Nacht, in der Babylon sang · Mit Mehran unterwegs</title>
+<meta name="description" content="Die zweite Nacht auf Korfu, erzählt von Molana: eine Tasse unter grauem Himmel, ein Gewitter am Kap Drastis und eine Bar namens Babylon, in der alle dasselbe Lied sangen. Auf Deutsch, Englisch und Persisch.">
+<link href="fonts/n/fonts.css" rel="stylesheet">
+<style>
+/* VOICE: ein Märchen, nachts erzählt – geheimnisvoll, warm, kostbar
+   IDEA: die aufgeschlagene Seite einer persischen Miniatur-Handschrift: Spitzbogen, Goldrand, Lapis-Nacht
+   PICTURE: Mondnacht am Ionischen Meer im Bogen, Mister Uhu mit leuchtenden Augen, bemalte Steine, Kerze und Ney, goldene Windspiralen (Molana)
+   COLOUR and TYPE: Lapislazuli #0d1b4c, Nachttürkis, Blattgold #d9a441, Granatrot als Akzent; Cinzel Decorative + Marcellus + Spectral + Vazirmatn/Lalezar
+   LAYOUT: Miniatur-Bild oben, Hörleiste mit Sprachen, ruhige Lesespalte, Wissen und Rätsel als Felder, Prüfnotizen am Ende */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f5eedf,#0a1233);--paper:light-dark(#fffaf0,#0f1a42);--ink:light-dark(#1d1f2a,#ede4d3);
+ --mute:light-dark(#5a5d6a,#aab0c6);--lapis:#0d1b4c;--gold:#d9a441;--gold2:#f3d27a;--garnet:#b3263e;--turq:#1f8a8a;
+ --rule:light-dark(#e3d5b9,#25336b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Spectral,Georgia,serif;overflow-x:clip}
+.hero{background:radial-gradient(120% 90% at 50% 0%,#1b2a6b 0%,#0d1b4c 55%,#070e2b 100%);color:#f6ecd8;padding:clamp(18px,3vw,36px) max(4vw,12px) clamp(18px,3vw,32px)}
+.hero .in{max-width:1100px;margin:0 auto}
+.mini{display:block;width:100%;height:auto}
+.mtitle{display:none;text-align:center}.mtitle p{margin:0}.fa-t{font:400 44px/1.2 Lalezar,Vazirmatn,sans-serif;color:var(--gold2)}.m1{font:400 18px Cinzel Decorative,Marcellus,serif;color:#f6ecd8}.m2{font:400 28px/1.15 Marcellus,serif;margin-top:6px!important;text-wrap:balance}.m3{font-size:14px;color:#d8ccb4;margin-top:8px!important}
+@media(max-width:700px){.mtitle{display:block;margin-top:14px}}
+.vcast{max-width:1100px;margin:22px auto 6px;padding:0 max(4vw,12px)}.vh{font:600 22px/1.3 Marcellus,serif;color:var(--lapis);margin:0 0 10px}[dir=rtl].vh{font-family:Vazirmatn,sans-serif}.vcast video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;border:2px solid var(--gold);background:#0b1430}
+.kicker{font:600 14px/1.4 Spectral,serif;color:var(--gold2);text-align:center;margin:14px 0 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);padding:12px max(5vw,16px)}
+.bar .in{max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.bar audio{flex:1 1 300px;height:44px}
+.langs{display:flex;gap:6px}
+.langs button{font:600 15px Spectral,serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--lapis);color:var(--gold2);border-color:var(--gold)}
+.langs button:focus-visible{outline:3px solid var(--garnet);outline-offset:2px}
+.note{font-size:14px;color:var(--mute);margin:0;flex-basis:100%}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.etitle{font:400 clamp(28px,4.4vw,44px)/1.12 Marcellus,serif;margin:0 0 .6em;text-wrap:balance;color:light-dark(var(--lapis),var(--gold2))}
+[lang=fa] .etitle,[lang=fa] h2,[lang=fa] h3{font-family:Lalezar,Vazirmatn,sans-serif;font-weight:400}
+[lang=fa]{font-family:Vazirmatn,sans-serif;line-height:2}
+.recap{font-style:italic;color:var(--mute);border-inline-start:3px solid var(--gold);padding-inline-start:16px}
+h2{font:400 clamp(24px,3vw,30px)/1.2 Marcellus,serif;margin:2.2em 0 .6em;color:light-dark(var(--lapis),var(--gold2))}
+h2::before{content:"✦ ";color:var(--gold)}
+h3{font:600 19px/1.3 Spectral,serif;margin:1.6em 0 .4em;color:light-dark(var(--garnet),#f08a9c)}
+blockquote{margin:1.6em 0;padding:18px 22px;background:light-dark(#ece3cf,#14215a);border:1px solid var(--gold);border-radius:4px}
+blockquote p{margin:.3em 0}
+.fa{font:600 22px/1.9 Vazirmatn,sans-serif;text-align:right;color:light-dark(var(--lapis),var(--gold2))}
+.shortv{margin:1.6em 0;max-width:300px}.shortv video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#0d1b4c;display:block;border:2px solid var(--gold)}
+.shortv figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.facts,.riddle,.review{margin:2.4em 0;padding:clamp(18px,3vw,30px);border-radius:6px}
+.facts{background:var(--lapis);color:#f1e8d8;border:1px solid var(--gold)}.facts h2{color:var(--gold2);margin-top:0}.facts h2::before{content:""}
+.facts li{margin:.5em 0}.facts strong{color:var(--gold2)}
+.riddle{background:light-dark(#f8e2e2,#3a1220);border:2px dashed var(--garnet)}.riddle h2{margin-top:0;color:var(--garnet)}
+.foot{font-size:15px;color:var(--mute);border-top:1px solid var(--rule);padding-top:14px;margin-top:2.4em}
+.review{background:var(--paper);border:1px solid var(--rule)}
+.review h2{margin-top:0}
+.review ol li,.review ul li{margin:.4em 0}
+.copy{font:600 14px Spectral,serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.box{background:light-dark(#f1e7d2,#0b1538);padding:12px 14px;border-radius:4px;margin:.4em 0}
+
+/* series list */
+.series{margin:0 0 2.2em}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
+.sh h2{margin:0;font-size:22px}.sh h2::before{content:""}.sh p{margin:0;color:var(--mute);font-size:14px}
+.nights{list-style:none;margin:0;padding:4px 2px 10px;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+.night{flex:none;scroll-snap-align:start;width:74px;padding:10px 6px;border-radius:10px;text-align:center;border:1px solid var(--rule);background:var(--paper);display:grid;gap:2px}
+.night .nn{font:400 17px/1.1 Marcellus,serif}.night .nd{font-size:13px;color:var(--mute)}.night .ns{font-size:12px;color:var(--mute)}
+.night.later{opacity:.55}
+.night.soon{border-style:dashed;border-color:var(--gold)}
+.night.now{background:var(--lapis);color:var(--gold2);border-color:var(--gold);box-shadow:0 0 0 3px light-dark(#f3d27a66,#d9a44155)}
+.night.now .nd,.night.now .ns{color:#f6ecd8}
+/* book */
+main{max-width:1080px}
+.etitle{max-width:760px}
+.book{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.toc{position:sticky;top:96px}
+.toch{font:600 13px Spectral,serif;color:var(--mute);margin:0 0 8px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.toc button{width:100%;display:flex;gap:10px;align-items:center;text-align:start;min-height:44px;padding:6px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--ink);font:15px/1.3 Spectral,serif;cursor:pointer}
+[lang=fa] .toc button{font-family:Vazirmatn,sans-serif}
+.toc .n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-content:center;border:1px solid var(--gold);font:600 13px Spectral,serif;color:light-dark(var(--lapis),var(--gold2))}
+.toc button:hover{background:light-dark(#efe4cd,#14215a)}
+.toc button[aria-current=true]{background:var(--lapis);color:var(--gold2);border-color:var(--gold)}
+.toc button[aria-current=true] .n{background:var(--gold);color:var(--lapis)}
+.toc button.read .n{background:light-dark(#e9d9b5,#25336b)}
+.toc button:focus-visible,.pb:focus-visible{outline:3px solid var(--garnet);outline-offset:2px}
+.leaf{position:relative;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:clamp(20px,3.4vw,44px);box-shadow:0 18px 40px -28px #0d1b4c80}
+.leaf::before{content:"";position:absolute;inset:8px;border:1px solid light-dark(#e3d5b980,#25336b80);border-radius:6px;pointer-events:none}
+.prog{height:3px;background:var(--rule);border-radius:2px;margin-bottom:18px;overflow:hidden}
+.prog span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--garnet));transition:width .5s ease}
+.page h2{margin-top:0}
+.page>h2+p::first-letter,.page>p.recap+figure+p::first-letter{font:400 3.1em/.8 Marcellus,serif;float:inline-start;margin:.08em .12em 0 0;color:var(--garnet)}
+[lang=fa] .page>h2+p::first-letter{float:none;font:inherit;margin:0;color:inherit}
+.page.facts{background:var(--lapis);color:#f1e8d8;margin:-4px;padding:20px;border-radius:8px;border:1px solid var(--gold)}
+.page.facts h2{color:var(--gold2)}.page.facts strong{color:var(--gold2)}.page.facts h2::before{content:"✦ ";color:var(--gold)}
+.page.riddle{background:light-dark(#f8e2e2,#3a1220);border:2px dashed var(--garnet);margin:-4px;padding:20px;border-radius:8px}
+.page.riddle h2{color:var(--garnet)}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:28px;padding-top:16px;border-top:1px solid var(--rule)}
+.pb{font:600 15px Spectral,serif;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer}
+[lang=fa] .pb{font-family:Vazirmatn,sans-serif}
+.pb.nextb{background:var(--lapis);color:var(--gold2)}
+.pb:disabled{opacity:.35;cursor:default}
+.cnt{font-size:14px;color:var(--mute)}
+@media(max-width:820px){
+ .book{grid-template-columns:minmax(0,1fr)}
+ .toc{position:sticky;top:68px;z-index:4;background:var(--bg);margin:0 calc(-1*max(5vw,16px));padding:6px max(5vw,16px)}
+ .toch{display:none}
+ .toc ol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;padding-bottom:4px}
+ .toc li{flex:none;scroll-snap-align:start}
+ .toc button{width:auto;white-space:nowrap;border-color:var(--rule);border-radius:22px}
+ .toc button .t{max-width:160px;overflow:hidden;text-overflow:ellipsis}
+ .bar{position:static}
+}
+@media(prefers-reduced-motion:no-preference){
+ .page.enter{animation:turn .6s cubic-bezier(.2,.7,.2,1)}
+ .page.enter.back{animation-name:turnb}
+ @keyframes turn{from{opacity:0;transform:translateX(28px) rotateY(-8deg);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+ @keyframes turnb{from{opacity:0;transform:translateX(-28px) rotateY(8deg);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+ .leaf{perspective:1200px}
+ .page.enter h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:8px;animation:line .9s ease forwards;transform-origin:left;transform:scaleX(0)}
+ [lang=fa] .page.enter h2::after{transform-origin:right;background:linear-gradient(270deg,var(--gold),transparent)}
+ @keyframes line{to{transform:scaleX(1)}}
+ .night.now{animation:pulse 3s ease-in-out infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 3px #d9a44155}50%{box-shadow:0 0 0 7px #d9a44122}}
+}
+
+@media(max-width:600px){body{font-size:16px}.fa{font-size:19px}}
+@media(prefers-reduced-motion:no-preference){
+ .tw{animation:tw 3s ease-in-out infinite}.tw:nth-child(3n){animation-delay:1s}.tw:nth-child(3n+1){animation-delay:2s}
+ @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+ .flame{transform-origin:center bottom;transform-box:fill-box;animation:fl 1.6s ease-in-out infinite}@keyframes fl{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.12) skewX(3deg)}}
+ .wind{stroke-dasharray:14 10;animation:wd 6s linear infinite}@keyframes wd{to{stroke-dashoffset:-240}}
+ .eyes{animation:gl 4s ease-in-out infinite}@keyframes gl{0%,100%{opacity:.85}50%{opacity:1}}
+}
+.nightnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:1100px;margin:18px auto;padding:0 max(4vw,12px)}.nightnav .pn{border:1px solid var(--gold);color:var(--lapis);border-radius:22px;padding:9px 16px;text-decoration:none;font-weight:600}.nightnav .all{background:var(--gold);color:#0d1b4c}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<svg class="mini" viewBox="0 0 1100 640" role="img" aria-label="Persische Miniatur: Gewitternacht am Meer in einem goldenen Spitzbogen, eine Strohhütte mit Nardbrett, Kerze und Ney, goldene Windspiralen">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1440"/><stop offset=".6" stop-color="#16306e"/><stop offset="1" stop-color="#1f5b7a"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4f72"/><stop offset="1" stop-color="#0c2447"/></linearGradient>
+  <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a26a"/><stop offset="1" stop-color="#7d5a35"/></linearGradient>
+  <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8e"/><stop offset=".5" stop-color="#d9a441"/><stop offset="1" stop-color="#a8741f"/></linearGradient>
+  <radialGradient id="moonG"><stop offset="0" stop-color="#fff6d8"/><stop offset=".7" stop-color="#f3d27a" stop-opacity=".35"/><stop offset="1" stop-color="#f3d27a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="eyeG"><stop offset="0" stop-color="#fff8c9"/><stop offset=".55" stop-color="#ffd34d"/><stop offset="1" stop-color="#e08a16"/></radialGradient>
+  <radialGradient id="candleG"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+  <clipPath id="arch"><path d="M300 610 V250 C300 140 430 80 550 40 C670 80 800 140 800 250 V610Z"/></clipPath>
+  <pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#0f2161"/><path d="M20 2 L38 20 L20 38 L2 20Z" fill="none" stroke="#d9a441" stroke-width="1.2" opacity=".55"/><circle cx="20" cy="20" r="4" fill="#1f8a8a"/><circle cx="0" cy="0" r="3" fill="#b3263e"/><circle cx="40" cy="0" r="3" fill="#b3263e"/><circle cx="0" cy="40" r="3" fill="#b3263e"/><circle cx="40" cy="40" r="3" fill="#b3263e"/></pattern>
+  <g id="star"><path d="M0 -6 L1.6 -1.6 L6 0 L1.6 1.6 L0 6 L-1.6 1.6 L-6 0 L-1.6 -1.6Z" fill="#f6dc8e"/></g>
+ </defs>
+ <!-- page with tile margins -->
+ <rect x="10" y="10" width="1080" height="620" rx="6" fill="url(#tile)"/>
+ <rect x="10" y="10" width="1080" height="620" rx="6" fill="none" stroke="url(#goldG)" stroke-width="6"/>
+ <rect x="26" y="26" width="1048" height="588" rx="4" fill="none" stroke="#d9a441" stroke-width="1.5" opacity=".7"/>
+ <!-- side panels with title -->
+ <g fill="#f6ecd8" text-anchor="middle">
+  <text x="160" y="150" font-family="Lalezar,Vazirmatn,sans-serif" font-size="58" fill="#f3d27a">کورفو</text>
+  <text x="160" y="196" font-family="Cinzel Decorative,Marcellus,serif" font-size="20" letter-spacing="1">Korfu · Tag 2</text>
+  <path d="M90 222 H230" stroke="#d9a441" stroke-width="1.5"/>
+  <text x="160" y="268" font-family="Marcellus,serif" font-size="30">Die Nacht,</text>
+  <text x="160" y="306" font-family="Marcellus,serif" font-size="30">in der Babylon</text>
+  <text x="160" y="344" font-family="Marcellus,serif" font-size="30">sang</text>
+  <use href="#star" x="160" y="392" transform="translate(0 0)"/>
+  <text x="160" y="440" font-family="Spectral,serif" font-style="italic" font-size="17" fill="#d8ccb4">Molana erzählt</text>
+  <text x="160" y="464" font-family="Spectral,serif" font-style="italic" font-size="17" fill="#d8ccb4">drei Wunder einer Insel</text>
+  <text x="940" y="150" font-family="Cinzel Decorative,Marcellus,serif" font-size="22" fill="#f3d27a">Mit Mehran</text>
+  <text x="940" y="180" font-family="Cinzel Decorative,Marcellus,serif" font-size="22" fill="#f3d27a">unterwegs</text>
+  <path d="M870 204 H1010" stroke="#d9a441" stroke-width="1.5"/>
+  <text x="940" y="244" font-family="Marcellus,serif" font-size="20">Samstag</text>
+  <text x="940" y="274" font-family="Marcellus,serif" font-size="20">26. September 2026</text>
+  <text x="940" y="332" font-family="Lalezar,Vazirmatn,sans-serif" font-size="30" fill="#f3d27a">بشنو این نی</text>
+  <text x="940" y="372" font-family="Spectral,serif" font-style="italic" font-size="16" fill="#d8ccb4">Höre die Rohrflöte</text>
+  
+ </g>
+ <!-- arch scene -->
+ <g clip-path="url(#arch)">
+  <rect x="300" y="30" width="500" height="600" fill="url(#sky)"/>
+  <circle cx="660" cy="170" r="90" fill="url(#moonG)"/>
+  <path d="M660 128 A42 42 0 1 0 660 212 A32 32 0 1 1 660 128Z" fill="#fff1c4"/>
+  <g>
+   <use class="tw" href="#star" x="360" y="140"/><use class="tw" href="#star" x="420" y="100"/><use class="tw" href="#star" x="500" y="160"/>
+   <use class="tw" href="#star" x="560" y="90"/><use class="tw" href="#star" x="740" y="230"/><use class="tw" href="#star" x="460" y="230"/>
+   <use class="tw" href="#star" x="380" y="260"/><use class="tw" href="#star" x="610" y="250"/><use class="tw" href="#star" x="760" y="120"/>
+  </g>
+  <path d="M300 330 C380 300 460 312 520 326 C580 310 640 296 700 316 C740 306 780 312 800 320 V360 H300Z" fill="#132a58"/>
+  <rect x="300" y="350" width="500" height="120" fill="url(#sea)"/>
+  <path d="M630 362 H690 M610 380 H710 M640 398 H680 M620 416 H700" stroke="#f3d27a" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M300 456 C420 440 520 452 620 446 C700 440 760 450 800 444 V630 H300Z" fill="url(#sand)"/>
+  <!-- wind of Molana -->
+  <g fill="none" stroke="#f3d27a" stroke-width="2.2" stroke-linecap="round" opacity=".85">
+   <path class="wind" d="M310 220 C380 180 430 260 500 220 S620 170 680 230 S780 260 800 210"/>
+   <path class="wind" d="M300 290 C360 270 400 320 470 300 C520 286 540 250 580 262 C620 274 610 310 650 300"/>
+   <path d="M500 220 C520 200 545 212 540 230 C536 244 516 244 514 232" stroke-width="2"/>
+   <path d="M650 300 C668 286 690 296 686 312 C682 324 664 324 662 314" stroke-width="2"/>
+  </g>
+  <!-- storm cloud and rain -->
+  <g opacity=".9"><path d="M330 150 C330 120 370 110 390 128 C400 100 450 96 466 124 C486 110 520 120 516 150Z" fill="#3a4a78"/>
+  <path d="M430 152 L414 186 L430 186 L416 222" fill="none" stroke="#f3d27a" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#9fb4e0" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M350 165 l-8 22 M380 170 l-8 22 M470 165 l-8 22 M500 170 l-8 22 M360 205 l-8 22 M490 205 l-8 22"/></g></g>
+  <!-- straw hut with nard board -->
+  <g transform="translate(560 520)">
+   <ellipse cx="0" cy="64" rx="120" ry="16" fill="#000" opacity=".3"/>
+   <rect x="-90" y="-10" width="180" height="70" fill="#6b4529"/>
+   <rect x="-26" y="10" width="52" height="50" fill="#2a1a0e"/>
+   <path d="M-120 -4 L0 -92 L120 -4Z" fill="#c9a24a"/>
+   <path d="M-100 -12 L-20 -72 M-60 -10 L10 -66 M-20 -8 L40 -54 M20 -6 L70 -40 M60 -6 L96 -26" stroke="#8a6a2a" stroke-width="3"/>
+   <rect x="-70" y="30" width="34" height="22" rx="2" fill="#d9a441"/><path d="M-66 32 l4 18 l4 -18 l4 18 l4 -18 l4 18 l4 -18" fill="none" stroke="#6b4529" stroke-width="2"/>
+   <circle cx="44" cy="40" r="6" fill="#f6ecd8"/><circle cx="58" cy="44" r="6" fill="#1d1f2a"/>
+  </g>
+  <!-- candle and ney -->
+  <g transform="translate(796 500)">
+   <circle cx="-34" cy="-30" r="44" fill="url(#candleG)"/>
+   <rect x="-44" y="-10" width="20" height="56" rx="3" fill="#f4ead0"/>
+   <path class="flame" d="M-34 -32 C-26 -22 -28 -12 -34 -10 C-40 -12 -42 -22 -34 -32Z" fill="#ffcf5a"/>
+  </g>
+  <g transform="translate(330 470) rotate(-18)"><rect x="0" y="-6" width="150" height="12" rx="6" fill="#c58f45"/><rect x="0" y="-7" width="12" height="14" fill="#d9a441"/><rect x="138" y="-7" width="12" height="14" fill="#d9a441"/><circle cx="60" cy="0" r="2.4" fill="#4a2c12"/><circle cx="78" cy="0" r="2.4" fill="#4a2c12"/><circle cx="96" cy="0" r="2.4" fill="#4a2c12"/><circle cx="114" cy="0" r="2.4" fill="#4a2c12"/></g>
+ </g>
+ <!-- arch frame -->
+ <path d="M300 610 V250 C300 140 430 80 550 40 C670 80 800 140 800 250 V610" fill="none" stroke="url(#goldG)" stroke-width="10"/>
+ <path d="M286 610 V246 C286 130 420 66 550 24 C680 66 814 130 814 246 V610" fill="none" stroke="#d9a441" stroke-width="2"/>
+ <circle cx="550" cy="24" r="7" fill="#f3d27a"/>
+ <g fill="#d9a441"><circle cx="300" cy="610" r="6"/><circle cx="800" cy="610" r="6"/></g>
+</svg>
+<div class="mtitle"><p class="fa-t" lang="fa" dir="rtl">کورفو</p><p class="m1">Korfu · Tag 2 · Samstag, 26. September 2026</p><p class="m2">Die Nacht, in der Babylon sang</p><p class="m3">Mit Mehran unterwegs</p></div>
+<p class="kicker"><a href="index.html" style="color:inherit">← mehranunterwegs.de</a> · <a href="naechte.html?modus=lesen#tag-2" style="color:inherit">Alle Nächte</a></p>
+</div></header>
+
+<div class="bar"><div class="in">
+ <div class="langs" role="group" aria-label="Sprache">
+  <button data-l="de" aria-pressed="true">Deutsch</button>
+  <button data-l="en" aria-pressed="false">English</button>
+  <button data-l="fa" aria-pressed="false">فارسی</button>
+ </div>
+</div></div>
+
+<main>
+<nav class="series nightnav" aria-label="Nächte"><a class="pn" href="naechte.html?modus=lesen#tag-1" data-k="prev">‹ Vorige Nacht</a><a class="pn all" href="naechte.html?modus=lesen#tag-2" data-k="all">Alle Nächte</a><a class="pn" href="naechte.html?modus=lesen#tag-3" data-k="next">Nächste Nacht ›</a></nav>
+<div class="lang" data-l="de" lang="de"><h1 class="etitle">Korfu · Tag 2 · Samstag, 26. September 2026 – Die Nacht, in der Babylon sang</h1><div class="book"><nav class="toc" aria-label="Kapitel"><p class="toch">Kapitel</p><ol><li><button type="button" data-i="0"><span class="n">1</span><span class="t">Prolog</span></button></li><li><button type="button" data-i="1"><span class="n">2</span><span class="t">Die Nacht beginnt</span></button></li><li><button type="button" data-i="2"><span class="n">3</span><span class="t">Die Tasse unter dem grauen Himmel</span></button></li><li><button type="button" data-i="3"><span class="n">4</span><span class="t">Das Gewitter am Kap Drastis</span></button></li><li><button type="button" data-i="4"><span class="n">5</span><span class="t">Babylon singt</span></button></li><li><button type="button" data-i="5"><span class="n">6</span><span class="t">Der letzte Song</span></button></li><li><button type="button" data-i="6"><span class="n">7</span><span class="t">Wissen zum Land: Korfu</span></button></li><li><button type="button" data-i="7"><span class="n">8</span><span class="t">Das Rätsel der Woche</span></button></li><li><button type="button" data-i="8"><span class="n">9</span><span class="t">Und als der Morgen dämmerte …</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><p class="recap"><strong>Bisher geschah …</strong> Mehran und Andrea sind auf Korfu gelandet, der Insel, die zweimal fragt. Am Canal d'Amour hat sie ihnen ihre erste Frage gestellt. Heute Nacht erzählt Molana, wie die Insel die beiden prüfte, mit Wolken, mit Donner und zuletzt mit Liedern.</p>
+</section><section class="page" data-i="1" hidden><h2>Die Nacht beginnt</h2>
+<p>O du, der du zuhörst, rück näher ans Licht. Die Kerze brennt, die Ney liegt bereit, und draußen klopft noch ein wenig Regen an die Läden, als wolle er auch zuhören.</p>
+<p>Man nannte mich Dschalāl ad-Dīn. Meine Schüler nannten mich Molana, unseren Meister. Seit achthundert Jahren bin ich Wind, und der Wind ist der älteste Erzähler der Welt. Heute Nacht aber muss ich dir etwas gestehen, bevor ich erzähle. Denn an diesem Tag war ich nicht nur Zeuge. Ich war ein Teil der Geschichte. Und nicht immer der freundlichste.</p>
+<p>Höre also von dem Samstag, an dem auf einer grünen Insel drei Wunder geschahen: das Wunder der Tasse, das Wunder des Gewitters und das Wunder von Babylon.</p>
+</section><section class="page" data-i="2" hidden><h2>Das erste Wunder: Die Tasse unter dem grauen Himmel</h2>
+<p>Es war der sechsundzwanzigste Tag des Septembermonats, in Sidari an der Nordküste der Insel. Der Himmel hatte sich eine graue Decke über das Meer gezogen, so wie sich ein alter Mann am Morgen noch einmal die Decke über die Ohren zieht. „Sechsundzwanzig, Freitag, September“, sagte Mehran in die Kamera, und der Tag lächelte nachsichtig, denn es war Samstag. Wer reist, verliert zuerst die Wochentage. Das ist kein Fehler, o Freund. Das ist der Anfang der Freiheit.</p>
+<p>„Guten Morgen“, sagte er dann. Und Andrea brachte zwei Tassen.</p>
+<p>Nun weiß ich, dass du eine Tasse Kaffee für eine Kleinigkeit hältst. Aber ich, der Wind, habe gesehen, wie Mehran den Deckel öffnete, wie der Dampf aufstieg und sich in der kühlen Luft kräuselte, und wie er prüfte, ob die Wärme richtig sei. Eine gute Temperatur, sagte er zufrieden. Und genau das war das erste Wunder: Unter einem grauen Himmel fand ein Mann die richtige Wärme in seinen Händen. Wer am Morgen die Wärme in einer Tasse findet, muss nicht warten, bis die Sonne sie ihm schenkt.</p>
+<p>Später gingen die beiden einkaufen. Es ging um Fisch und um Wein, und darum, ob es den Wein auch in kleineren Flaschen gebe. „Natürlich gibt es kleinere Flaschen“, versicherte man ihnen. Ich lachte leise in den Gassen. Denn so ist der Mensch: Er fragt nach kleineren Flaschen und hofft heimlich auf ein größeres Glück.</p>
+</section><section class="page" data-i="3" hidden><h2>Das zweite Wunder: Das Gewitter am Kap Drastis</h2>
+<p>Am Nachmittag fuhren sie nach Nordwesten, dorthin, wo die Insel endet und der Himmel beginnt: zum Kap Drastis. Dort stehen weiße Klippen im Meer, so steil, als hätte ein Riese sie mit dem Messer aus dem Land geschnitten. Andrea stieg über die glatten Felsen ins Wasser und ließ sich von den Wellen schaukeln, als wäre sie dort zu Hause. Mehran stand am Ufer und filmte, und das Meer rauschte wie ein Publikum, das klatscht.</p>
+<p>Und nun, o Zuhörer, kommt mein Geständnis.</p>
+<p>Ich sah die beiden dort, so ruhig, so zufrieden, und ich wurde neugierig. Ich wollte wissen, wie ihre Liebe klingt, wenn der Himmel laut wird. Also rief ich die Wolken zusammen, wie ein Hirte seine Herde. Ich ließ den Donner über das Wasser rollen. Ich warf den Regen gegen die Klippen, so heftig, dass von den Hängen braune Bäche herabstürzten, über Holzstufen und durch das Schilf, als wolle die Erde selbst ins Meer flüchten.</p>
+<p>Die beiden suchten Schutz. Am Ufer stand eine kleine Hütte mit einem Dach aus Stroh, sie gehörte einem Verleih für Boote und Wassertaxis. Der Besitzer war nicht da, alles war verschlossen und verriegelt. Doch was soll ein Mensch tun, wenn der Himmel über ihm zerbricht? Mehran und Andrea schlüpften hinein, so wie man ein Märchen betritt: ohne Erlaubnis und mit klopfendem Herzen.</p>
+<p>Unter dem Strohdach sah Mehran in die Kamera, das Gesicht nass, die Augen funkelnd, und sprach eine Botschaft in die Welt hinaus: „Falls ihr unsere Nachricht hört, bitte helft uns.“ Ich, der Wind, habe diese Flaschenpost als Erster gehört. Und ich habe gelacht, denn wer so um Hilfe ruft, braucht keine.</p>
+<p>Und weißt du, was die beiden dann taten, mitten in meinem Sturm? Sie fanden ein altes Brett mit Dreiecken aus Holz, schwarze und weiße Steine, zwei Würfel und eine Schale mit bunten Süßigkeiten. Und sie spielten Nard.</p>
+<p>Da horchte ich auf, o Freund. Denn dieses Spiel kenne ich. In Persien erzählt man, der weise Bozorgmehr habe es erfunden, als ein König aus Indien dem Schah ein Rätsel schickte. Das Brett sei die Erde, die Würfel seien die Sterne, und die Steine seien wir Menschen, die vom Schicksal hin und her geschoben werden und doch mit jedem Zug selbst entscheiden. Seitdem, sagt man, spielt der Mensch Nard, um zu lernen: Das Glück wirft die Würfel, aber den Zug machst du.</p>
+<p>Bald bekamen sie Besuch. Ein anderes Paar, ebenso nass, ebenso lachend, hatte sich vor dem Regen in dieselbe Hütte gerettet. Vier Fremde unter einem Strohdach, und nach ein paar Minuten waren sie keine Fremden mehr. Mehr als eine Stunde dauerte mein Sturm. Und mehr als eine Stunde wurde gewürfelt, gelacht und erzählt. Wer am Ende gewonnen hat? Das, o Zuhörer, hat der Wind vergessen. Oder er verrät es nicht.</p>
+<p>Da schämte ich mich ein wenig, ich, der alte Wind. Denn ich hatte eine Prüfung gemacht, und die beiden hatten sie bestanden, ohne zu wissen, dass es eine Prüfung war. So sind die schönsten Antworten: Man gibt sie, ohne die Frage zu kennen.</p>
+<p>Doch die Insel hatte noch eine zweite Prüfung. Als der Regen nachließ, mussten die beiden den Hang wieder hinauf, und der Weg war zu Lehm geworden, glatt wie Seife. Ein Schritt nach oben, zwei Schritte nach unten. Wieder und wieder lagen sie flach auf der Erde, und jedes Mal lachten sie lauter. Bis Mehran einen Ast von einem Baum nahm und Andrea einen zweiten. Mit diesen Stöcken stiegen sie hinauf wie zwei alte Pilger auf dem Weg nach Konya.</p>
+<p>Ich sah ihnen nach und dachte: Ein Stock ist nichts anderes als ein Freund, den man aus dem Wald borgt. Und wer fällt und lacht, ist nicht gefallen. Er hat nur kurz die Erde umarmt.</p>
+<p>Als sie endlich oben ankamen, voller Lehm bis zu den Knien, glänzten unten die Felsen wie frisch gewaschene Gesichter. Die Insel sagte nichts. Aber ich hörte, wie sie sich etwas merkte.</p>
+</section><section class="page" data-i="4" hidden><h2>Das dritte Wunder: Babylon singt</h2>
+<p>Am Abend gingen Mehran und Andrea in eine Bar in Sidari, die einen sehr alten Namen trägt: Babylon.</p>
+<p>Ich kenne Babylon, o Freund. Ich bin durch seine Gärten geweht, als sie noch hingen. Und ich kenne die alte Geschichte vom Turm, den die Menschen bis in den Himmel bauen wollten, und von dem Tag, an dem sie einander nicht mehr verstanden, weil jeder eine andere Sprache sprach. Seitdem, so erzählt man, sucht die Menschheit nach dem einen Lied, das alle wieder verstehen.</p>
+<p>In dieser Nacht in Sidari habe ich es gefunden.</p>
+<p>Ein Sänger stand auf der kleinen Bühne, mit einer Stimme so warm wie ein Ofen im Winter, und rief die Menschen nach vorn. Einen nach dem anderen. „Komm schon, Ray!“, rief er, denn jemand hatte Ray heimlich auf die Liste geschrieben. „Du bekommst jetzt die besten fünf Minuten deines Lebens!“ Und Ray, der eben noch so tat, als wäre er gar nicht hier, ging nach vorn. Alle lachten, und niemand lachte über ihn. Das ist ein Unterschied, den nur gute Abende kennen.</p>
+<p>Dann sangen sie. Santiago und Albertino. Suzanne. Menschen aus England, aus Spanien, aus Holland, aus Deutschland. „Don't Be Cruel“. „American Pie“. „My Girl“. Und als der Sänger „Your Song“ anstimmte, „I hope you don't mind …“, sah ich, wie Mehran Andrea anschaute. Ein Satz fiel an diesem Abend: „Für Andrea.“ Mehr verrate ich nicht. Manche Dinge gehören nur zwei Menschen und dem Wind.</p>
+<p>Und da geschah das dritte Wunder: In Babylon sprachen alle eine andere Sprache, und doch sangen alle dasselbe Lied. Der Turm war wieder ganz. Nicht aus Ziegeln, sondern aus Stimmen.</p>
+<p>Zwischendurch scherzte der Sänger, man müsse sich gut versichern, bevor man mit Feuer an der Stange tanze. Ich, der Wind, hätte beinahe die Kerzen ausgeblasen vor Lachen.</p>
+<h3>Die Geschichte vom alten Harfenspieler</h3>
+<p><em>Diese Geschichte steht wirklich in meinem Masnavi, im ersten Buch. Hier erzähle ich sie mit eigenen Worten nach.</em></p>
+<p>Es lebte einst in Medina ein Harfenspieler. Als er jung war, sang er so schön, dass die Nachtigallen verstummten, um ihm zuzuhören. Doch die Jahre vergingen. Seine Stimme wurde brüchig, seine Finger steif, und niemand wollte ihn mehr hören. Arm und allein ging er eines Tages hinaus zum Friedhof. „Die Menschen wollen mich nicht mehr“, sagte er. „So spiele ich heute für Gott allein, und mein Lohn soll sein, was Er mir gibt.“ Er spielte, bis er weinte, und schlief auf einem Grab ein.</p>
+<p>In derselben Stunde hörte der Kalif Omar im Traum eine Stimme: „Geh zum Friedhof. Dort schläft ein Diener, den ich liebe. Gib ihm Gold.“ Omar ging hinaus und suchte lange, doch er fand nur den alten Harfenspieler. Er weckte ihn sanft und legte ihm das Gold in die Hand. Da weinte der alte Mann so sehr, dass er die Harfe zerbrach. Denn er begriff: Der größte Zuhörer hatte ihm die ganze Zeit zugehört.</p>
+<p>Verstehst du nun, o Zuhörer, warum ich in Babylon so still wurde? Ray war kein großer Sänger. Suzanne auch nicht. Aber jeder, der sich traut, vor anderen zu singen, singt in Wahrheit für einen Zuhörer, den er nicht sieht. Und wer mit dem ganzen Herzen singt, singt nie falsch.</p>
+</section><section class="page" data-i="5" hidden><h2>Der letzte Song</h2>
+<p>Kurz vor Mitternacht sang der Sänger ein letztes Lied: „Don't Let the Sun Go Down on Me“. Lass die Sonne nicht über mir untergehen. Die Menschen hielten ihre Gläser hoch, und für einen Augenblick war Babylon ein einziges Herz.</p>
+<p>Da nahm ich, der Wind, die Ney und spielte leise unter dem Lied, so leise, dass nur die Kerzen es hörten:</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">نی حریف هر که از یاری برید<br>پرده‌هایش پرده‌های ما درید</p>
+<p>„Die Ney ist Gefährtin aller, die von einem Freund getrennt sind. Ihre Weisen zerreißen die Schleier vor unseren Herzen.“
+<em>(Masnavi, Buch 1, Vers 11)</em></p>
+</blockquote>
+<p>So ist es mit jedem guten Lied, o Freund. Es zerreißt einen Schleier. Und dahinter steht kein Fremder, sondern ein Mensch, der genauso fühlt wie du.</p>
+</section><section class="page facts" data-i="6" hidden><h2>Wissen zum Land: Korfu</h2>
+<ul>
+<li><strong>Kap Drastis:</strong> Das Kap liegt an der äußersten Nordwestspitze Korfus, hinter dem Dorf Peroulades. Seine Klippen fallen senkrecht ins Meer, deshalb kann man von oben nicht hinabsteigen.</li>
+<li><strong>Bildhauer Wind und Wasser:</strong> Die Klippen von Sidari bis Peroulades bestehen aus Sand- und Kalkstein. Meer und Wind tragen sie ständig ab, und so entstehen die seltsamen Formen.</li>
+<li><strong>Nur bei ruhigem Wetter:</strong> Zu den Buchten am Kap Drastis fahren kleine Boote, aber nur, wenn das Wetter sehr gut ist.</li>
+<li><strong>Canal d'Amour:</strong> Eine Legende sagt, dass Paare, die gemeinsam durch den Kanal schwimmen, für immer zusammenbleiben. Bei rauer See sind die Wellen dort allerdings kräftig.</li>
+<li><strong>Das ganze Video vom Tag:</strong> <a href="https://www.youtube.com/watch?v=-SWmGKBTM4U">Und plötzlich ein Unwetter kam auf Korfu! Unerwartete Klänge in Sidari</a></li>
+<li><strong>Ein Wort zum Mitnehmen:</strong> <em>Kalispéra</em> (Καλησπέρα) heißt „Guten Abend“.</li>
+</ul>
+<h2>Wissen aus dem Orient</h2>
+<ul>
+<li><strong>Der alte Harfenspieler</strong> (persisch <em>Pir-e Changi</em>) ist eine der bekanntesten Geschichten aus dem ersten Buch des Masnavi.</li>
+<li><strong>Babylon</strong> lag am Euphrat im heutigen Irak. Die Geschichte vom Turmbau erzählt, wie die Menschen ihre gemeinsame Sprache verloren.</li>
+</ul>
+</section><section class="page riddle" data-i="7" hidden><h2>Das Rätsel der Woche</h2>
+<p><strong>Was gehört dir allein, und doch benutzen es andere viel öfter als du?</strong> Schreibt eure Antwort in die Kommentare. Molana verrät die Lösung an Tag 3. Ein Hinweis: In Babylon wurde es an diesem Abend oft gerufen.</p>
+</section><section class="page" data-i="8" hidden><h2>Und als der Morgen dämmerte …</h2>
+<p>Als die Musik verstummt war und die Stühle schon auf den Tischen standen, blieb Andrea an der Tür stehen. Auf der leeren Bühne lag etwas, das vorher nicht dort gelegen hatte. Ein schmales Rohr aus hellem Schilf, mit sieben Löchern. Eine Ney.</p>
+<p>Niemand in der Bar wusste, wem sie gehörte. Der Sänger zuckte mit den Schultern. Der Wirt schüttelte den Kopf. Nur an der Ney hing ein kleiner Zettel, und darauf stand in einer Schrift, die von rechts nach links lief, ein einziger Satz.</p>
+<p>Mehran nahm den Zettel in die Hand. Er las ihn. Und er wurde ganz still.</p>
+<p>Doch sieh, über dem Meer wird der Himmel schon blass, und die erste Möwe ruft den Morgen. Eine Geschichte, die man im Tageslicht erzählt, verliert ihren Zauber.</p>
+<p>Und als der Morgen über Korfu dämmerte, legte Molana die Ney beiseite und schwieg.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p>„Höre die Rohrflöte. Sie klagt nicht, um von Trennung zu erzählen – ihre Klage ist schon die Geschichte der Trennung.“
+<em>(Masnavi, Buch 1, Vers 1 · Übersetzung: Mehran)</em></p>
+</blockquote><div class="foot"><p><strong>Tag 3 erscheint am Sonntag.</strong> Abonniere den Newsletter, damit du erfährst, was auf dem Zettel stand.</p>
+<p><em>Molana erzählt in dieser Serie als Figur. Seine Worte in der Geschichte sind Dichtung in seinem Geist. Echte Rumi-Verse und Geschichten aus dem Masnavi sind gekennzeichnet.</em></p></div>
+</section><div class="pager"><button type="button" class="pb prev">← Zurück</button><span class="cnt" data-of="von" data-fa="0" data-n="9"></span><button type="button" class="pb nextb">Weiter →</button></div></div></div></div>
+<div class="lang" data-l="en" lang="en" hidden><h1 class="etitle">Corfu · Day 2 · Saturday, 26 September 2026 – The Night Babylon Sang</h1><div class="book"><nav class="toc" aria-label="Chapters"><p class="toch">Chapters</p><ol><li><button type="button" data-i="0"><span class="n">1</span><span class="t">Prologue</span></button></li><li><button type="button" data-i="1"><span class="n">2</span><span class="t">The night begins</span></button></li><li><button type="button" data-i="2"><span class="n">3</span><span class="t">A cup beneath a grey sky</span></button></li><li><button type="button" data-i="3"><span class="n">4</span><span class="t">The storm at Cape Drastis</span></button></li><li><button type="button" data-i="4"><span class="n">5</span><span class="t">Babylon sings</span></button></li><li><button type="button" data-i="5"><span class="n">6</span><span class="t">The last song</span></button></li><li><button type="button" data-i="6"><span class="n">7</span><span class="t">Knowing the land: Corfu</span></button></li><li><button type="button" data-i="7"><span class="n">8</span><span class="t">Riddle of the week</span></button></li><li><button type="button" data-i="8"><span class="n">9</span><span class="t">And as dawn broke …</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><p class="recap"><strong>Previously …</strong> Mehran and Andrea have landed on Corfu, the island that asks twice. At the Canal d'Amour it asked them its first question. Tonight, Molana tells how the island tested the two of them: with clouds, with thunder, and at last with songs.</p>
+</section><section class="page" data-i="1" hidden><h2>The night begins</h2>
+<p>O you who listen, come closer to the light. The candle is burning, the ney is waiting, and outside a little rain still taps at the shutters, as if it wished to listen too.</p>
+<p>They called me Jalāl ad-Dīn. My students called me Molana, our master. For eight hundred years I have been wind, and the wind is the oldest storyteller in the world. But tonight, before I begin, I must confess something. On this day I was not only a witness. I was part of the story. And not always the kindest part.</p>
+<p>Hear, then, of the Saturday when three wonders happened on a green island: the wonder of the cup, the wonder of the storm, and the wonder of Babylon.</p>
+</section><section class="page" data-i="2" hidden><h2>The first wonder: A cup beneath a grey sky</h2>
+<p>It was the twenty-sixth day of September, in Sidari on the island's northern coast. The sky had pulled a grey blanket over the sea, the way an old man pulls the covers over his ears one more time in the morning. "Twenty-six, Friday, September," Mehran told the camera, and the day smiled forgivingly, for it was Saturday. Whoever travels loses the weekdays first. That is no mistake, my friend. It is the beginning of freedom.</p>
+<p>"Good morning," he said. And Andrea brought two cups.</p>
+<p>You may think a cup of coffee is a small thing. But I, the wind, watched Mehran lift the lid, watched the steam rise and curl in the cool air, watched him test whether the warmth was just right. A good temperature, he said, content. And that was the first wonder: beneath a grey sky, a man found the right warmth in his own hands. Whoever finds warmth in a cup in the morning need not wait for the sun to give it.</p>
+<p>Later the two went shopping. There was talk of fish and of wine, and whether the wine came in smaller bottles. "Of course you can find smaller bottles," someone assured them. I laughed softly in the lanes. For that is how people are: they ask for smaller bottles and secretly hope for a larger happiness.</p>
+</section><section class="page" data-i="3" hidden><h2>The second wonder: The storm at Cape Drastis</h2>
+<p>In the afternoon they drove north-west, to where the island ends and the sky begins: to Cape Drastis. White cliffs stand there in the sea, so steep that a giant might have cut them from the land with a knife. Andrea climbed over the smooth rocks into the water and let the waves rock her, as if she had always lived there. Mehran stood on the shore filming, and the sea roared like an audience applauding.</p>
+<p>And now, o listener, comes my confession.</p>
+<p>I saw the two of them there, so calm, so content, and I grew curious. I wanted to know how their love would sound when the sky grew loud. So I gathered the clouds like a shepherd gathers his flock. I rolled thunder across the water. I flung rain against the cliffs, so hard that brown torrents came rushing down the slopes, over wooden steps and through the reeds, as if the earth itself wanted to flee into the sea.</p>
+<p>The two looked for shelter. On the shore stood a little hut with a roof of straw, belonging to a boat and water-taxi rental. The owner was away, and everything was locked and bolted. But what is a person to do when the sky breaks open above them? Mehran and Andrea slipped inside, the way one steps into a fairy tale: without permission and with a pounding heart.</p>
+<p>Under the straw roof Mehran looked into the camera, his face wet, his eyes sparkling, and sent a message out into the world: "If you hear our message, please help us." I, the wind, was the first to hear this message in a bottle. And I laughed, for anyone who calls for help like that needs none.</p>
+<p>And do you know what the two of them did then, in the middle of my storm? They found an old board with wooden triangles, black and white stones, two dice and a bowl of colourful sweets. And they played nard, which you call backgammon.</p>
+<p>Then I pricked up my ears, my friend. For I know this game. In Persia they say the wise Bozorgmehr invented it when a king of India sent the Shah a riddle. The board is the earth, the dice are the stars, and the stones are us humans, pushed back and forth by fate, yet choosing for ourselves with every move. Ever since, they say, people play nard to learn this: luck throws the dice, but the move is yours.</p>
+<p>Soon they had visitors. Another couple, just as wet and just as full of laughter, had fled the rain into the same hut. Four strangers under one straw roof, and after a few minutes they were strangers no more. My storm lasted more than an hour. And for more than an hour they rolled dice, laughed and told stories. Who won in the end? That, o listener, the wind has forgotten. Or he will not say.</p>
+<p>Then I felt a little ashamed, I, the old wind. I had set a test, and they had passed it without knowing it was a test. That is how the most beautiful answers are given: without knowing the question.</p>
+<p>But the island had a second test. When the rain eased, the two had to climb back up the slope, and the path had turned to clay, slippery as soap. One step up, two steps down. Again and again they lay flat on the ground, and each time they laughed louder. Until Mehran broke a branch from a tree, and Andrea a second one. With these sticks they climbed up like two old pilgrims on the road to Konya.</p>
+<p>I watched them go and thought: a stick is nothing but a friend you borrow from the forest. And whoever falls and laughs has not fallen. He has only embraced the earth for a moment.</p>
+<p>When at last they reached the top, covered in clay up to their knees, the rocks below were shining like freshly washed faces. The island said nothing. But I heard it remember.</p>
+</section><section class="page" data-i="4" hidden><h2>The third wonder: Babylon sings</h2>
+<p>That evening Mehran and Andrea went to a bar in Sidari that bears a very old name: Babylon.</p>
+<p>I know Babylon, my friend. I blew through its gardens when they still hung. And I know the old tale of the tower that people wished to build up to heaven, and of the day they no longer understood one another, because each spoke a different tongue. Ever since, they say, humankind has been searching for the one song that everyone understands again.</p>
+<p>That night in Sidari, I found it.</p>
+<p>A singer stood on the little stage, his voice as warm as a stove in winter, calling people forward one by one. "Come on, Ray!" he cried, for someone had secretly put Ray's name on the list. "You're about to have the best five minutes of your life!" And Ray, who a moment ago had pretended not to be there at all, walked to the front. Everyone laughed, and no one laughed at him. That is a difference only good evenings know.</p>
+<p>Then they sang. Santiago and Albertino. Suzanne. People from many countries. "Don't Be Cruel." "American Pie." "My Girl." And when the singer began "Your Song", "I hope you don't mind …", I saw Mehran look at Andrea. One phrase was spoken that evening: "For Andrea." I will reveal no more. Some things belong only to two people and the wind.</p>
+<p>And then the third wonder happened: in Babylon everyone spoke a different language, and yet everyone sang the same song. The tower was whole again. Not of bricks, but of voices.</p>
+<p>In between, the singer joked that you should get good insurance before pole dancing with fire. I, the wind, nearly blew out the candles with laughter.</p>
+<h3>The tale of the old harpist</h3>
+<p><em>This story really appears in my Masnavi, in the first book. Here I retell it in my own words.</em></p>
+<p>Once there lived in Medina a harpist. When he was young, he sang so beautifully that the nightingales fell silent to listen. But the years passed. His voice cracked, his fingers stiffened, and no one wished to hear him any more. Poor and alone, one day he went out to the graveyard. "People no longer want me," he said. "So today I will play for God alone, and my wage shall be whatever He gives." He played until he wept, and fell asleep on a grave.</p>
+<p>In that same hour, the Caliph Omar heard a voice in a dream: "Go to the graveyard. There sleeps a servant whom I love. Give him gold." Omar went out and searched for a long time, but he found only the old harpist. He woke him gently and placed the gold in his hand. Then the old man wept so hard that he broke his harp. For he understood: the greatest listener had been listening to him all along.</p>
+<p>Do you see now, o listener, why I grew so quiet in Babylon? Ray was no great singer. Nor was Suzanne. But whoever dares to sing in front of others is truly singing for a listener they cannot see. And whoever sings with their whole heart never sings out of tune.</p>
+</section><section class="page" data-i="5" hidden><h2>The last song</h2>
+<p>Just before midnight the singer sang one last song: "Don't Let the Sun Go Down on Me." People raised their glasses, and for a moment Babylon was a single heart.</p>
+<p>Then I, the wind, took up the ney and played softly beneath the song, so softly that only the candles heard:</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">نی حریف هر که از یاری برید<br>پرده‌هایش پرده‌های ما درید</p>
+<p>"The ney is the companion of all who are parted from a friend. Its melodies tear away the veils before our hearts."
+<em>(Masnavi, Book 1, verse 11)</em></p>
+</blockquote>
+<p>So it is with every good song, my friend. It tears away a veil. And behind it stands no stranger, but someone who feels just as you do.</p>
+</section><section class="page facts" data-i="6" hidden><h2>Knowing the land: Corfu</h2>
+<ul>
+<li><strong>Cape Drastis:</strong> The cape lies at the far north-western tip of Corfu, beyond the village of Peroulades. Its cliffs drop vertically into the sea, so there is no way down from above.</li>
+<li><strong>Wind and water as sculptors:</strong> The cliffs from Sidari to Peroulades are made of sandstone and limestone. Sea and wind wear them away constantly, creating their strange shapes.</li>
+<li><strong>Only in calm weather:</strong> Small boats go to the coves at Cape Drastis, but only when the weather is very good.</li>
+<li><strong>Canal d'Amour:</strong> A legend says that couples who swim through the channel together will stay together forever. In rough seas, though, the waves there are powerful.</li>
+<li><strong>The full video of the day:</strong> <a href="https://www.youtube.com/watch?v=-SWmGKBTM4U">Und plötzlich ein Unwetter kam auf Korfu! Unerwartete Klänge in Sidari</a></li>
+<li><strong>A word to take with you:</strong> <em>Kalispéra</em> (Καλησπέρα) means "Good evening".</li>
+</ul>
+<h2>Knowing the Orient</h2>
+<ul>
+<li><strong>The old harpist</strong> (Persian <em>Pir-e Changi</em>) is one of the best-known stories in the first book of the Masnavi.</li>
+<li><strong>Babylon</strong> lay on the Euphrates in today's Iraq. The story of the tower tells how people lost their common language.</li>
+</ul>
+</section><section class="page riddle" data-i="7" hidden><h2>Riddle of the week</h2>
+<p><strong>What belongs to you alone, yet others use it far more often than you do?</strong> Write your answer in the comments. Molana reveals the solution on Day 3. A hint: in Babylon it was called out many times that evening.</p>
+</section><section class="page" data-i="8" hidden><h2>And as dawn broke …</h2>
+<p>When the music had faded and the chairs were already up on the tables, Andrea stopped at the door. On the empty stage lay something that had not been there before. A slender tube of pale reed, with seven holes. A ney.</p>
+<p>No one in the bar knew whose it was. The singer shrugged. The owner shook his head. Only a small note hung from the ney, and on it, in a script that ran from right to left, was a single sentence.</p>
+<p>Mehran took the note in his hand. He read it. And he fell completely silent.</p>
+<p>But look, the sky above the sea is already growing pale, and the first gull is calling the morning. A story told in daylight loses its magic.</p>
+<p>And as dawn broke over Corfu, Molana laid down the ney and fell silent.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p>"Listen to the reed. It does not lament in order to tell of separation – its lament is already the story of separation."
+<em>(Masnavi, Book 1, verse 1 · translation after Mehran)</em></p>
+</blockquote><div class="foot"><p><strong>Day 3 will be published on Sunday.</strong> Subscribe to the newsletter to find out what was written on the note.</p>
+<p><em>In this series, Molana appears as a character. His words in the story are poetry in his spirit. Genuine Rumi verses and stories from the Masnavi are marked.</em></p></div>
+</section><div class="pager"><button type="button" class="pb prev">← Back</button><span class="cnt" data-of="of" data-fa="0" data-n="9"></span><button type="button" class="pb nextb">Next →</button></div></div></div></div>
+<div class="lang" data-l="fa" lang="fa" dir="rtl" hidden><h1 class="etitle">کورفو · روز ۲ · شنبه ۲۶ سپتامبر ۲۰۲۶ – شبی که بابل آواز خواند</h1><div class="book"><nav class="toc" aria-label="فصل‌ها"><p class="toch">فصل‌ها</p><ol><li><button type="button" data-i="0"><span class="n">۱</span><span class="t">پیش‌درآمد</span></button></li><li><button type="button" data-i="1"><span class="n">۲</span><span class="t">شب آغاز می‌شود</span></button></li><li><button type="button" data-i="2"><span class="n">۳</span><span class="t">فنجانی زیر آسمان خاکستری</span></button></li><li><button type="button" data-i="3"><span class="n">۴</span><span class="t">توفان در دماغهٔ دراستیس</span></button></li><li><button type="button" data-i="4"><span class="n">۵</span><span class="t">بابل آواز می‌خواند</span></button></li><li><button type="button" data-i="5"><span class="n">۶</span><span class="t">آخرین آواز</span></button></li><li><button type="button" data-i="6"><span class="n">۷</span><span class="t">دانستنی‌هایی از این سرزمین: کورفو</span></button></li><li><button type="button" data-i="7"><span class="n">۸</span><span class="t">معمای هفته</span></button></li><li><button type="button" data-i="8"><span class="n">۹</span><span class="t">و چون سپیده دمید …</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><p class="recap"><strong>پیش‌تر گفتیم …</strong> مهران و آندره‌آ به کورفو رسیده‌اند، جزیره‌ای که دو بار می‌پرسد. در «کانال عشق» نخستین پرسشش را از آنان کرد. امشب مولانا روایت می‌کند که جزیره چگونه آن دو را آزمود: با ابر، با تندر، و سرانجام با آواز.</p>
+</section><section class="page" data-i="1" hidden><h2>شب آغاز می‌شود</h2>
+<p>ای آن که گوش می‌سپاری، نزدیک‌تر بیا، کنار روشنایی. شمع می‌سوزد، نی آماده است، و بیرون هنوز اندکی باران به پنجره‌ها می‌زند، گویی او نیز می‌خواهد گوش بسپارد.</p>
+<p>مرا جلال‌الدین می‌خواندند. شاگردانم مرا مولانا گفتند، سرور ما. هشتصد سال است که بادم، و باد کهن‌ترین قصه‌گوی جهان است. اما امشب، پیش از آن که قصه را آغاز کنم، باید اعترافی کنم. در آن روز من تنها شاهد نبودم. خود بخشی از قصه بودم. و همیشه مهربان‌ترین بخشش هم نبودم.</p>
+<p>پس بشنو از شنبه‌ای که بر جزیره‌ای سبز سه شگفتی رخ داد: شگفتی فنجان، شگفتی توفان، و شگفتی بابل.</p>
+</section><section class="page" data-i="2" hidden><h2>شگفتی نخست: فنجانی زیر آسمان خاکستری</h2>
+<p>بیست و ششمین روز از ماه سپتامبر بود، در سیداری بر کرانهٔ شمالی جزیره. آسمان پتویی خاکستری بر دریا کشیده بود، همان‌گونه که پیرمردی بامدادان یک بار دیگر لحاف را تا گوش‌هایش بالا می‌کشد. مهران رو به دوربین گفت: «بیست و شش، جمعه، سپتامبر.» و روز با گذشت لبخند زد، زیرا شنبه بود. هر که سفر می‌کند، نخست روزهای هفته را گم می‌کند. این خطا نیست، ای دوست. این آغاز آزادی است.</p>
+<p>بعد گفت: «صبح بخیر.» و آندره‌آ دو فنجان آورد.</p>
+<p>شاید فنجانی قهوه را چیزی کوچک بدانی. اما من، باد، دیدم که مهران درِ فنجان را گشود، بخار برخاست و در هوای خنک پیچ و تاب خورد، و او سنجید که گرما درست است یا نه. با رضایت گفت: دمایش خوب است. و این بود شگفتی نخست: زیر آسمانی خاکستری، مردی گرمای درست را در دستان خود یافت. آن که بامدادان گرما را در فنجانی بیابد، لازم نیست چشم‌به‌راه بماند تا خورشید آن را به او ببخشد.</p>
+<p>سپس آن دو به خرید رفتند. سخن از ماهی بود و از شراب، و این که آیا شراب در بطری‌های کوچک‌تر هم پیدا می‌شود. کسی به آنان اطمینان داد: «البته که بطری‌های کوچک‌تر هم هست.» من در کوچه‌ها آهسته خندیدم. زیرا آدمی چنین است: بطری کوچک‌تر می‌خواهد و در دل شادیِ بزرگ‌تری آرزو می‌کند.</p>
+</section><section class="page" data-i="3" hidden><h2>شگفتی دوم: توفان در دماغهٔ دراستیس</h2>
+<p>پس از نیمروز به سوی شمال غربی راندند، آن‌جا که جزیره پایان می‌یابد و آسمان آغاز می‌شود: دماغهٔ دراستیس. آن‌جا صخره‌های سپیدی در دریا ایستاده‌اند، چنان پرشیب که گویی غولی آن‌ها را با کارد از خشکی بریده است. آندره‌آ از روی سنگ‌های صاف به آب رفت و گذاشت موج‌ها تابش دهند، گویی همیشه خانه‌اش همان‌جا بوده است. مهران بر ساحل ایستاده بود و فیلم می‌گرفت، و دریا چون تماشاگرانی که کف می‌زنند می‌خروشید.</p>
+<p>و اکنون، ای شنونده، نوبت اعتراف من است.</p>
+<p>آن دو را آن‌جا دیدم، چنان آرام، چنان خرسند، و کنجکاو شدم. می‌خواستم بدانم عشقشان چه آوایی دارد وقتی آسمان بلند فریاد می‌زند. پس ابرها را گرد آوردم، چون شبانی که گله‌اش را گرد می‌آورد. تندر را بر آب غلتاندم. باران را چنان سخت بر صخره‌ها کوبیدم که از دامنه‌ها سیل‌های گل‌آلود سرازیر شد، از روی پله‌های چوبی و از میان نیزارها، گویی خودِ زمین می‌خواست به دریا بگریزد.</p>
+<p>آن دو پناهی جستند. بر ساحل کلبه‌ای کوچک با بامی از کاه بود که به کرایه‌دهندهٔ قایق و تاکسی آبی تعلق داشت. صاحبش آن‌جا نبود و همه چیز قفل و بسته بود. اما آدمی چه کند وقتی آسمان بر سرش می‌شکند؟ مهران و آندره‌آ به درون خزیدند، همان‌گونه که آدم به قصه‌ای پا می‌گذارد: بی‌اجازه و با دلی که تند می‌تپد.</p>
+<p>زیر بام کاهی، مهران با چهره‌ای خیس و چشمانی درخشان به دوربین نگریست و پیامی به جهان فرستاد: «اگر پیام ما را می‌شنوید، لطفاً کمکمان کنید.» من، باد، نخستین کسی بودم که این نامه در بطری را شنیدم. و خندیدم، زیرا کسی که این‌گونه کمک می‌خواهد، نیازی به کمک ندارد.</p>
+<p>و می‌دانی آن دو در میان توفان من چه کردند؟ تخته‌ای کهنه با مثلث‌های چوبی یافتند، مهره‌های سیاه و سپید، دو تاس و کاسه‌ای پر از شیرینی‌های رنگارنگ. و نرد بازی کردند.</p>
+<p>آن‌گاه گوش تیز کردم، ای دوست. زیرا این بازی را می‌شناسم. در ایران می‌گویند بزرگمهرِ دانا آن را ساخت، آن‌گاه که پادشاه هند معمایی برای شاه فرستاد. تخته زمین است، تاس‌ها ستارگان‌اند، و مهره‌ها ما آدمیانیم که سرنوشت ما را این سو و آن سو می‌برد، و با این همه در هر حرکت خود برمی‌گزینیم. از آن پس، چنین می‌گویند، آدمی نرد بازی می‌کند تا بیاموزد: بخت تاس را می‌ریزد، اما حرکت با توست.</p>
+<p>چندی نگذشت که مهمان رسید. زوجی دیگر، همان‌قدر خیس و همان‌قدر خندان، از باران به همان کلبه گریخته بودند. چهار غریبه زیر یک بام کاهی، و پس از چند دقیقه دیگر غریبه نبودند. توفان من بیش از یک ساعت پایید. و بیش از یک ساعت تاس ریختند، خندیدند و قصه گفتند. چه کسی برد؟ این را، ای شنونده، باد از یاد برده است. یا نمی‌خواهد بگوید.</p>
+<p>آن‌گاه من، بادِ پیر، اندکی شرمنده شدم. آزمونی نهاده بودم و آن دو بی آن که بدانند آزمونی در کار است، از آن گذشته بودند. زیباترین پاسخ‌ها چنین داده می‌شوند: بی آن که پرسش را بدانی.</p>
+<p>اما جزیره آزمون دومی هم داشت. چون باران آرام گرفت، آن دو باید از شیب بالا می‌رفتند، و راه به گِل بدل شده بود، لغزنده چون صابون. یک گام بالا، دو گام پایین. بارها و بارها بر زمین دراز کشیدند، و هر بار بلندتر خندیدند. تا آن که مهران شاخه‌ای از درختی کند و آندره‌آ شاخه‌ای دیگر. با این عصاها بالا رفتند، چون دو زائر پیر در راه قونیه.</p>
+<p>از پی‌شان نگریستم و اندیشیدم: عصا چیزی نیست جز دوستی که از جنگل به امانت می‌گیری. و آن که می‌افتد و می‌خندد، نیفتاده است. تنها لحظه‌ای زمین را در آغوش کشیده است.</p>
+<p>چون سرانجام به بالا رسیدند، تا زانو گِل‌آلود، صخره‌های پایین چون چهره‌هایی تازه‌شسته می‌درخشیدند. جزیره چیزی نگفت. اما شنیدم که چیزی را به خاطر سپرد.</p>
+</section><section class="page" data-i="4" hidden><h2>شگفتی سوم: بابل آواز می‌خواند</h2>
+<p>شامگاه، مهران و آندره‌آ به میخانه‌ای در سیداری رفتند که نامی بسیار کهن دارد: بابل.</p>
+<p>من بابل را می‌شناسم، ای دوست. از میان باغ‌هایش وزیده‌ام، آن‌گاه که هنوز معلق بودند. و قصهٔ کهن برج را می‌دانم که مردمان می‌خواستند تا آسمان برافرازند، و روزی که دیگر زبان یکدیگر را نفهمیدند، زیرا هر کس به زبانی دیگر سخن می‌گفت. از آن پس، چنین می‌گویند، آدمی در جست‌وجوی آن یک آوازی است که همه دوباره آن را بفهمند.</p>
+<p>آن شب در سیداری، من آن را یافتم.</p>
+<p>خواننده‌ای بر صحنهٔ کوچک ایستاده بود، با صدایی گرم چون بخاری در زمستان، و مردم را یکی‌یکی به جلو فرامی‌خواند. فریاد زد: «بیا دیگر، ری!» زیرا کسی پنهانی نام ری را در فهرست نوشته بود. «الان بهترین پنج دقیقهٔ عمرت را خواهی داشت!» و ری، که لحظه‌ای پیش وانمود می‌کرد اصلاً آن‌جا نیست، به جلو رفت. همه خندیدند، و هیچ‌کس به او نخندید. این تفاوتی است که تنها شب‌های خوب می‌شناسند.</p>
+<p>آن‌گاه آواز خواندند. سانتیاگو و آلبرتینو. سوزان. مردمانی از سرزمین‌های گوناگون. «Don't Be Cruel». «American Pie». «My Girl». و چون خواننده «Your Song» را آغاز کرد، دیدم که مهران به آندره‌آ نگریست. آن شب جمله‌ای گفته شد: «برای آندره‌آ.» بیش از این نمی‌گویم. برخی چیزها تنها از آنِ دو نفرند و باد.</p>
+<p>و آن‌گاه شگفتی سوم رخ داد: در بابل هر کس به زبانی دیگر سخن می‌گفت، و با این همه همه یک آواز را می‌خواندند. برج دوباره کامل شد. نه از آجر، که از صداها.</p>
+<p>در این میان خواننده شوخی کرد که پیش از رقصیدن با آتش دور میله، بهتر است بیمهٔ خوبی بگیری. من، باد، از خنده نزدیک بود شمع‌ها را خاموش کنم.</p>
+<h3>قصهٔ پیر چنگی</h3>
+<p><em>این قصه به‌راستی در مثنوی من آمده است، در دفتر نخست. این‌جا آن را به زبان خود بازمی‌گویم.</em></p>
+<p>روزگاری در مدینه چنگ‌نوازی می‌زیست. در جوانی چنان خوش می‌خواند که بلبلان خاموش می‌شدند تا به او گوش بسپارند. اما سال‌ها گذشت. صدایش شکست، انگشتانش خشک شد، و دیگر کسی نمی‌خواست آوازش را بشنود. روزی تهیدست و تنها به گورستان رفت و گفت: «مردم دیگر مرا نمی‌خواهند. پس امروز تنها برای خدا می‌نوازم، و مزدم همان باشد که او می‌دهد.» آن‌قدر نواخت تا گریست، و بر گوری به خواب رفت.</p>
+<p>در همان ساعت، عمر در خواب ندایی شنید: «به گورستان برو. آن‌جا بنده‌ای خفته که دوستش دارم. او را زر ببخش.» عمر بیرون رفت و دیرزمانی جست‌وجو کرد، اما جز پیر چنگی کسی نیافت. او را آهسته بیدار کرد و زر را در دستش نهاد. آن‌گاه پیرمرد چنان گریست که چنگش را شکست. زیرا دریافت: بزرگ‌ترین شنونده در تمام این مدت به او گوش می‌سپرده است.</p>
+<p>اکنون می‌فهمی، ای شنونده، چرا در بابل چنین خاموش شدم؟ ری خوانندهٔ بزرگی نبود. سوزان هم نبود. اما هر که جرئت کند پیش دیگران آواز بخواند، در حقیقت برای شنونده‌ای می‌خواند که او را نمی‌بیند. و هر که با تمام دل بخواند، هرگز خارج نمی‌خواند.</p>
+</section><section class="page" data-i="5" hidden><h2>آخرین آواز</h2>
+<p>اندکی پیش از نیمه‌شب، خواننده آخرین آوازش را خواند: «Don't Let the Sun Go Down on Me»، مگذار خورشید بر من غروب کند. مردم جام‌هایشان را بالا بردند، و برای لحظه‌ای بابل یک دل شد.</p>
+<p>آن‌گاه من، باد، نی را برداشتم و آهسته زیر آواز نواختم، چنان آهسته که تنها شمع‌ها شنیدند:</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">نی حریف هر که از یاری برید<br>پرده‌هایش پرده‌های ما درید</p>
+<p><em>(مثنوی، دفتر نخست، بیت ۱۱)</em></p>
+</blockquote>
+<p>با هر آواز خوب چنین است، ای دوست. پرده‌ای را می‌درد. و پشت آن نه بیگانه‌ای، که انسانی ایستاده که درست مانند تو احساس می‌کند.</p>
+</section><section class="page facts" data-i="6" hidden><h2>دانستنی‌هایی از این سرزمین: کورفو</h2>
+<ul>
+<li><strong>دماغهٔ دراستیس:</strong> این دماغه در دورترین نقطهٔ شمال غربی کورفو، پس از روستای پرولادس قرار دارد. صخره‌هایش عمودی به دریا فرو می‌روند، از این رو نمی‌توان از بالا پایین رفت.</li>
+<li><strong>باد و آب، دو پیکرتراش:</strong> صخره‌های میان سیداری و پرولادس از ماسه‌سنگ و سنگ آهک‌اند. دریا و باد پیوسته آن‌ها را می‌سایند و شکل‌های شگفت پدید می‌آورند.</li>
+<li><strong>تنها در هوای آرام:</strong> قایق‌های کوچک به خلیج‌های دماغهٔ دراستیس می‌روند، اما تنها هنگامی که هوا بسیار خوب باشد.</li>
+<li><strong>کانال عشق:</strong> افسانه‌ای می‌گوید زوج‌هایی که با هم از این آبراه شنا کنند، تا همیشه با هم می‌مانند. البته در دریای ناآرام موج‌ها آن‌جا نیرومندند.</li>
+<li><strong>ویدیوی کامل این روز:</strong> <a href="https://www.youtube.com/watch?v=-SWmGKBTM4U">Und plötzlich ein Unwetter kam auf Korfu! Unerwartete Klänge in Sidari</a></li>
+<li><strong>یک واژه برای همراه بردن:</strong> <em>کالیسپرا</em> (Καλησπέρα) یعنی «عصر بخیر».</li>
+</ul>
+<h2>دانستنی‌هایی از مشرق‌زمین</h2>
+<ul>
+<li><strong>پیر چنگی</strong> یکی از شناخته‌شده‌ترین قصه‌های دفتر نخست مثنوی است.</li>
+<li><strong>بابل</strong> بر کرانهٔ فرات، در عراق امروز، قرار داشت. قصهٔ برج روایت می‌کند که مردمان چگونه زبان مشترک خود را از دست دادند.</li>
+</ul>
+</section><section class="page riddle" data-i="7" hidden><h2>معمای هفته</h2>
+<p><strong>چه چیزی تنها از آنِ توست، اما دیگران خیلی بیشتر از خودت آن را به کار می‌برند؟</strong> پاسخ خود را در بخش نظرات بنویسید. مولانا پاسخ را در روز ۳ می‌گوید. یک راهنمایی: آن شب در بابل بارها فریادش زدند.</p>
+</section><section class="page" data-i="8" hidden><h2>و چون سپیده دمید …</h2>
+<p>چون موسیقی خاموش شد و صندلی‌ها را روی میزها گذاشته بودند، آندره‌آ دم در ایستاد. روی صحنهٔ خالی چیزی بود که پیش‌تر آن‌جا نبود. لوله‌ای باریک از نیِ روشن، با هفت سوراخ. یک نی.</p>
+<p>هیچ‌کس در میخانه نمی‌دانست از آنِ کیست. خواننده شانه بالا انداخت. صاحب میخانه سر تکان داد. تنها کاغذ کوچکی از نی آویخته بود، و بر آن، به خطی که از راست به چپ می‌رفت، تنها یک جمله نوشته شده بود.</p>
+<p>مهران کاغذ را در دست گرفت. آن را خواند. و یکسره خاموش شد.</p>
+<p>اما بنگر، آسمان بر فراز دریا رنگ می‌بازد، و نخستین مرغ دریایی بامداد را فرامی‌خواند. قصه‌ای که در روشنایی روز گفته شود، جادویش را از دست می‌دهد.</p>
+<p>و چون سپیده بر کورفو دمید، مولانا نی را کنار نهاد و خاموش ماند.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p><em>(مثنوی، دفتر نخست، بیت ۱)</em></p>
+</blockquote><div class="foot"><p><strong>روز ۳ یکشنبه منتشر می‌شود.</strong> در خبرنامه عضو شوید تا بدانید بر آن کاغذ چه نوشته بود.</p>
+<p><em>مولانا در این مجموعه به‌عنوان یک شخصیت روایت می‌کند. سخنان او در قصه، شعری به روح اوست. بیت‌ها و قصه‌های راستینِ مثنوی مشخص شده‌اند.</em></p></div>
+</section><div class="pager"><button type="button" class="pb prev">→ قبلی</button><span class="cnt" data-of="از" data-fa="1" data-n="9"></span><button type="button" class="pb nextb">بعدی ←</button></div></div></div></div>
+
+<nav class="series nightnav bottom" aria-label="Nächte"><a class="pn" href="naechte.html?modus=lesen#tag-1" data-k="prev">‹ Vorige Nacht</a><a class="pn all" href="naechte.html?modus=lesen#tag-2" data-k="all">Alle Nächte</a><a class="pn" href="naechte.html?modus=lesen#tag-3" data-k="next">Nächste Nacht ›</a></nav>
+</main>
+<script>
+{
+ const notes={de:'Hörfassung auf Deutsch, 10 Minuten, gesprochen von deinem Stimmklon „Mehran Erzähler“.',en:'English narration, 11 minutes, in your cloned voice.',fa:'روایت فارسی، ۱۲ دقیقه، با صدای شبیه‌سازی‌شدهٔ خودت.'};
+ const media={de:['Korfu-Tag-10.mp3','vc-de.mp4','Videocast mit Mister Uhu'],en:['Corfu-Day-10-EN.mp3','vc-en.mp4','Videocast with Mister Uhu'],fa:['Korfu-Tag-10-FA.mp3','vc-fa.mp4','ویدیوکست با میستر اوهو']};
+ const show=l=>{
+  for(const d of document.querySelectorAll('.lang'))d.hidden=d.dataset.l!==l;
+  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===l);
+  const n=document.getElementById('anote');if(n){n.textContent=notes[l];n.dir=l==='fa'?'rtl':'ltr';}{const K={de:{prev:'‹ Vorige Nacht',all:'Alle Nächte',next:'Nächste Nacht ›'},en:{prev:'‹ Previous night',all:'All nights',next:'Next night ›'},fa:{prev:'شب قبل ›',all:'همهٔ شب‌ها',next:'‹ شب بعد'}}[l];document.querySelectorAll('.nightnav [data-k]').forEach(e=>e.textContent=K[e.dataset.k]);document.querySelectorAll('.nightnav').forEach(e=>e.dir=l==='fa'?'rtl':'ltr');}
+  try{localStorage.setItem('s01e02-lang',l)}catch(e){}
+ };
+ for(const b of document.querySelectorAll('.langs button'))b.addEventListener('click',()=>show(b.dataset.l));
+ let start='de';try{start=localStorage.getItem('s01e02-lang')||(/^fa/.test(navigator.language)?'fa':/^de/.test(navigator.language)?'de':'en')}catch(e){}
+ show(start);
+ {const ol=document.querySelector('.nights'),now=ol&&ol.querySelector('.now');if(now)ol.scrollLeft=now.offsetLeft-ol.offsetLeft-ol.clientWidth/2+now.clientWidth/2;}
+ const svg=document.querySelector('.mini');const fit=()=>svg.setAttribute('viewBox',innerWidth<=700?'270 14 560 616':'0 0 1100 640');fit();addEventListener('resize',fit);
+
+ for(const L of document.querySelectorAll('.lang')){
+  const pages=[...L.querySelectorAll('.page')],btns=[...L.querySelectorAll('.toc button')];
+  const prev=L.querySelector('.prev'),next=L.querySelector('.nextb'),cnt=L.querySelector('.cnt'),bar=L.querySelector('.prog span');
+  const fa=cnt.dataset.fa==='1',dig=s=>fa?String(s).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]):s;
+  let cur=0;
+  const go=(i,scroll)=>{
+   if(i<0||i>=pages.length)return;
+   const dir=i<cur;pages[cur].hidden=true;btns[cur].classList.add('read');cur=i;
+   const p=pages[i];p.hidden=false;p.classList.remove('enter','back');void p.offsetWidth;p.classList.add('enter');if(dir)p.classList.add('back');
+   btns.forEach((b,k)=>b.setAttribute('aria-current',k===i));
+   prev.disabled=i===0;next.disabled=i===pages.length-1;
+   cnt.textContent=dig(i+1)+' '+cnt.dataset.of+' '+dig(pages.length);
+   bar.style.width=((i+1)/pages.length*100)+'%';
+   {const ol=btns[i].closest('ol');if(ol)ol.scrollLeft=btns[i].offsetLeft-ol.offsetLeft-ol.clientWidth/2+btns[i].clientWidth/2;}
+   if(scroll){const top=L.querySelector('.leaf').getBoundingClientRect().top+scrollY-90;if(scrollY>top)scrollTo({top,behavior:'smooth'})}
+  };
+  btns.forEach((b,k)=>b.addEventListener('click',()=>go(k,true)));
+  prev.addEventListener('click',()=>go(cur-1,true));next.addEventListener('click',()=>go(cur+1,true));
+  L.addEventListener('keydown',e=>{if(e.target.closest('video,audio'))return;if(e.key==='ArrowRight')go(fa?cur-1:cur+1,true);if(e.key==='ArrowLeft')go(fa?cur+1:cur-1,true)});
+  go(0,false);
+ }
+ for(const b of document.querySelectorAll('.copy')){
+  b.addEventListener('click',async()=>{
+   const t=document.getElementById(b.dataset.c).textContent;
+   try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent='Kopiert';setTimeout(()=>b.textContent=o,1500)}catch(e){b.textContent='Bitte markieren und kopieren'}
+  });
+ }
+}
+</script>
+<script data-goatcounter="https://mehranunterwegs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body>
+</html>
