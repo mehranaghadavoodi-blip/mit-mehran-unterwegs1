@@ -327,4 +327,4 @@ function route(){const h0=location.hash.slice(1)||'home',h=h0==='admin'?'home':h
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h))}
 addEventListener('hashchange',route);setLang(lang);
 if(!draft)fetch('reisen.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(Array.isArray(d)&&d.length){RAW=d;T=expand(RAW);genTex();mp();buildLang();buildList()}}).catch(()=>{});
-</script><script data-goatcounter="https://mehranunterwegs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
+</script><script data-goatcounter="https://mehranunterwegs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="besuche.js" defer></script></body></html>
