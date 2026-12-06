@@ -328,11 +328,12 @@ function renderNight(){const l=lang,L=NL[l]||NL.en,N=NIGHTS[cur],$=id=>document.
  [...ch.children].forEach((b,k)=>{const n=NIGHTS[k];b.innerHTML='<b>'+L.day+' '+dg(n.tag,l)+'</b>'+fd(n.date,l,{day:'numeric',month:'numeric'})+(n.pub?'':'<br>'+L.soon);b.setAttribute('aria-current',k===cur)});
  const a=ch.children[cur];if(a)ch.scrollLeft=a.offsetLeft-ch.offsetLeft-ch.clientWidth/2+a.clientWidth/2;
  $('nlab').textContent=L.n+' '+dg(N.tag,l)+' '+L.of+' '+dg(NIGHTS.length,l)+' · '+fd(N.date,l,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
- $('nprev').disabled=cur===0;$('nnext').disabled=cur===NIGHTS.length-1;$('nprev').setAttribute('aria-label',L.prev);$('nnext').setAttribute('aria-label',L.next);
+ $('nprev').disabled=pubStep(-1)<0;$('nnext').disabled=pubStep(1)<0;$('nprev').setAttribute('aria-label',L.prev);$('nnext').setAttribute('aria-label',L.next);
  $('nlive').hidden=!N.pub;$('nsoon').hidden=N.pub;$('vcwrap').hidden=!N.pub;if(N.pub)fillNight(N,l);
  if(!N.pub){$('sk').textContent=L.soonk+' '+dg(N.tag,l)+' · '+fd(N.date,l,{weekday:'long',day:'numeric',month:'long',year:'numeric'});$('st').textContent=L.st;$('sp').textContent=L.sp;$('sb').textContent=L.sb}}
-document.getElementById('nprev').onclick=()=>{if(cur>0){cur--;renderNight();history.replaceState(null,'','#tag-'+NIGHTS[cur].tag)}};
-document.getElementById('nnext').onclick=()=>{if(cur<NIGHTS.length-1){cur++;renderNight();history.replaceState(null,'','#tag-'+NIGHTS[cur].tag)}};
+function pubStep(d){for(let k=cur+d;k>=0&&k<NIGHTS.length;k+=d){if(NIGHTS[k].pub)return k}return -1}
+document.getElementById('nprev').onclick=()=>{const k=pubStep(-1);if(k>=0){cur=k;renderNight();history.replaceState(null,'','#tag-'+NIGHTS[cur].tag)}};
+document.getElementById('nnext').onclick=()=>{const k=pubStep(1);if(k>=0){cur=k;renderNight();history.replaceState(null,'','#tag-'+NIGHTS[cur].tag)}};
 {const m=/^#tag-(\d+)$/.exec(location.hash);if(m){const k=+m[1]-1;if(NIGHTS[k])cur=k;setTimeout(()=>document.getElementById('naechte').scrollIntoView(),50)}}
 
 // ---- YouTube: erst nach Klick laden (Datenschutz) ----
