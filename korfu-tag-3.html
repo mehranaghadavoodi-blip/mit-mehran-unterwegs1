@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korfu · Tag 3 · Die Uhr, die auf uns gewartet hat · Mit Mehran unterwegs</title>
+<meta name="description" content="Die dritte Nacht auf Korfu, von Mehran selbst erzählt: eine Sonnenuhr am Strand von Agios Stefanos, deren Schatten stehen bleibt, Lehmmenschen in Arillas und Andreas Traum an der Schmetterlingsinsel Porto Timoni. Auf Deutsch, Englisch und Persisch, zum Lesen und Hören.">
+<link rel="canonical" href="https://mehranunterwegs.de/korfu-tag-3.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mit Mehran unterwegs">
+<meta property="og:title" content="Korfu · Tag 3 · Die Uhr, die auf uns gewartet hat · Mit Mehran unterwegs">
+<meta property="og:description" content="Die dritte Nacht auf Korfu, von Mehran selbst erzählt: eine Sonnenuhr am Strand von Agios Stefanos, deren Schatten stehen bleibt, Lehmmenschen in Arillas und Andreas Traum an der Schmetterlingsinsel Porto Timoni. Auf Deutsch, Englisch und Persisch, zum Lesen und Hören.">
+<meta property="og:url" content="https://mehranunterwegs.de/korfu-tag-3.html">
+<meta property="og:image" content="https://mehranunterwegs.de/day3-poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link href="fonts/n/fonts.css" rel="stylesheet">
+<style>
+/* VOICE: ein Märchen, nachts erzählt – geheimnisvoll, warm, kostbar
+   IDEA: die aufgeschlagene Seite einer persischen Miniatur-Handschrift: Spitzbogen, Goldrand, Lapis-Nacht
+   PICTURE: Mondnacht am Ionischen Meer im Bogen, Mister Uhu mit leuchtenden Augen, bemalte Steine, Kerze und Ney, goldene Windspiralen (Molana)
+   COLOUR and TYPE: Lapislazuli #0d1b4c, Nachttürkis, Blattgold #d9a441, Granatrot als Akzent; Cinzel Decorative + Marcellus + Spectral + Vazirmatn/Lalezar
+   LAYOUT: Miniatur-Bild oben, Hörleiste mit Sprachen, ruhige Lesespalte, Wissen und Rätsel als Felder, Prüfnotizen am Ende */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f5eedf,#0a1233);--paper:light-dark(#fffaf0,#0f1a42);--ink:light-dark(#1d1f2a,#ede4d3);
+ --mute:light-dark(#5a5d6a,#aab0c6);--lapis:#0d1b4c;--gold:#d9a441;--gold2:#f3d27a;--garnet:#b3263e;--turq:#1f8a8a;
+ --rule:light-dark(#e3d5b9,#25336b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Spectral,Georgia,serif;overflow-x:clip}
+.hero{background:radial-gradient(120% 90% at 50% 0%,#1b2a6b 0%,#0d1b4c 55%,#070e2b 100%);color:#f6ecd8;padding:clamp(18px,3vw,36px) max(4vw,12px) clamp(18px,3vw,32px)}
+.hero .in{max-width:1100px;margin:0 auto}
+.mini{display:block;width:100%;height:auto}
+.mtitle{display:none;text-align:center}.mtitle p{margin:0}.fa-t{font:400 44px/1.2 Lalezar,Vazirmatn,sans-serif;color:var(--gold2)}.m1{font:400 18px Cinzel Decorative,Marcellus,serif;color:#f6ecd8}.m2{font:400 28px/1.15 Marcellus,serif;margin-top:6px!important;text-wrap:balance}.m3{font-size:14px;color:#d8ccb4;margin-top:8px!important}
+@media(max-width:700px){.mtitle{display:block;margin-top:14px}}
+.vcast{max-width:1100px;margin:22px auto 6px;padding:0 max(4vw,12px)}.vh{font:600 22px/1.3 Marcellus,serif;color:var(--lapis);margin:0 0 10px}[dir=rtl].vh{font-family:Vazirmatn,sans-serif}.vcast video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;border:2px solid var(--gold);background:#0b1430}
+.kicker{font:600 14px/1.4 Spectral,serif;color:var(--gold2);text-align:center;margin:14px 0 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);padding:12px max(5vw,16px)}
+.bar .in{max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.bar audio{flex:1 1 300px;height:44px}
+.langs{display:flex;gap:6px}
+.langs button{font:600 15px Spectral,serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--lapis);color:var(--gold2);border-color:var(--gold)}
+.langs button:focus-visible{outline:3px solid var(--garnet);outline-offset:2px}
+.note{font-size:14px;color:var(--mute);margin:0;flex-basis:100%}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.etitle{font:400 clamp(28px,4.4vw,44px)/1.12 Marcellus,serif;margin:0 0 .6em;text-wrap:balance;color:light-dark(var(--lapis),var(--gold2))}
+[lang=fa] .etitle,[lang=fa] h2,[lang=fa] h3{font-family:Lalezar,Vazirmatn,sans-serif;font-weight:400}
+[lang=fa]{font-family:Vazirmatn,sans-serif;line-height:2}
+.recap{font-style:italic;color:var(--mute);border-inline-start:3px solid var(--gold);padding-inline-start:16px}
+h2{font:400 clamp(24px,3vw,30px)/1.2 Marcellus,serif;margin:2.2em 0 .6em;color:light-dark(var(--lapis),var(--gold2))}
+h2::before{content:"✦ ";color:var(--gold)}
+h3{font:600 19px/1.3 Spectral,serif;margin:1.6em 0 .4em;color:light-dark(var(--garnet),#f08a9c)}
+blockquote{margin:1.6em 0;padding:18px 22px;background:light-dark(#ece3cf,#14215a);border:1px solid var(--gold);border-radius:4px}
+blockquote p{margin:.3em 0}
+.fa{font:600 22px/1.9 Vazirmatn,sans-serif;text-align:right;color:light-dark(var(--lapis),var(--gold2))}
+.shortv{margin:1.6em 0;max-width:300px}.shortv video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#0d1b4c;display:block;border:2px solid var(--gold)}
+.shortv figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.facts,.riddle,.review{margin:2.4em 0;padding:clamp(18px,3vw,30px);border-radius:6px}
+.facts{background:var(--lapis);color:#f1e8d8;border:1px solid var(--gold)}.facts h2{color:var(--gold2);margin-top:0}.facts h2::before{content:""}
+.facts li{margin:.5em 0}.facts strong{color:var(--gold2)}
+.riddle{background:light-dark(#f8e2e2,#3a1220);border:2px dashed var(--garnet)}.riddle h2{margin-top:0;color:var(--garnet)}
+.foot{font-size:15px;color:var(--mute);border-top:1px solid var(--rule);padding-top:14px;margin-top:2.4em}
+.review{background:var(--paper);border:1px solid var(--rule)}
+.review h2{margin-top:0}
+.review ol li,.review ul li{margin:.4em 0}
+.copy{font:600 14px Spectral,serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.box{background:light-dark(#f1e7d2,#0b1538);padding:12px 14px;border-radius:4px;margin:.4em 0}
+
+/* series list */
+.series{margin:0 0 2.2em}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
+.sh h2{margin:0;font-size:22px}.sh h2::before{content:""}.sh p{margin:0;color:var(--mute);font-size:14px}
+.nights{list-style:none;margin:0;padding:4px 2px 10px;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+.night{flex:none;scroll-snap-align:start;width:74px;padding:10px 6px;border-radius:10px;text-align:center;border:1px solid var(--rule);background:var(--paper);display:grid;gap:2px}
+.night .nn{font:400 17px/1.1 Marcellus,serif}.night .nd{font-size:13px;color:var(--mute)}.night .ns{font-size:12px;color:var(--mute)}
+.night.later{opacity:.55}
+.night.soon{border-style:dashed;border-color:var(--gold)}
+.night.now{background:var(--lapis);color:var(--gold2);border-color:var(--gold);box-shadow:0 0 0 3px light-dark(#f3d27a66,#d9a44155)}
+.night.now .nd,.night.now .ns{color:#f6ecd8}
+/* book */
+main{max-width:1080px}
+.etitle{max-width:760px}
+.book{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.toc{position:sticky;top:96px}
+.toch{font:600 13px Spectral,serif;color:var(--mute);margin:0 0 8px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.toc button{width:100%;display:flex;gap:10px;align-items:center;text-align:start;min-height:44px;padding:6px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--ink);font:15px/1.3 Spectral,serif;cursor:pointer}
+[lang=fa] .toc button{font-family:Vazirmatn,sans-serif}
+.toc .n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-content:center;border:1px solid var(--gold);font:600 13px Spectral,serif;color:light-dark(var(--lapis),var(--gold2))}
+.toc button:hover{background:light-dark(#efe4cd,#14215a)}
+.toc button[aria-current=true]{background:var(--lapis);color:var(--gold2);border-color:var(--gold)}
+.toc button[aria-current=true] .n{background:var(--gold);color:var(--lapis)}
+.toc button.read .n{background:light-dark(#e9d9b5,#25336b)}
+.toc button:focus-visible,.pb:focus-visible{outline:3px solid var(--garnet);outline-offset:2px}
+.leaf{position:relative;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:clamp(20px,3.4vw,44px);box-shadow:0 18px 40px -28px #0d1b4c80}
+.leaf::before{content:"";position:absolute;inset:8px;border:1px solid light-dark(#e3d5b980,#25336b80);border-radius:6px;pointer-events:none}
+.prog{height:3px;background:var(--rule);border-radius:2px;margin-bottom:18px;overflow:hidden}
+.prog span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--garnet));transition:width .5s ease}
+.page h2{margin-top:0}
+.page>h2+p::first-letter,.page>p.recap+figure+p::first-letter{font:400 3.1em/.8 Marcellus,serif;float:inline-start;margin:.08em .12em 0 0;color:var(--garnet)}
+[lang=fa] .page>h2+p::first-letter{float:none;font:inherit;margin:0;color:inherit}
+.page.facts{background:var(--lapis);color:#f1e8d8;margin:-4px;padding:20px;border-radius:8px;border:1px solid var(--gold)}
+.page.facts h2{color:var(--gold2)}.page.facts strong{color:var(--gold2)}.page.facts h2::before{content:"✦ ";color:var(--gold)}
+.page.riddle{background:light-dark(#f8e2e2,#3a1220);border:2px dashed var(--garnet);margin:-4px;padding:20px;border-radius:8px}
+.page.riddle h2{color:var(--garnet)}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:28px;padding-top:16px;border-top:1px solid var(--rule)}
+.pb{font:600 15px Spectral,serif;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer}
+[lang=fa] .pb{font-family:Vazirmatn,sans-serif}
+.pb.nextb{background:var(--lapis);color:var(--gold2)}
+.pb:disabled{opacity:.35;cursor:default}
+.cnt{font-size:14px;color:var(--mute)}
+@media(max-width:820px){
+ .book{grid-template-columns:minmax(0,1fr)}
+ .toc{position:sticky;top:68px;z-index:4;background:var(--bg);margin:0 calc(-1*max(5vw,16px));padding:6px max(5vw,16px)}
+ .toch{display:none}
+ .toc ol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;padding-bottom:4px}
+ .toc li{flex:none;scroll-snap-align:start}
+ .toc button{width:auto;white-space:nowrap;border-color:var(--rule);border-radius:22px}
+ .toc button .t{max-width:160px;overflow:hidden;text-overflow:ellipsis}
+ .bar{position:static}
+}
+@media(prefers-reduced-motion:no-preference){
+ .page.enter{animation:turn .6s cubic-bezier(.2,.7,.2,1)}
+ .page.enter.back{animation-name:turnb}
+ @keyframes turn{from{opacity:0;transform:translateX(28px) rotateY(-8deg);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+ @keyframes turnb{from{opacity:0;transform:translateX(-28px) rotateY(8deg);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+ .leaf{perspective:1200px}
+ .page.enter h2::after{content:"";display:block;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:8px;animation:line .9s ease forwards;transform-origin:left;transform:scaleX(0)}
+ [lang=fa] .page.enter h2::after{transform-origin:right;background:linear-gradient(270deg,var(--gold),transparent)}
+ @keyframes line{to{transform:scaleX(1)}}
+ .night.now{animation:pulse 3s ease-in-out infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 3px #d9a44155}50%{box-shadow:0 0 0 7px #d9a44122}}
+}
+
+@media(max-width:600px){body{font-size:16px}.fa{font-size:19px}}
+@media(prefers-reduced-motion:no-preference){
+ .tw{animation:tw 3s ease-in-out infinite}.tw:nth-child(3n){animation-delay:1s}.tw:nth-child(3n+1){animation-delay:2s}
+ @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+ .flame{transform-origin:center bottom;transform-box:fill-box;animation:fl 1.6s ease-in-out infinite}@keyframes fl{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.12) skewX(3deg)}}
+ .wind{stroke-dasharray:14 10;animation:wd 6s linear infinite}@keyframes wd{to{stroke-dashoffset:-240}}
+ .eyes{animation:gl 4s ease-in-out infinite}@keyframes gl{0%,100%{opacity:.85}50%{opacity:1}}
+}
+.nightnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:1100px;margin:18px auto;padding:0 max(4vw,12px)}.nightnav .pn{border:1px solid var(--gold);color:var(--lapis);border-radius:22px;padding:9px 16px;text-decoration:none;font-weight:600}.nightnav .all{background:var(--gold);color:#0d1b4c}
+</style>
+</head>
+</head>
+<body>
+<header class="hero"><div class="in">
+<img class="mini" src="korfu-tag-3-hero.jpg" width="1100" height="640" alt="Sonnenuhr aus Steinen im Sand von Agios Stefanos, mit Stock und Schatten, im goldenen Rahmen; links: Korfu · Tag 3 · Die Uhr, die auf uns gewartet hat">
+<div class="mtitle"><p class="fa-t" lang="fa" dir="rtl">کورفو</p><p class="m1">Korfu · Tag 3 · Sonntag, 27. September 2026</p><p class="m2">Die Uhr, die auf uns gewartet hat</p><p class="m3">Mit Mehran unterwegs</p></div>
+<p class="kicker"><a href="index.html" style="color:inherit">← mehranunterwegs.de</a> · <a href="naechte.html?modus=lesen#tag-3" style="color:inherit">Alle Nächte</a></p>
+</div></header>
+
+<div class="bar"><div class="in">
+ <div class="langs" role="group" aria-label="Sprache">
+  <button data-l="de" aria-pressed="true">Deutsch</button>
+  <button data-l="en" aria-pressed="false">English</button>
+  <button data-l="fa" aria-pressed="false">فارسی</button>
+ </div>
+ <audio id="aud" controls preload="none" src="korfu-tag-3-de.mp3"></audio>
+ <p class="note" id="anote"></p>
+</div></div>
+
+<main>
+<nav class="series nightnav" aria-label="Nächte"><a class="pn" href="korfu-tag-2.html" data-k="prev">‹ Vorige Nacht</a><a class="pn all" href="naechte.html?modus=lesen#tag-3" data-k="all">Alle Nächte</a><a class="pn" href="korfu-tag-10.html" data-k="next">Nächste Nacht ›</a></nav>
+<div class="lang" data-l="de" lang="de"><h1 class="etitle">Korfu · Tag 3 · Sonntag, 27. September 2026 – Die Uhr, die auf uns gewartet hat</h1><div class="book"><nav class="toc" aria-label="Kapitel"><p class="toch">Kapitel</p><ol><li><button type="button" data-i="0"><span class="n">1</span><span class="t">Prolog</span></button></li><li><button type="button" data-i="1"><span class="n">2</span><span class="t">Hat die Zeit schon einmal auf dich gewartet?</span></button></li><li><button type="button" data-i="2"><span class="n">3</span><span class="t">Der Mond ist schon weg</span></button></li><li><button type="button" data-i="3"><span class="n">4</span><span class="t">Die Berge sind noch da</span></button></li><li><button type="button" data-i="4"><span class="n">5</span><span class="t">Die Uhr im Sand</span></button></li><li><button type="button" data-i="5"><span class="n">6</span><span class="t">Rezepte, die man heimlich mitnimmt</span></button></li><li><button type="button" data-i="6"><span class="n">7</span><span class="t">Die Lehmmenschen von Arillas</span></button></li><li><button type="button" data-i="7"><span class="n">8</span><span class="t">Nicht Agios Gordios!</span></button></li><li><button type="button" data-i="8"><span class="n">9</span><span class="t">Die verlorene halbe Stunde</span></button></li><li><button type="button" data-i="9"><span class="n">10</span><span class="t">Eine Frage an dich</span></button></li><li><button type="button" data-i="10"><span class="n">11</span><span class="t">Wissen zum Land: Korfus wilder Nordwesten</span></button></li><li><button type="button" data-i="11"><span class="n">12</span><span class="t">Morgen</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p><strong>Höre die Rohrflöte. Sie klagt nicht, um von Trennung zu erzählen – ihre Klage ist schon die Geschichte der Trennung.</strong> <em>(Molana, Masnavi, Buch 1, Vers 1)</em></p>
+</blockquote>
+</section><section class="page" data-i="1" hidden><h2>Hat die Zeit schon einmal auf dich gewartet?</h2>
+<p>Hat die Zeit schon einmal auf dich gewartet? Ich meine nicht, wie man so sagt: „Die Zeit stand still.“ Ich meine wirklich. So, dass du es mit eigenen Augen sehen konntest?</p>
+<p>Mir ist das passiert. Sonntag, der 27. September, an einem Strand im Nordwesten von Korfu. Ich habe sogar Zeugen. Sie halten sich für Wissenschaftler.</p>
+<p>Aber der Reihe nach.</p>
+</section><section class="page" data-i="2" hidden><h2>Der Mond ist schon weg</h2>
+<p>Es ist sieben Uhr morgens, und ich stehe auf, mit voller Freude. Das sage ich auch laut in die Kamera, damit es später niemand bezweifelt. Ich suche den Mond. Gestern Abend hing er noch hell über dem Meer. Jetzt ist der Himmel leer. Über den Hügeln wird es rosa, dann orange, und dann kommt die Sonne, ganz langsam, als hätte sie heute auch keine Termine.</p>
+<p>In meiner Hemdtasche knistert Papier. Der Zettel von der leeren Bühne der Bar Babylon. Ich habe ihn gestern Nacht zehnmal gelesen. Ein einziger Satz:</p>
+<p><em>Morgen wirst du die Zeit finden. Sie wohnt in deinem Schatten.</em></p>
+<p>Ich weiß nicht, wer ihn geschrieben hat. Andrea sagt, ich soll ihn nehmen wie einen Glückskeks. Aber ein Glückskeks liegt nicht neben einer Ney auf einer leeren Bühne.</p>
+<p>Wir fahren los. Im Auto läuft griechisches Radio. Ein Mann schwärmt von Küchen und Kinderzimmern, als hinge das Glück der Menschheit an einer neuen Arbeitsplatte. Dazwischen sagt eine freundliche Frauenstimme aus dem Navi: „Links abbiegen.“ Von allen Stimmen in diesem Auto ist sie die einzige, die genau weiß, wohin wir wollen.</p>
+</section><section class="page" data-i="3" hidden><h2>Die Berge sind noch da</h2>
+<p>Oben auf dem Berg über Agios Stefanos halten wir an. Unten liegt das Meer, so weit und so blau, dass man es kaum glauben will. Und genau in meinen Augen steht die Sonne.</p>
+<p>„Ich kann kaum noch was sehen“, sage ich.</p>
+<p>Meine Sonnenbrille liegt im Apartment. Das sage ich hier nur ganz leise. Bei uns in Abadan heißt es, wir sind unter der Sonne aufgewachsen. Und wer unter der Sonne aufwächst, der trägt eine Ray-Ban. Immer. Ich halte die Hand vor die Augen und hoffe, dass gerade niemand aus Abadan zuschaut.</p>
+<p>Hinter uns liegt eine Anlage, die ich sofort wiedererkenne. Vor fünf Jahren haben Andrea und ich hier eine Woche lang Yoga gemacht und Musik gemacht. Alles steht noch an seinem Platz: die Wege, die Bäume, der Blick.</p>
+<p>„Die Berge sind immer noch da, wo sie waren“, sage ich.</p>
+<p>Natürlich sind sie das. Berge sind schlechte Reisende. Aber in dem Satz steckt noch ein zweiter, den ich nicht ausspreche: Wir sind es, die sich verändert haben.</p>
+<p>Gerade gehen Frauen mit Yogamatten unter dem Arm zum Kurs. Ich zähle. Nicht ein einziger Mann ist dabei. „Das ist immer interessant mit Esoterik“, sage ich zu Andrea, sehr wissenschaftlich. Sie sieht mich nur an. Ein Blick, der fragt: Und wer stand damals hier jeden Morgen auf der Matte? Ich sage lieber nichts mehr.</p>
+<p>Wir parken in der Sonne bei unserem alten Café. Man erkennt es an einer Fahne mit einer Frau darauf. Kaffee, dann der Fußweg hinunter zum Strand. Die Luft ist frisch wie ein erster Gedanke am Morgen. Ein Schild bietet Sportmassage an. Ich überlege kurz. Dann denke ich: Meine Muskeln haben heute noch nichts geleistet, was eine Belohnung verdient.</p>
+</section><section class="page" data-i="4" hidden><h2>Die Uhr im Sand</h2>
+<p>Als ich mich umdrehe, kniet Andrea schon im Sand und malt.</p>
+<p>„Wieder was Esoterisches“, sage ich und filme.</p>
+<p>„Du hast keine Termine“, sagt sie, ohne aufzusehen. „Du wirst meine Kreativität ausnutzen.“</p>
+<p>Sie hat recht. Ich habe keine Termine. Ich weiß nicht mehr, wann ich diesen Satz zuletzt sagen konnte.</p>
+<p>Aus ihrem Kreis wird eine Uhr. Ich suche helle Steine, sie legt sie hin: eins, zwei, drei, bis zwölf. In die Mitte stecken wir einen Stock. Sein Schatten fällt dünn und dunkel über den Sand, wie der Zeiger einer Uhr, die niemand aufziehen muss.</p>
+<p>Dann kommen die Wissenschaftler. So nenne ich sie jedenfalls. Ein paar Badegäste bleiben stehen, die Handtücher noch über der Schulter, und nach einer Minute wird ernsthaft beraten: Wo gehört die Drei hin? Liegt die Zwölf wirklich richtig? Einer kneift die Augen zusammen und peilt die Sonne an wie ein alter Seefahrer.</p>
+<p>„Es ist egal“, sagt Andrea.</p>
+<p>Die Wissenschaftler sehen sie an, als hätte sie gerade die Schwerkraft abgeschafft.</p>
+<p>Wir bitten einen von ihnen, später zurückzukommen und die richtige Uhrzeit einzutragen, wenn er sie genau weiß. Er nickt sehr feierlich. So, wie man ein Versprechen gibt, das man wirklich halten will.</p>
+<p>Und dann passiert es.</p>
+<p>Wir legen Steine, wir verschieben Steine, wir streiten über die Vier. Eine halbe Stunde vergeht, vielleicht mehr. Auf meinem Handy laufen die Minuten weiter, wie sie es immer tun. Aber der Schatten des Stocks rührt sich nicht. Er liegt genau dort, wo er lag, als wir angefangen haben.</p>
+<p>Ich lege einen kleinen Muschelsplitter an seine Spitze, um sicher zu sein. Zehn Minuten später liegt die Spitze immer noch genau auf dem Splitter. Kein Millimeter.</p>
+<p>Der Seefahrer merkt es auch. Er schaut auf seine Armbanduhr, dann in den Himmel, dann auf den Schatten, dann wieder auf die Armbanduhr. Er sagt nichts. Ein Wissenschaftler sagt lieber gar nichts als etwas Unwissenschaftliches.</p>
+<p>Andrea wundert sich überhaupt nicht. Sie legt die Zwölf zum dritten Mal neu hin und summt vor sich hin.</p>
+<p>Ich stelle mich neben unsere Uhr, und mein eigener Schatten fällt lang über die Steine. Da fällt mir der Zettel ein. <em>Sie wohnt in deinem Schatten.</em> Mitten in der Sonne läuft es mir kalt den Rücken hinunter.</p>
+<p>„Und so vergeht die Zeit“, sage ich leise, „bis der Tod uns scheidet.“</p>
+<p>Andrea schaut hoch. „Dann geh mal aus der Sonne. Du stehst auf meiner Drei.“</p>
+<p>Ich muss lachen. Und ich muss an Chayyam denken. Bei uns kennt ihn jedes Kind als Dichter, aber er war auch Astronom. Vor fast tausend Jahren hat er in Isfahan mitgeholfen, den persischen Kalender neu zu berechnen, und auf diesem Kalender beruht der iranische Kalender bis heute. Ein Mann, der die Zeit so genau gemessen hat wie kaum ein anderer. Und was schreibt er in seinen Vierzeilern? Dass man sie nicht festhalten kann.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">از دی که گذشت هیچ از او یاد مکن<br>فردا که نیامده‌ست فریاد مکن بر نامده و گذشته بنیاد مکن<br>حالی خوش باش و عمر بر باد مکن</p>
+<p><strong>Denk nicht mehr an gestern, das vorüber ist. Klag nicht um morgen, das noch nicht gekommen ist. Bau nicht auf das, was war, und nicht auf das, was kommt. Sei jetzt froh, und wirf dein Leben nicht in den Wind.</strong> <em>(Omar Chayyam zugeschrieben)</em></p>
+</blockquote>
+<p>Vielleicht hat der Schatten genau das getan. Er hat einen Augenblick lang aufgehört, an gestern und morgen zu denken.</p>
+<p>Als wir gehen, drehe ich mich noch einmal um. Und ich sehe, wie der Schatten springt. Nicht langsam, wie Schatten wandern. Er springt mit einem Ruck ein ganzes Stück weiter, wie ein Kind, das beim Versteckspiel zu lange stillgehalten hat und jetzt schnell auf seinen Platz rennt.</p>
+<p>Die Zeit hat auf uns gewartet. Jetzt holt sie auf.</p>
+<p>Und ich bekomme ein bisschen Angst. Denn heute ist der Tag, an dem Andrea endlich zur Schmetterlingsinsel will. Sie träumt schon lange davon. Was, wenn die Zeit sich die geschenkte Stunde ausgerechnet heute Nachmittag zurückholt?</p>
+</section><section class="page" data-i="5" hidden><h2>Rezepte, die man heimlich mitnimmt</h2>
+<p>Mittags stehen wir am Buffet eines Strandlokals, und Andrea liest die Schilder, wie andere Leute Liebesbriefe lesen. Melone mit Schafskäse. Quinoa mit Chia. Grüne Bohnen mit Gojibeeren. Aufläufe, Pilze. Wir flüstern wie zwei Spione, die Geheimpläne abschreiben: „Das machen wir zu Hause.“ – „Das auch.“ Um uns herum sitzen Menschen mit Handys und Getränken und sehen so entspannt aus, als hätten sie ihre Zeit auch irgendwo im Sand vergessen.</p>
+<p>Danach sitzen wir an unserem Stammplatz in der Sonne, auf „unserem Sitz“, und essen unser mitgebrachtes Brot. Es knackt, es duftet, die Krümel fallen in den Sand, und eine Möwe beobachtet jeden einzelnen.</p>
+<p>Ich schaue öfter auf mein Handy als aufs Meer. Ich weiß, wie das klingt. Aber seit heute Morgen traue ich der Zeit nicht mehr ganz.</p>
+</section><section class="page" data-i="6" hidden><h2>Die Lehmmenschen von Arillas</h2>
+<p>Weiter nach Arillas. Ganz am Ende des Strandes, dort, wo die Leute ihre Badesachen nicht mehr brauchen, wäscht das Meer grauen, feinen Lehm aus dem Hang. Und dort stehen Menschen, die sich damit eingerieben haben, von den Haaren bis zu den Zehen. Sie sehen aus wie Figuren, die ein Töpfer gerade aus der Erde geholt und noch nicht gebrannt hat. Und sie tanzen. Ungelenk und glücklich, wie Großväter auf einer Hochzeit.</p>
+<p>„Irgendwann muss man wieder zurück zur Natur“, sage ich und schüttle lachend den Kopf. Ich, der Mann mit der Kamera. Der Beobachter. Fast schon ein Wissenschaftler.</p>
+<p>Fünf Minuten später stehe ich selbst im Lehm.</p>
+<p>Ich weiß nicht genau, wie das passiert ist. Erst nur ein bisschen an den Händen, um zu fühlen, wie er ist. Kühl und weich, wie Teig, der zu lange geruht hat. Dann an den Armen. Dann ist es sowieso egal. Am Ende habe ich Lehm auf dem Kopf, im Gesicht, in den Augenbrauen, und ich lache so sehr, dass er mir an den Wangen Risse bekommt. Ich sehe aus wie eine Statue, die gerade erfahren hat, dass sie Urlaub hat.</p>
+<p>Neben uns stehen zwei kleine Lehmfiguren im Sand, dicht nebeneinander, wie ein altes Paar, das aufs Meer schaut.</p>
+<p>Und während der Lehm auf meiner Haut trocknet und spannt, muss ich an Odysseus denken. Die Korfioten erzählen nämlich gern, dass ihre Insel das Scheria aus Homers Odyssee ist, die Insel der Phäaken. Dort wird Odysseus nach einem Schiffbruch an den Strand gespült, nackt, voller Salz, völlig erschöpft. Er bricht sich einen Zweig voller Blätter ab, um sich wenigstens ein bisschen zu bedecken, und geht so auf die Königstochter Nausikaa zu, die mit ihren Mägden am Fluss Wäsche gewaschen hat. Die Mägde rennen schreiend davon. Nausikaa bleibt stehen. Sie gibt ihm Kleider, etwas zu essen und den Weg zum Palast ihres Vaters. Und am Ende bringen ihn die Phäaken mit einem Schiff nach Hause.</p>
+<p>Wenn man so will, war der erste FKK-Gast von Korfu also ein König. Und man hat ihn nicht ausgelacht. Man hat ihn bewirtet.</p>
+<p>Ich habe keinen Zweig und keinen Palast in Sicht. Nur Lehm. Als ich mich danach im Meer abwasche, Schicht für Schicht, fühle ich mich ein bisschen wie neu gebrannt.</p>
+<p>Das gefällt mir an dieser Insel. Hier wird man nicht gefragt, was man anhat. Hier wird man gefragt, ob man hungrig ist.</p>
+</section><section class="page" data-i="7" hidden><h2>Nicht Agios Gordios!</h2>
+<p>Am Nachmittag fahren wir nach Agios Georgios. „Nicht Agios Gordios!“, rufe ich in die Kamera. Zweimal, zur Sicherheit. Wer die beiden verwechselt, landet weit im Süden und wundert sich den ganzen Tag, wo die Schmetterlingsinsel geblieben ist.</p>
+<p>Die Sonne steht schon tiefer. Ich rechne. Wie lange haben wir noch Licht? Reicht es? Der springende Schatten von heute Morgen geht mir nicht aus dem Kopf.</p>
+<p>Hinter dem Dorf Afionas führt ein Pfad hinunter zu einer schmalen Landzunge. Rechts und links davon liegen zwei Buchten, Rücken an Rücken, wie die zwei Flügel eines Schmetterlings. Die Leute nennen sie die Schmetterlingsinsel. Schmetterlinge gibt es dort keine. Ich habe genau hingeschaut. Kein einziger.</p>
+<p>„So“, sage ich, „jetzt hat die Andrea endlich mal ihren Wunsch erfüllt gekriegt.“ Und ich höre selbst, wie viel Freude in meiner Stimme liegt.</p>
+<p>Andrea geht ins Wasser und schwimmt. Hinaus, um die Felsen herum, ruhig und stark, Zug um Zug. Am Ufer bleiben Leute stehen und schauen ihr nach. Ich auch. Ich filme, und irgendwann vergesse ich zu filmen.</p>
+<p>Und da merke ich: Die Angst ist weg. Die Zeit hat sich nichts zurückgeholt. Die Stunde vom Morgen war kein gestohlenes Geld. Sie war geliehen, und hier, in diesem Wasser, wird sie ausgegeben. Genau so, wie es gedacht war.</p>
+<p>Ich denke an Retsina, den griechischen Wein, der nach Kiefernharz duftet. „Schmeckt lecker“, sage ich in die Kamera, „vor allem, wenn man Fisch isst.“ Den hole ich nach dem Schwimmen. Das ist mein Plan. Ein guter Plan.</p>
+<p>Andrea kommt aus dem Wasser, nass und lachend, und auf dem Weg hinauf findet sie eine Abkürzung zum Parkplatz, die niemand sonst gefunden hätte. Ich frage nicht, woher sie den Weg kennt. Manche Menschen haben einen Kompass im Herzen. Ich habe ein Navi.</p>
+</section><section class="page" data-i="8" hidden><h2>Die verlorene halbe Stunde</h2>
+<p>Am nächsten Morgen packen wir. Vier Tage Messonghi warten auf uns, danach acht Tage Agios Gordios. Ja, Gordios. Diesmal wirklich.</p>
+<p>„Good morning“, sage ich in die Kamera. „Es ist halb sieben.“</p>
+<p>Andrea schaut auf ihr Handy. „Sieben.“</p>
+<p>Ich schaue auf meins. Halb sieben. Sie schaut auf ihres. Sieben.</p>
+<p>Irgendwo zwischen ihrem Handy und meinem ist eine halbe Stunde verloren gegangen. Und ich glaube, ich weiß, wo sie ist: am Strand von Agios Stefanos. Bei zwölf Steinen im Sand, einem Stock und einem Mann, der versprochen hat, zurückzukommen und die richtige Zeit einzutragen.</p>
+<p>Ich ziehe den Zettel aus der Hemdtasche und lese den Satz noch einmal. <em>Sie wohnt in deinem Schatten.</em></p>
+<p>Und erst jetzt sehe ich, dass auch auf der Rückseite etwas steht.</p>
+<p>Es war die ganze Zeit da. Ich habe den Zettel nur nie umgedreht.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">هر کسی کو دور ماند از اصل خویش<br>باز جوید روزگار وصل خویش</p>
+<p><strong>Wer fern von seinem Ursprung lebt, sucht wieder die Zeit, in der er mit ihm eins war.</strong> <em>(Molana, Masnavi, Buch 1, Vers 4)</em></p>
+</blockquote>
+</section><section class="page riddle" data-i="9" hidden><h2>Eine Frage an dich</h2>
+<p>Wann hat die Zeit zuletzt auf dich gewartet? Ein Nachmittag, ein Gespräch, ein Strand, an dem du die Uhr vergessen hast? Schreib es in die Kommentare. Die schönste Geschichte erzähle ich in der nächsten Folge.</p>
+<p><em>Und die Auflösung vom letzten Mal: Was gehört dir allein, und doch benutzen es andere viel öfter als du? Dein Name.</em></p>
+</section><section class="page facts" data-i="10" hidden><h2>Wissen zum Land: Korfus wilder Nordwesten</h2>
+<ul>
+<li><strong>Agios Stefanos (San Stefanos):</strong> Der Strand von Agios Stefanos Avliotes ist etwa zwei Kilometer lang und schaut nach Westen, direkt in den Sonnenuntergang. Den italienischen Namen „San Stefanos“ benutzt man oft, um ihn vom gleichnamigen Ort an der Nordostküste zu unterscheiden. <a href="https://www.themediterraneantraveller.com/san-stefanos-corfu/">Quelle</a>  </li>
+<li><strong>Korfus einsame Nachbarn:</strong> Vom Hafen von San Stefanos fahren Boote zu den Diapontischen Inseln im Nordwesten. <a href="https://www.themediterraneantraveller.com/san-stefanos-corfu/">Quelle</a>  </li>
+<li><strong>Porto Timoni:</strong> So heißt die „Schmetterlingsinsel“ richtig: ein Doppelstrand bei Afionas. Zu Fuß sind es vom Dorf etwa 1,1 Kilometer und 20 bis 30 Minuten bergab, Boote starten in Agios Georgios. <a href="https://www.neverendingvoyage.com/porto-timoni-beach-corfu/">Quelle</a>  </li>
+<li><strong>Odysseus und Nausikaa:</strong> Seit der Antike wird Korfu mit Scheria verbunden, der Insel der Phäaken aus Homers Odyssee. Welcher Strand der richtige ist, darüber streiten die Korfioten bis heute gern; oft genannt wird Ermones an der Westküste.  </li>
+<li><strong>Retsina:</strong> Der griechische Weißwein bekommt sein Aroma vom Harz der Aleppo-Kiefer. Früher dichtete man mit dem Harz Amphoren ab. Heute ist „Retsina“ in der EU eine geschützte traditionelle Bezeichnung. <a href="https://en.wikipedia.org/wiki/Retsina">Quelle</a>  </li>
+<li><strong>Ein Satz zum Mitnehmen:</strong> <em>Ti óra íne?</em> (Τι ώρα είναι;) heißt „Wie spät ist es?“ Am Strand von San Stefanos antwortet manchmal ein Stein.  </li>
+<li><strong>Das ganze Video vom Tag:</strong> <a href="https://youtu.be/-K7FEzzkzOg">Korfu Roadtrip: Arillas &amp; San Stefanos</a></li>
+</ul>
+</section><section class="page" data-i="11" hidden><h2>Morgen</h2>
+<p>Eine halbe Stunde, die fehlt, ein Zettel mit einer Rückseite und ein neues Zuhause an der Ostküste: <strong>Korfu · Tag 4 · Montag, 28. September 2026 – Messonghi.</strong></p>
+</section><div class="pager"><button type="button" class="pb prev">← Zurück</button><span class="cnt" data-of="von" data-fa="0" data-n="12"></span><button type="button" class="pb nextb">Weiter →</button></div></div></div></div>
+<div class="lang" data-l="en" lang="en" hidden><h1 class="etitle">Corfu · Day 3 · Sunday, 27 September 2026 – The Clock That Waited for Us</h1><div class="book"><nav class="toc" aria-label="Kapitel"><p class="toch">Chapters</p><ol><li><button type="button" data-i="0"><span class="n">1</span><span class="t">Prologue</span></button></li><li><button type="button" data-i="1"><span class="n">2</span><span class="t">Has time ever waited for you?</span></button></li><li><button type="button" data-i="2"><span class="n">3</span><span class="t">The moon has already gone</span></button></li><li><button type="button" data-i="3"><span class="n">4</span><span class="t">The mountains are still there</span></button></li><li><button type="button" data-i="4"><span class="n">5</span><span class="t">The clock in the sand</span></button></li><li><button type="button" data-i="5"><span class="n">6</span><span class="t">Recipes you take home in secret</span></button></li><li><button type="button" data-i="6"><span class="n">7</span><span class="t">The clay people of Arillas</span></button></li><li><button type="button" data-i="7"><span class="n">8</span><span class="t">Not Agios Gordios!</span></button></li><li><button type="button" data-i="8"><span class="n">9</span><span class="t">The lost half hour</span></button></li><li><button type="button" data-i="9"><span class="n">10</span><span class="t">A question for you</span></button></li><li><button type="button" data-i="10"><span class="n">11</span><span class="t">Know the land: Corfu&#x27;s wild northwest</span></button></li><li><button type="button" data-i="11"><span class="n">12</span><span class="t">Tomorrow</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p><strong>Listen to the reed flute. It does not lament in order to tell of separation – its lament is already the story of separation.</strong> <em>(Molana, Masnavi, Book 1, verse 1)</em></p>
+</blockquote>
+</section><section class="page" data-i="1" hidden><h2>Has time ever waited for you?</h2>
+<p>Has time ever waited for you? I don't mean the way people say, "Time stood still." I mean really. So that you could see it with your own eyes?</p>
+<p>It happened to me. Sunday, 27 September, on a beach in the northwest of Corfu. I even have witnesses. They think they are scientists.</p>
+<p>But let me start at the beginning.</p>
+</section><section class="page" data-i="2" hidden><h2>The moon has already gone</h2>
+<p>It is seven in the morning, and I get up full of joy. I say so out loud into the camera, so that nobody can doubt it later. I look for the moon. Last night it was hanging bright above the sea. Now the sky is empty. Above the hills it turns pink, then orange, and then the sun comes up, very slowly, as if it had no appointments today either.</p>
+<p>Paper rustles in my shirt pocket. The note from the empty stage of the Babylon bar. Last night I read it ten times. One single sentence:</p>
+<p><em>Tomorrow you will find time. It lives in your shadow.</em></p>
+<p>I don't know who wrote it. Andrea says I should take it like a fortune cookie. But a fortune cookie does not lie next to a ney on an empty stage.</p>
+<p>We drive off. Greek radio is playing in the car. A man raves about kitchens and children's bedrooms, as if the happiness of mankind depended on a new worktop. In between, a friendly woman's voice from the satnav says, "Turn left." Of all the voices in this car, she is the only one who knows exactly where we are going.</p>
+</section><section class="page" data-i="3" hidden><h2>The mountains are still there</h2>
+<p>At the top of the hill above Agios Stefanos we stop. Below us lies the sea, so wide and so blue that you hardly want to believe it. And the sun is shining right into my eyes.</p>
+<p>"I can hardly see a thing," I say.</p>
+<p>My sunglasses are back in the apartment. I'll say this very quietly. In Abadan they say we grew up under the sun. And anyone who grows up under the sun wears Ray-Bans. Always. I hold my hand over my eyes and hope that nobody from Abadan is watching right now.</p>
+<p>Behind us is a retreat I recognise at once. Five years ago, Andrea and I spent a week here doing yoga and making music. Everything is still in its place: the paths, the trees, the view.</p>
+<p>"The mountains are still where they were," I say.</p>
+<p>Of course they are. Mountains are poor travellers. But inside that sentence there is another one I don't say out loud: we are the ones who have changed.</p>
+<p>Right now, women with yoga mats under their arms are walking to class. I count. There isn't a single man among them. "It's always interesting with esoteric stuff," I say to Andrea, very scientifically. She just looks at me. A look that asks: And who stood on a mat here every single morning back then? I decide not to say anything else.</p>
+<p>We park in the sun by our old café. You can recognise it by a flag with a woman on it. Coffee, then the footpath down to the beach. The air is as fresh as the first thought of the morning. A sign offers sports massage. I think about it for a moment. Then I decide that my muscles haven't done anything yet today that deserves a reward.</p>
+</section><section class="page" data-i="4" hidden><h2>The clock in the sand</h2>
+<p>When I turn around, Andrea is already kneeling in the sand, drawing.</p>
+<p>"Something esoteric again," I say, and film her.</p>
+<p>"You've got no appointments," she says without looking up. "You're going to exploit my creativity."</p>
+<p>She's right. I have no appointments. I can't remember the last time I could say that.</p>
+<p>Her circle becomes a clock. I look for pale stones, she lays them down: one, two, three, all the way to twelve. In the middle we push a stick into the sand. Its shadow falls thin and dark across the sand, like the hand of a clock nobody needs to wind.</p>
+<p>Then the scientists arrive. That's what I call them, anyway. A few beachgoers stop, towels still over their shoulders, and within a minute there is a serious debate: Where does the three go? Is the twelve really in the right place? One of them squints and takes a bearing on the sun like an old sailor.</p>
+<p>"It doesn't matter," says Andrea.</p>
+<p>The scientists look at her as if she had just abolished gravity.</p>
+<p>We ask one of them to come back later and mark the correct time once he knows it exactly. He nods very solemnly. The way you make a promise you really intend to keep.</p>
+<p>And then it happens.</p>
+<p>We place stones, we move stones, we argue about the four. Half an hour goes by, maybe more. On my phone the minutes keep passing, as they always do. But the stick's shadow does not move. It lies exactly where it lay when we started.</p>
+<p>I put a little splinter of shell at its tip, just to be sure. Ten minutes later the tip is still lying exactly on the splinter. Not a millimetre.</p>
+<p>The sailor notices too. He looks at his wristwatch, then at the sky, then at the shadow, then at his wristwatch again. He says nothing. A scientist would rather say nothing at all than something unscientific.</p>
+<p>Andrea isn't surprised in the slightest. She lays down the twelve for the third time and hums to herself.</p>
+<p>I stand next to our clock, and my own shadow falls long across the stones. Then I remember the note. <em>It lives in your shadow.</em> In the middle of all that sunshine, a cold shiver runs down my back.</p>
+<p>"And so time passes," I say quietly, "till death do us part."</p>
+<p>Andrea looks up. "Then get out of the sun. You're standing on my three."</p>
+<p>I have to laugh. And I think of Khayyam. Every child in Iran knows him as a poet, but he was also an astronomer. Almost a thousand years ago in Isfahan he helped to recalculate the Persian calendar, and the Iranian calendar is still based on it today. A man who measured time as precisely as hardly anyone else. And what does he write in his quatrains? That you cannot hold on to it.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">از دی که گذشت هیچ از او یاد مکن<br>فردا که نیامده‌ست فریاد مکن بر نامده و گذشته بنیاد مکن<br>حالی خوش باش و عمر بر باد مکن</p>
+<p><strong>Don't think about yesterday, which is gone. Don't lament tomorrow, which has not yet come. Build nothing on what was, nor on what is to come. Be happy now, and do not throw your life to the wind.</strong> <em>(attributed to Omar Khayyam)</em></p>
+</blockquote>
+<p>Maybe that's exactly what the shadow did. For a moment it stopped thinking about yesterday and tomorrow.</p>
+<p>As we leave, I turn around once more. And I see the shadow jump. Not slowly, the way shadows wander. It jumps forward with a jolt, a whole stretch at once, like a child in hide-and-seek who has kept still too long and now dashes back to its place.</p>
+<p>Time waited for us. Now it is catching up.</p>
+<p>And I get a little scared. Because today is the day Andrea finally wants to go to the Butterfly Island. She has dreamed of it for a long time. What if time takes back its gift of an hour this very afternoon?</p>
+</section><section class="page" data-i="5" hidden><h2>Recipes you take home in secret</h2>
+<p>At lunchtime we stand at the buffet of a beach restaurant, and Andrea reads the labels the way other people read love letters. Melon with sheep's cheese. Quinoa with chia. Green beans with goji berries. Bakes, mushrooms. We whisper like two spies copying secret plans: "We'll make that at home." – "That one too." All around us, people sit with their phones and drinks, looking so relaxed, as if they had also left their time somewhere in the sand.</p>
+<p>Afterwards we sit at our usual spot in the sun, on "our seat", and eat the bread we brought with us. It crackles, it smells wonderful, the crumbs fall into the sand, and a seagull watches every single one.</p>
+<p>I look at my phone more often than at the sea. I know how that sounds. But since this morning I don't quite trust time anymore.</p>
+</section><section class="page" data-i="6" hidden><h2>The clay people of Arillas</h2>
+<p>On to Arillas. At the very end of the beach, where people no longer need their swimwear, the sea washes fine grey clay out of the slope. And there stand people who have rubbed themselves with it from their hair down to their toes. They look like figures a potter has just lifted out of the earth and not yet fired. And they dance. Clumsy and happy, like grandfathers at a wedding.</p>
+<p>"At some point you have to go back to nature," I say, shaking my head and laughing. Me, the man with the camera. The observer. Practically a scientist.</p>
+<p>Five minutes later I'm standing in the clay myself.</p>
+<p>I'm not quite sure how it happened. At first just a little on my hands, to feel what it's like. Cool and soft, like dough that has rested too long. Then on my arms. After that it doesn't matter anyway. In the end there is clay on my head, on my face, in my eyebrows, and I'm laughing so hard that it cracks on my cheeks. I look like a statue that has just found out it's on holiday.</p>
+<p>Next to us, two little clay figures stand in the sand, close together, like an old couple looking out to sea.</p>
+<p>And while the clay dries and tightens on my skin, I can't help thinking of Odysseus. The people of Corfu like to tell you that their island is the Scheria of Homer's Odyssey, the island of the Phaeacians. That is where Odysseus is washed ashore after a shipwreck – naked, covered in salt, utterly exhausted. He breaks off a leafy branch to cover himself at least a little and walks like that towards the princess Nausicaa, who has been washing clothes at the river with her maids. The maids run away screaming. Nausicaa stays where she is. She gives him clothes, something to eat, and the way to her father's palace. And in the end the Phaeacians take him home by ship.</p>
+<p>So, if you like, Corfu's first naturist guest was a king. And nobody laughed at him. They gave him a meal.</p>
+<p>I have no branch and no palace in sight. Just clay. When I wash it off in the sea afterwards, layer by layer, I feel a little as if I'd been freshly fired.</p>
+<p>That's what I love about this island. Here nobody asks you what you're wearing. Here they ask you whether you're hungry.</p>
+</section><section class="page" data-i="7" hidden><h2>Not Agios Gordios!</h2>
+<p>In the afternoon we drive to Agios Georgios. "Not Agios Gordios!" I call into the camera. Twice, to be safe. Anyone who mixes the two up ends up far to the south and spends the whole day wondering where the Butterfly Island went.</p>
+<p>The sun is already lower. I do the maths. How much light do we have left? Will it be enough? The jumping shadow from this morning won't leave my mind.</p>
+<p>Behind the village of Afionas, a path leads down to a narrow spit of land. To the right and left of it lie two bays, back to back, like the two wings of a butterfly. People call it the Butterfly Island. There are no butterflies there. I looked very carefully. Not a single one.</p>
+<p>"Right," I say, "now Andrea has finally got her wish." And I can hear for myself how much joy there is in my voice.</p>
+<p>Andrea walks into the water and swims. Out, around the rocks, calm and strong, stroke after stroke. On the shore, people stop and watch her. So do I. I film, and at some point I forget to film.</p>
+<p>And then I notice: the fear is gone. Time hasn't taken anything back. The hour from this morning wasn't stolen money. It was a loan, and here, in this water, it is being spent. Exactly as it was meant to be.</p>
+<p>I think of retsina, the Greek wine that smells of pine resin. "Tastes delicious," I say into the camera, "especially with fish." I'll fetch some after the swim. That's my plan. A good plan.</p>
+<p>Andrea comes out of the water, wet and laughing, and on the way back up she finds a shortcut to the car park that nobody else would have found. I don't ask how she knows the way. Some people have a compass in their heart. I have a satnav.</p>
+</section><section class="page" data-i="8" hidden><h2>The lost half hour</h2>
+<p>The next morning we pack. Four days in Messonghi are waiting for us, then eight days in Agios Gordios. Yes, Gordios. This time for real.</p>
+<p>"Good morning," I say into the camera. "It's half past six."</p>
+<p>Andrea looks at her phone. "Seven."</p>
+<p>I look at mine. Half past six. She looks at hers. Seven.</p>
+<p>Somewhere between her phone and mine, half an hour has gone missing. And I think I know where it is: on the beach at Agios Stefanos. With twelve stones in the sand, a stick, and a man who promised to come back and mark the correct time.</p>
+<p>I take the note out of my shirt pocket and read the sentence again. <em>It lives in your shadow.</em></p>
+<p>And only now do I see that there is something written on the back as well.</p>
+<p>It was there the whole time. I just never turned the note over.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">هر کسی کو دور ماند از اصل خویش<br>باز جوید روزگار وصل خویش</p>
+<p><strong>Whoever lives far from their origin seeks again the time when they were one with it.</strong> <em>(Molana, Masnavi, Book 1, verse 4)</em></p>
+</blockquote>
+</section><section class="page riddle" data-i="9" hidden><h2>A question for you</h2>
+<p>When did time last wait for you? An afternoon, a conversation, a beach where you forgot the clock? Write it in the comments. I'll tell the most beautiful story in the next episode.</p>
+<p><em>And the answer to last time's riddle: What belongs to you alone, yet others use it far more often than you do? Your name.</em></p>
+</section><section class="page facts" data-i="10" hidden><h2>Know the land: Corfu&#x27;s wild northwest</h2>
+<ul>
+<li><strong>Agios Stefanos (San Stefanos):</strong> The beach of Agios Stefanos Avliotes is about two kilometres long and faces west, straight into the sunset. The Italian name "San Stefanos" is often used to tell it apart from the village of the same name on the northeast coast. <a href="https://www.themediterraneantraveller.com/san-stefanos-corfu/">Source</a>  </li>
+<li><strong>Corfu's lonely neighbours:</strong> Boats leave the harbour of San Stefanos for the Diapontian Islands in the northwest. <a href="https://www.themediterraneantraveller.com/san-stefanos-corfu/">Source</a>  </li>
+<li><strong>Porto Timoni:</strong> That's the real name of the "Butterfly Island": a double beach near Afionas. On foot it is about 1.1 kilometres and 20 to 30 minutes downhill from the village; boats leave from Agios Georgios. <a href="https://www.neverendingvoyage.com/porto-timoni-beach-corfu/">Source</a>  </li>
+<li><strong>Odysseus and Nausicaa:</strong> Since antiquity, Corfu has been linked with Scheria, the island of the Phaeacians in Homer's Odyssey. Which beach is the right one is still a favourite argument among Corfiots; Ermones on the west coast is often named.  </li>
+<li><strong>Retsina:</strong> This Greek white wine gets its aroma from the resin of the Aleppo pine. In the past the resin was used to seal amphorae. Today "Retsina" is a protected traditional term in the EU. <a href="https://en.wikipedia.org/wiki/Retsina">Source</a>  </li>
+<li><strong>A phrase to take with you:</strong> <em>Ti óra íne?</em> (Τι ώρα είναι;) means "What time is it?" On the beach at San Stefanos, a stone sometimes answers.  </li>
+<li><strong>The full video of the day:</strong> <a href="https://youtu.be/-K7FEzzkzOg">Corfu Road Trip: Arillas &amp; San Stefanos</a></li>
+</ul>
+</section><section class="page" data-i="11" hidden><h2>Tomorrow</h2>
+<p>Half an hour that's missing, a note with a back side, and a new home on the east coast: <strong>Corfu · Day 4 · Monday, 28 September 2026 – Messonghi.</strong></p>
+</section><div class="pager"><button type="button" class="pb prev">← Back</button><span class="cnt" data-of="of" data-fa="0" data-n="12"></span><button type="button" class="pb nextb">Next →</button></div></div></div></div>
+<div class="lang" data-l="fa" lang="fa" dir="rtl" hidden><h1 class="etitle">کورفو · روز ۳ · یکشنبه ۲۷ سپتامبر ۲۰۲۶ – ساعتی که منتظر ما ماند</h1><div class="book"><nav class="toc" aria-label="Kapitel"><p class="toch">فصل‌ها</p><ol><li><button type="button" data-i="0"><span class="n">۱</span><span class="t">پیش‌درآمد</span></button></li><li><button type="button" data-i="1"><span class="n">۲</span><span class="t">تا حالا زمان منتظرت مانده؟</span></button></li><li><button type="button" data-i="2"><span class="n">۳</span><span class="t">ماه رفته است</span></button></li><li><button type="button" data-i="3"><span class="n">۴</span><span class="t">کوه‌ها هنوز سر جایشان هستند</span></button></li><li><button type="button" data-i="4"><span class="n">۵</span><span class="t">ساعتی روی شن</span></button></li><li><button type="button" data-i="5"><span class="n">۶</span><span class="t">دستورپخت‌هایی که یواشکی می‌بری</span></button></li><li><button type="button" data-i="6"><span class="n">۷</span><span class="t">آدم‌های گلی آریلاس</span></button></li><li><button type="button" data-i="7"><span class="n">۸</span><span class="t">آگیوس گوردیوس نه!</span></button></li><li><button type="button" data-i="8"><span class="n">۹</span><span class="t">نیم ساعتِ گمشده</span></button></li><li><button type="button" data-i="9"><span class="n">۱۰</span><span class="t">یک سؤال از تو</span></button></li><li><button type="button" data-i="10"><span class="n">۱۱</span><span class="t">دانستنی‌های سرزمین: شمال‌غربِ وحشی کورفو</span></button></li><li><button type="button" data-i="11"><span class="n">۱۲</span><span class="t">فردا</span></button></li></ol></nav><div class="leaf"><div class="prog"><span></span></div><section class="page" data-i="0"><blockquote><p class="fa" dir="rtl" lang="fa">بشنو این نی چون شکایت می‌کند<br>از جدایی‌ها حکایت می‌کند</p>
+<p><em>(مولانا، مثنوی، دفتر اول، بیت ۱)</em></p>
+</blockquote>
+</section><section class="page" data-i="1" hidden><h2>تا حالا زمان منتظرت مانده؟</h2>
+<p>تا حالا شده زمان منتظرت بماند؟ منظورم آن جمله‌ای نیست که همه می‌گویند: «زمان ایستاد.» منظورم واقعاً است. طوری که با چشم خودت ببینی؟</p>
+<p>برای من پیش آمد. یکشنبه، ۲۷ سپتامبر، روی ساحلی در شمال‌غربی کورفو. حتی شاهد هم دارم. خودشان فکر می‌کنند دانشمندند.</p>
+<p>ولی بگذار از اول تعریف کنم.</p>
+</section><section class="page" data-i="2" hidden><h2>ماه رفته است</h2>
+<p>ساعت هفت صبح است و من با کمال شوق از خواب بیدار می‌شوم. این را بلند جلوی دوربین هم می‌گویم، که بعداً کسی شک نکند. دنبال ماه می‌گردم. دیشب هنوز روشن بالای دریا آویزان بود. حالا آسمان خالی است. بالای تپه‌ها رنگ صورتی می‌شود، بعد نارنجی، و بعد خورشید می‌آید، خیلی آرام، انگار امروز او هم هیچ قراری ندارد.</p>
+<p>توی جیب پیراهنم کاغذی خش‌خش می‌کند. همان یادداشت از روی صحنهٔ خالی بار «بابل». دیشب ده بار خواندمش. فقط یک جمله:</p>
+<p><em>فردا زمان را پیدا می‌کنی. او در سایهٔ تو خانه دارد.</em></p>
+<p>نمی‌دانم چه کسی نوشته. آندره‌آ می‌گوید مثل کلوچهٔ فال نگاهش کن. ولی کلوچهٔ فال که کنار یک نی روی صحنهٔ خالی نمی‌افتد.</p>
+<p>راه می‌افتیم. توی ماشین رادیوی یونانی روشن است. مردی با شور و حرارت از آشپزخانه و اتاق بچه حرف می‌زند، انگار خوشبختی بشریت به یک صفحهٔ کابینت تازه بند است. لابه‌لایش صدای مهربان زنی از مسیریاب می‌گوید: «به چپ بپیچید.» از میان همهٔ صداهای این ماشین، فقط اوست که دقیق می‌داند کجا می‌رویم.</p>
+</section><section class="page" data-i="3" hidden><h2>کوه‌ها هنوز سر جایشان هستند</h2>
+<p>بالای کوه، روی آگیوس استفانوس، نگه می‌داریم. پایین دریا افتاده، آن‌قدر پهن و آن‌قدر آبی که آدم باورش نمی‌شود. و خورشید درست توی چشم‌های من است.</p>
+<p>می‌گویم: «تقریباً هیچ‌چی نمی‌بینم.»</p>
+<p>عینک آفتابی‌ام توی آپارتمان مانده. این را این‌جا خیلی آهسته می‌گویم. ما آبادانی‌ها می‌گوییم زیر آفتاب بزرگ شده‌ایم. و کسی که زیر آفتاب بزرگ شده، ری‌بن می‌زند. همیشه. دستم را جلوی چشمم می‌گیرم و امیدوارم الان هیچ آبادانی‌ای نگاهم نکند.</p>
+<p>پشت سرمان مجموعه‌ای است که فوراً می‌شناسمش. پنج سال پیش من و آندره‌آ یک هفته این‌جا یوگا کار کردیم و موسیقی زدیم. همه‌چیز هنوز سر جایش است: راه‌ها، درخت‌ها، منظره.</p>
+<p>می‌گویم: «کوه‌ها هنوز همان‌جایی‌اند که بودند.»</p>
+<p>معلوم است که هستند. کوه‌ها مسافرهای خوبی نیستند. ولی توی این جمله، جملهٔ دیگری هم پنهان است که به زبان نمی‌آورم: این ما هستیم که عوض شده‌ایم.</p>
+<p>همین حالا چند زن با تشک یوگا زیر بغل به کلاس می‌روند. می‌شمارم. حتی یک مرد هم میانشان نیست. خیلی علمی به آندره‌آ می‌گویم: «با این چیزهای عرفانی همیشه همین‌طور است.» فقط نگاهم می‌کند. نگاهی که می‌پرسد: آن‌وقت‌ها هر روز صبح چه کسی این‌جا روی تشک ایستاده بود؟ ترجیح می‌دهم دیگر چیزی نگویم.</p>
+<p>ماشین را زیر آفتاب، کنار کافهٔ قدیمی‌مان پارک می‌کنیم. از پرچمی که عکس زنی رویش است می‌شناسی‌اش. قهوه، بعد راه پیاده پایین به طرف ساحل. هوا تازه است، مثل اولین فکر صبح. تابلویی ماساژ ورزشی پیشنهاد می‌کند. کمی فکر می‌کنم. بعد به خودم می‌گویم: عضله‌هایم امروز هنوز کاری نکرده‌اند که جایزه بخواهد.</p>
+</section><section class="page" data-i="4" hidden><h2>ساعتی روی شن</h2>
+<p>وقتی برمی‌گردم، آندره‌آ زانو زده روی شن و نقاشی می‌کند.</p>
+<p>می‌گویم: «باز هم یک چیز عرفانی» و فیلم می‌گیرم.</p>
+<p>بی‌آن‌که سرش را بلند کند، می‌گوید: «تو که هیچ قراری نداری. از خلاقیت من سوءاستفاده می‌کنی.»</p>
+<p>راست می‌گوید. هیچ قراری ندارم. یادم نمی‌آید آخرین بار کی توانستم این جمله را بگویم.</p>
+<p>از دایره‌اش یک ساعت درست می‌شود. من سنگ‌های روشن پیدا می‌کنم، او می‌چیندشان: یک، دو، سه، تا دوازده. وسطش چوبی توی شن فرو می‌کنیم. سایه‌اش باریک و تیره روی شن می‌افتد، مثل عقربهٔ ساعتی که هیچ‌کس لازم نیست کوکش کند.</p>
+<p>بعد سروکلهٔ دانشمندها پیدا می‌شود. دست‌کم من این‌طور صدایشان می‌کنم. چند نفر از آدم‌های ساحل می‌ایستند، حوله هنوز روی شانه، و بعد از یک دقیقه مشورتِ جدی شروع می‌شود: سه کجا باید باشد؟ دوازده واقعاً سر جای درستش است؟ یکی چشم‌هایش را تنگ می‌کند و مثل یک دریانورد پیر خورشید را نشانه می‌گیرد.</p>
+<p>آندره‌آ می‌گوید: «فرقی نمی‌کند.»</p>
+<p>دانشمندها طوری نگاهش می‌کنند که انگار همین الان جاذبه را لغو کرده.</p>
+<p>از یکی‌شان خواهش می‌کنیم بعداً برگردد و ساعت درست را علامت بزند، وقتی دقیق فهمید. خیلی رسمی سر تکان می‌دهد. همان‌طور که آدم قولی می‌دهد که واقعاً می‌خواهد پایش بایستد.</p>
+<p>و بعد اتفاق می‌افتد.</p>
+<p>سنگ می‌گذاریم، سنگ جابه‌جا می‌کنیم، سرِ چهار بحث می‌کنیم. نیم ساعت می‌گذرد، شاید بیشتر. روی گوشی‌ام دقیقه‌ها مثل همیشه جلو می‌روند. ولی سایهٔ چوب تکان نمی‌خورد. درست همان‌جایی است که وقتی شروع کردیم بود.</p>
+<p>برای این‌که مطمئن شوم، تکه‌صدف کوچکی سر سایه می‌گذارم. ده دقیقه بعد، نوک سایه هنوز درست روی همان تکه‌صدف است. یک میلی‌متر هم جابه‌جا نشده.</p>
+<p>دریانورد هم متوجه می‌شود. به ساعت مچی‌اش نگاه می‌کند، بعد به آسمان، بعد به سایه، بعد دوباره به ساعت مچی‌اش. چیزی نمی‌گوید. دانشمند ترجیح می‌دهد هیچ نگوید تا این‌که چیزی غیرعلمی بگوید.</p>
+<p>آندره‌آ اصلاً تعجب نمی‌کند. برای بار سوم دوازده را از نو می‌چیند و زیر لب زمزمه می‌کند.</p>
+<p>کنار ساعتمان می‌ایستم و سایهٔ خودم بلند روی سنگ‌ها می‌افتد. یاد یادداشت می‌افتم. <em>او در سایهٔ تو خانه دارد.</em> وسط آفتاب، سرمایی از پشتم پایین می‌رود.</p>
+<p>آهسته می‌گویم: «و همین‌طور زمان می‌گذرد، تا مرگ ما را از هم جدا کند.»</p>
+<p>آندره‌آ سرش را بلند می‌کند: «پس از جلوی آفتاب برو کنار. روی سهٔ من ایستاده‌ای.»</p>
+<p>خنده‌ام می‌گیرد. و یاد خیام می‌افتم. پیش ما هر بچه‌ای او را شاعر می‌شناسد، ولی منجم هم بود. نزدیک هزار سال پیش در اصفهان کمک کرد تقویم ایرانی از نو حساب شود، و تقویم ایران هنوز هم بر پایهٔ همان است. مردی که زمان را دقیق‌تر از تقریباً هر کس دیگری اندازه گرفت. و در رباعی‌هایش چه می‌نویسد؟ این‌که نمی‌شود نگهش داشت.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">از دی که گذشت هیچ از او یاد مکن<br>فردا که نیامده‌ست فریاد مکن بر نامده و گذشته بنیاد مکن<br>حالی خوش باش و عمر بر باد مکن</p>
+<p><em>(منسوب به خیام)</em></p>
+</blockquote>
+<p>شاید سایه دقیقاً همین کار را کرد. یک لحظه دیگر به دیروز و فردا فکر نکرد.</p>
+<p>وقتی راه می‌افتیم، یک بار دیگر برمی‌گردم. و می‌بینم که سایه می‌پرد. نه آرام، آن‌طور که سایه‌ها راه می‌روند. با یک تکان، یک تکهٔ بزرگ جلو می‌پرد، مثل بچه‌ای که در قایم‌باشک زیادی بی‌حرکت مانده و حالا تند می‌دود سر جایش.</p>
+<p>زمان منتظر ما ماند. حالا دارد خودش را می‌رساند.</p>
+<p>و کمی می‌ترسم. چون امروز همان روزی است که آندره‌آ بالاخره می‌خواهد به جزیرهٔ پروانه برود. مدت‌هاست خوابش را می‌بیند. اگر زمان آن یک ساعتی را که هدیه داد، درست امروز بعدازظهر پس بگیرد چه؟</p>
+</section><section class="page" data-i="5" hidden><h2>دستورپخت‌هایی که یواشکی می‌بری</h2>
+<p>ظهر جلوی بوفهٔ رستورانی کنار ساحل ایستاده‌ایم، و آندره‌آ برچسب‌ها را طوری می‌خواند که بقیه نامهٔ عاشقانه می‌خوانند. خربزه با پنیر گوسفندی. کینوا با چیا. لوبیاسبز با گوجی‌بری. خوراک‌های تنوری، قارچ. مثل دو جاسوس که نقشهٔ سری رونویسی می‌کنند پچ‌پچ می‌کنیم: «این را توی خانه درست می‌کنیم.» – «این را هم.» دور و برمان آدم‌ها با گوشی و نوشیدنی نشسته‌اند و آن‌قدر آسوده‌اند که انگار آن‌ها هم زمانشان را جایی توی شن جا گذاشته‌اند.</p>
+<p>بعد سر جای همیشگی‌مان زیر آفتاب، روی «نشیمنِ خودمان»، می‌نشینیم و نانی را که با خودمان آورده‌ایم می‌خوریم. ترق‌تروق می‌کند، بوی خوبی می‌دهد، خرده‌هایش روی شن می‌ریزد، و یک مرغ دریایی تک‌تکشان را زیر نظر دارد.</p>
+<p>بیشتر از دریا به گوشی‌ام نگاه می‌کنم. می‌دانم چه‌طور به نظر می‌رسد. ولی از امروز صبح دیگر به زمان کاملاً اعتماد ندارم.</p>
+</section><section class="page" data-i="6" hidden><h2>آدم‌های گلی آریلاس</h2>
+<p>می‌رویم به آریلاس. ته ساحل، همان‌جایی که آدم‌ها دیگر لباس شنا لازم ندارند، دریا گِلِ خاکستری و نرمی را از دامنه بیرون می‌شوید. و آن‌جا آدم‌هایی ایستاده‌اند که از موی سر تا انگشت پا خودشان را با آن گل مالیده‌اند. شبیه مجسمه‌هایی‌اند که کوزه‌گری تازه از خاک بیرون آورده و هنوز در کوره نپخته. و می‌رقصند. ناشیانه و خوشحال، مثل پدربزرگ‌ها در عروسی.</p>
+<p>با خنده سر تکان می‌دهم و می‌گویم: «آدم بالاخره یک روز باید برگردد به دامن طبیعت.» من، مردی که دوربین دستش است. تماشاچی. تقریباً یک دانشمند.</p>
+<p>پنج دقیقه بعد خودم وسط گِل ایستاده‌ام.</p>
+<p>دقیق نمی‌دانم چه‌طور شد. اول فقط کمی روی دست‌هایم، که ببینم چه‌جوری است. خنک و نرم، مثل خمیری که زیادی ورآمده. بعد روی بازوها. بعد دیگر فرقی نمی‌کند. آخرش گِل روی سرم است، روی صورتم، توی ابروهایم، و آن‌قدر می‌خندم که روی گونه‌هایم ترک برمی‌دارد. شبیه مجسمه‌ای شده‌ام که تازه فهمیده به مرخصی آمده.</p>
+<p>کنارمان دو مجسمهٔ کوچک گِلی روی شن ایستاده‌اند، چسبیده به هم، مثل زن و شوهری پیر که به دریا نگاه می‌کنند.</p>
+<p>و همان‌طور که گِل روی پوستم خشک می‌شود و می‌کشد، یاد اودیسه می‌افتم. اهالی کورفو دوست دارند بگویند جزیره‌شان همان «اسخریا»ست در اودیسهٔ هومر، جزیرهٔ فایاکیان. همان‌جا که اودیسه بعد از شکستن کشتی‌اش به ساحل می‌افتد، برهنه، پوشیده از نمک، از پا افتاده. شاخه‌ای پربرگ می‌شکند تا دست‌کم کمی خودش را بپوشاند، و همین‌طور به طرف ناوسیکا، دختر پادشاه، می‌رود که با کنیزهایش کنار رودخانه رخت شسته. کنیزها جیغ‌کشان فرار می‌کنند. ناوسیکا سر جایش می‌ماند. به او لباس می‌دهد، چیزی برای خوردن، و راه کاخ پدرش را نشانش می‌دهد. و در آخر فایاکیان او را با کشتی به خانه‌اش می‌رسانند.</p>
+<p>پس اگر بخواهی، اولین مهمان ساحل برهنگان کورفو یک پادشاه بود. و کسی به او نخندید. از او پذیرایی کردند.</p>
+<p>من نه شاخه‌ای دارم و نه کاخی در کار است. فقط گِل. وقتی بعد در دریا لایه‌لایه می‌شویمش، حس می‌کنم انگار تازه از کوره درآمده‌ام.</p>
+<p>همین را در این جزیره دوست دارم. این‌جا کسی نمی‌پرسد چه پوشیده‌ای. این‌جا می‌پرسند گرسنه‌ای یا نه.</p>
+</section><section class="page" data-i="7" hidden><h2>آگیوس گوردیوس نه!</h2>
+<p>بعدازظهر به آگیوس گئورگیوس می‌رویم. جلوی دوربین داد می‌زنم: «آگیوس گوردیوس نه!» دو بار، محض احتیاط. هر کس این دو را قاطی کند، سر از جنوب جزیره درمی‌آورد و تمام روز در عجب است که جزیرهٔ پروانه کجا رفته.</p>
+<p>خورشید پایین‌تر آمده. حساب می‌کنم. چه‌قدر نور داریم؟ کافی است؟ سایه‌ای که صبح جلو پرید از سرم بیرون نمی‌رود.</p>
+<p>پشت روستای آفیوناس کوره‌راهی پایین می‌رود تا باریکه‌ای از خشکی. دو طرفش دو خلیج پشت به پشت هم افتاده‌اند، مثل دو بال یک پروانه. مردم اسمش را گذاشته‌اند جزیرهٔ پروانه. پروانه‌ای آن‌جا نیست. خوب نگاه کردم. حتی یکی.</p>
+<p>می‌گویم: «خب، بالاخره آرزوی آندره‌آ برآورده شد.» و خودم می‌شنوم که چه‌قدر شادی در صدایم هست.</p>
+<p>آندره‌آ به آب می‌زند و شنا می‌کند. دور، دور صخره‌ها، آرام و قوی، دست به دست. کنار ساحل آدم‌ها می‌ایستند و تماشایش می‌کنند. من هم. فیلم می‌گیرم، و یک جایی یادم می‌رود که فیلم بگیرم.</p>
+<p>و آن‌وقت می‌فهمم: ترس رفته. زمان چیزی پس نگرفته. آن یک ساعت صبح پول دزدی نبود. قرض بود، و این‌جا، در این آب، خرج می‌شود. درست همان‌طور که قرار بود.</p>
+<p>یاد رتسینا می‌افتم، شراب یونانی که بوی صمغ کاج می‌دهد. جلوی دوربین می‌گویم: «خوشمزه است، مخصوصاً با ماهی.» بعد از شنا می‌روم می‌گیرم. نقشه‌ام این است. نقشهٔ خوبی است.</p>
+<p>آندره‌آ خیس و خندان از آب بیرون می‌آید، و در راه بالا میان‌بُری به پارکینگ پیدا می‌کند که هیچ‌کس دیگری پیدا نمی‌کرد. نمی‌پرسم راه را از کجا بلد است. بعضی آدم‌ها توی دلشان قطب‌نما دارند. من مسیریاب دارم.</p>
+</section><section class="page" data-i="8" hidden><h2>نیم ساعتِ گمشده</h2>
+<p>صبح روز بعد چمدان می‌بندیم. چهار روز مسونگی منتظرمان است، بعد هشت روز آگیوس گوردیوس. بله، گوردیوس. این بار واقعاً.</p>
+<p>جلوی دوربین می‌گویم: «صبح بخیر. ساعت شش و نیم است.»</p>
+<p>آندره‌آ به گوشی‌اش نگاه می‌کند: «هفت.»</p>
+<p>من به گوشی خودم نگاه می‌کنم. شش و نیم. او به گوشی خودش. هفت.</p>
+<p>یک جایی میان گوشی او و گوشی من، نیم ساعت گم شده. و فکر می‌کنم می‌دانم کجاست: روی ساحل آگیوس استفانوس. کنار دوازده سنگ روی شن، یک چوب، و مردی که قول داد برگردد و ساعت درست را علامت بزند.</p>
+<p>یادداشت را از جیب پیراهنم درمی‌آورم و جمله را دوباره می‌خوانم. <em>او در سایهٔ تو خانه دارد.</em></p>
+<p>و تازه حالا می‌بینم که پشتش هم چیزی نوشته شده.</p>
+<p>تمام مدت همان‌جا بود. فقط من هیچ‌وقت کاغذ را برنگردانده بودم.</p>
+<blockquote><p class="fa" dir="rtl" lang="fa">هر کسی کو دور ماند از اصل خویش<br>باز جوید روزگار وصل خویش</p>
+<p><em>(مولانا، مثنوی، دفتر اول، بیت ۴)</em></p>
+</blockquote>
+</section><section class="page riddle" data-i="9" hidden><h2>یک سؤال از تو</h2>
+<p>آخرین بار کی زمان منتظرت ماند؟ یک بعدازظهر، یک گفت‌وگو، ساحلی که ساعت را در آن فراموش کردی؟ در کامنت‌ها بنویس. قشنگ‌ترین داستان را در قسمت بعد تعریف می‌کنم.</p>
+<p><em>و جواب معمای دفعهٔ قبل: چه چیزی فقط مال توست، ولی دیگران خیلی بیشتر از خودت از آن استفاده می‌کنند؟ اسمت.</em></p>
+</section><section class="page facts" data-i="10" hidden><h2>دانستنی‌های سرزمین: شمال‌غربِ وحشی کورفو</h2>
+<ul>
+<li><strong>آگیوس استفانوس (سان استفانوس):</strong> ساحل آگیوس استفانوس آولیوتس حدود دو کیلومتر طول دارد و رو به غرب است، درست رو به غروب. نام ایتالیایی «سان استفانوس» را اغلب به کار می‌برند تا با روستای هم‌نامش در ساحل شمال‌شرقی اشتباه نشود. <a href="https://www.themediterraneantraveller.com/san-stefanos-corfu/">منبع</a>  </li>
+<li><strong>همسایه‌های تنهای کورفو:</strong> از بندر سان استفانوس قایق‌هایی به جزایر دیاپونتی در شمال‌غرب می‌روند. <a href="https://www.themediterraneantraveller.com/san-stefanos-corfu/">منبع</a>  </li>
+<li><strong>پورتو تیمونی:</strong> نام واقعی «جزیرهٔ پروانه» همین است: ساحلی دوقلو نزدیک آفیوناس. پیاده از روستا حدود ۱٫۱ کیلومتر و ۲۰ تا ۳۰ دقیقه سراشیبی است؛ قایق‌ها از آگیوس گئورگیوس راه می‌افتند. <a href="https://www.neverendingvoyage.com/porto-timoni-beach-corfu/">منبع</a>  </li>
+<li><strong>اودیسه و ناوسیکا:</strong> از دوران باستان کورفو را با اسخریا، جزیرهٔ فایاکیان در اودیسهٔ هومر، یکی دانسته‌اند. این‌که کدام ساحل همان ساحل است، هنوز هم بحث محبوب اهالی کورفوست؛ اغلب از ارمونس در ساحل غربی نام می‌برند.  </li>
+<li><strong>رتسینا:</strong> این شراب سفید یونانی عطرش را از صمغ کاج حلب می‌گیرد. در گذشته با این صمغ دهانهٔ کوزه‌ها را می‌بستند. امروز «رتسینا» در اتحادیهٔ اروپا عنوانی سنتی و حمایت‌شده است. <a href="https://en.wikipedia.org/wiki/Retsina">منبع</a>  </li>
+<li><strong>یک جمله برای همراه بردن:</strong> <em>تی اُرا اینه؟</em> (Τι ώρα είναι;) یعنی «ساعت چند است؟» روی ساحل سان استفانوس گاهی یک سنگ جواب می‌دهد.  </li>
+<li><strong>ویدیوی کامل همان روز:</strong> <a href="https://youtu.be/-K7FEzzkzOg">سفر جاده‌ای کورفو: آریلاس و سان استفانوس</a></li>
+</ul>
+</section><section class="page" data-i="11" hidden><h2>فردا</h2>
+<p>نیم ساعتی که گم شده، یادداشتی که پشت دارد، و خانه‌ای تازه در ساحل شرقی: <strong>کورفو · روز ۴ · دوشنبه، ۲۸ سپتامبر ۲۰۲۶ – مسونگی.</strong></p>
+</section><div class="pager"><button type="button" class="pb prev">→ قبلی</button><span class="cnt" data-of="از" data-fa="1" data-n="12"></span><button type="button" class="pb nextb">بعدی ←</button></div></div></div></div>
+<nav class="series nightnav bottom" aria-label="Nächte"><a class="pn" href="korfu-tag-2.html" data-k="prev">‹ Vorige Nacht</a><a class="pn all" href="naechte.html?modus=lesen#tag-3" data-k="all">Alle Nächte</a><a class="pn" href="korfu-tag-10.html" data-k="next">Nächste Nacht ›</a></nav>
+</main>
+<script>
+{
+ const notes={de:'Hörfassung auf Deutsch, 16 Minuten, erzählt mit Mehrans Stimmklon.',en:'English narration, 15 minutes, in Mehran\'s cloned voice.',fa:'روایت فارسی، ۱۸ دقیقه، با صدای شبیه‌سازی‌شدهٔ مهران.'};
+ const media={de:'korfu-tag-3-de.mp3',en:'korfu-tag-3-en.mp3',fa:'korfu-tag-3-fa.mp3'};
+ const show=l=>{
+  for(const d of document.querySelectorAll('.lang'))d.hidden=d.dataset.l!==l;
+  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===l);
+  const a=document.getElementById('aud');if(a&&!a.src.endsWith(media[l])){a.pause();a.src=media[l]}const n=document.getElementById('anote');if(n){n.textContent=notes[l];n.dir=l==='fa'?'rtl':'ltr';}{const K={de:{prev:'‹ Vorige Nacht',all:'Alle Nächte',next:'Nächste Nacht ›'},en:{prev:'‹ Previous night',all:'All nights',next:'Next night ›'},fa:{prev:'شب قبل ›',all:'همهٔ شب‌ها',next:'‹ شب بعد'}}[l];document.querySelectorAll('.nightnav [data-k]').forEach(e=>e.textContent=K[e.dataset.k]);document.querySelectorAll('.nightnav').forEach(e=>e.dir=l==='fa'?'rtl':'ltr');}
+  try{localStorage.setItem('s01e03-lang',l)}catch(e){}
+ };
+ for(const b of document.querySelectorAll('.langs button'))b.addEventListener('click',()=>show(b.dataset.l));
+ let start='de';try{start=localStorage.getItem('s01e03-lang')||(/^fa/.test(navigator.language)?'fa':/^de/.test(navigator.language)?'de':'en')}catch(e){}
+ show(start);
+ {const ol=document.querySelector('.nights'),now=ol&&ol.querySelector('.now');if(now)ol.scrollLeft=now.offsetLeft-ol.offsetLeft-ol.clientWidth/2+now.clientWidth/2;}
+
+ for(const L of document.querySelectorAll('.lang')){
+  const pages=[...L.querySelectorAll('.page')],btns=[...L.querySelectorAll('.toc button')];
+  const prev=L.querySelector('.prev'),next=L.querySelector('.nextb'),cnt=L.querySelector('.cnt'),bar=L.querySelector('.prog span');
+  const fa=cnt.dataset.fa==='1',dig=s=>fa?String(s).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]):s;
+  let cur=0;
+  const go=(i,scroll)=>{
+   if(i<0||i>=pages.length)return;
+   const dir=i<cur;pages[cur].hidden=true;btns[cur].classList.add('read');cur=i;
+   const p=pages[i];p.hidden=false;p.classList.remove('enter','back');void p.offsetWidth;p.classList.add('enter');if(dir)p.classList.add('back');
+   btns.forEach((b,k)=>b.setAttribute('aria-current',k===i));
+   prev.disabled=i===0;next.disabled=i===pages.length-1;
+   cnt.textContent=dig(i+1)+' '+cnt.dataset.of+' '+dig(pages.length);
+   bar.style.width=((i+1)/pages.length*100)+'%';
+   {const ol=btns[i].closest('ol');if(ol)ol.scrollLeft=btns[i].offsetLeft-ol.offsetLeft-ol.clientWidth/2+btns[i].clientWidth/2;}
+   if(scroll){const top=L.querySelector('.leaf').getBoundingClientRect().top+scrollY-90;if(scrollY>top)scrollTo({top,behavior:'smooth'})}
+  };
+  btns.forEach((b,k)=>b.addEventListener('click',()=>go(k,true)));
+  prev.addEventListener('click',()=>go(cur-1,true));next.addEventListener('click',()=>go(cur+1,true));
+  L.addEventListener('keydown',e=>{if(e.target.closest('video,audio'))return;if(e.key==='ArrowRight')go(fa?cur-1:cur+1,true);if(e.key==='ArrowLeft')go(fa?cur+1:cur-1,true)});
+  go(0,false);
+ }
+ for(const b of document.querySelectorAll('.copy')){
+  b.addEventListener('click',async()=>{
+   const t=document.getElementById(b.dataset.c).textContent;
+   try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent='Kopiert';setTimeout(()=>b.textContent=o,1500)}catch(e){b.textContent='Bitte markieren und kopieren'}
+  });
+ }
+}
+</script>
+<script data-goatcounter="https://mehranunterwegs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="besuche.js" defer></script><script src="teilen.js" defer></script></body>
+</html>
