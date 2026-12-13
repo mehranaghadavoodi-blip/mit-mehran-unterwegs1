@@ -30,11 +30,10 @@
     box.className = 'mm-besuche';
     box.hidden = true;
     box.setAttribute('aria-live', 'polite');
-    box.style.cssText = 'text-align:center;margin:18px auto 22px;font-size:14px;letter-spacing:.02em;opacity:.85';
+    box.style.cssText = 'display:table;text-align:center;margin:18px auto 22px;padding:7px 18px;font-size:17px;font-weight:600;letter-spacing:.02em;color:#ffc65c;background:rgba(46,20,12,.85);border:1.5px solid #ffc65c;border-radius:999px;box-shadow:0 0 14px rgba(255,198,92,.35)';
     var ziel = document.querySelector('footer .wrap') || document.querySelector('footer');
     if (ziel) {
-      box.style.margin = '6px 0 0';
-      box.style.width = '100%';
+      box.style.margin = '12px auto 4px';
       ziel.appendChild(box);
     } else {
       document.body.appendChild(box);
