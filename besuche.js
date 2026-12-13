@@ -1,14 +1,14 @@
 /* Sichtbarer Besucherzähler für mehranunterwegs.de (GoatCounter, ohne Cookies).
-   Zeigt die Gesamtbesuche der Seite und auf jeder Nacht die Besuche dieser Seite.
+   Zeigt auf jeder Seite die Gesamtbesuche und (außer auf der Startseite) die Besuche dieser Seite.
    Voraussetzung: In GoatCounter unter Settings ist
    "Allow adding visitor counts on your website" eingeschaltet.
    Ist das aus oder nicht erreichbar, bleibt die Anzeige einfach unsichtbar. */
 (function () {
   var GC = 'https://mehranunterwegs.goatcounter.com/counter/';
   var T = {
-    de: { all: 'Besuche bei Mit Mehran unterwegs', page: 'mal gelesen' },
-    en: { all: 'visits to Mit Mehran unterwegs', page: 'reads' },
-    fa: { all: 'بازدید از سفرهای مهران', page: 'بار خوانده شده' }
+    de: { all: 'Besuche bei Mit Mehran unterwegs', page: 'mal gelesen', seen: 'mal angesehen' },
+    en: { all: 'visits to Mit Mehran unterwegs', page: 'reads', seen: 'views' },
+    fa: { all: 'بازدید از سفرهای مهران', page: 'بار خوانده شده', seen: 'بار دیده شده' }
   };
   function txt() {
     var b = document.querySelector('.langs button[aria-pressed="true"]');
@@ -16,6 +16,7 @@
     return T[l.slice(0, 2)] || T.de;
   }
   var nacht = /korfu-tag-|tag-\d/.test(location.pathname);
+  var start = /\/(index\.html)?$/.test(location.pathname);
 
   function hole(pfad) {
     return fetch(GC + encodeURIComponent(pfad) + '.json')
@@ -42,12 +43,12 @@
     var zahl = {};
     function male() {
       var t = txt(), teile = [];
-      if (zahl.seite) teile.push('📖 ' + zahl.seite + ' ' + t.page);
+      if (zahl.seite) teile.push((nacht ? '📖 ' : '👁 ') + zahl.seite + ' ' + (nacht ? t.page : t.seen));
       if (zahl.gesamt) teile.push('👣 ' + zahl.gesamt + ' ' + t.all);
       if (teile.length) { box.textContent = teile.join(' · '); box.hidden = false; }
     }
     var gesamt = hole('TOTAL').then(function (n) { zahl.gesamt = n; });
-    var seite = nacht ? hole(location.pathname).then(function (n) { zahl.seite = n; }) : Promise.resolve();
+    var seite = !start ? hole(location.pathname).then(function (n) { zahl.seite = n; }) : Promise.resolve();
     Promise.all([gesamt, seite]).then(function () {
       male();
       new MutationObserver(male).observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['lang', 'aria-pressed'] });
