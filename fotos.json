@@ -1,47 +1,191 @@
-[
- {
-  "datei": "mehran-mit-pferd.jpg",
-  "w": 1248,
-  "h": 832,
-  "kat": "Allgemein",
-  "de": "Mehran mit Pferd in der Steppe",
-  "en": "Mehran with a horse on the steppe",
-  "fa": "مهران و اسب در دشت"
+{
+ "kategorien": {
+  "Marokko 2007 · Opferfest": {
+   "de": "Marrakesch, 20. Dezember 2007 · Ich war zum Opferfest bei einer marokkanischen Familie eingeladen. Das Fest heißt arabisch ʿĪd al-Aḍḥā, in Marokko einfach „L’Aïd el-Kbir“, das große Fest, und auf Persisch Eyd-e Ghorban. Es erinnert an Ibrahim (Abraham), der bereit war, seinen Sohn zu opfern, und dem Gott stattdessen einen Widder schickte. Tage vorher stehen die Tiere schon im Haus, mit Henna auf der Stirn. Bei meinen Gastgebern, so erzählten sie mir, gehört für jeden Sohn ein Lamm dazu. Sie hatten zwei Söhne, also waren es zwei Widder. Nach altem Brauch wird das Fleisch geteilt: für die Familie, für Verwandte und Nachbarn und für Bedürftige. Als Erstes kommen Boulfaf auf den Grill, Leberspieße im Netzfett, dazu Minztee und frisches Brot. Eine wahnsinnig spannende Atmosphäre zwischen Andacht, Arbeit und Fest!",
+   "en": "Marrakesh, 20 December 2007 · I was invited to spend the Feast of Sacrifice with a Moroccan family. In Arabic it is ʿĪd al-Aḍḥā, in Morocco simply “L’Aïd el-Kbir”, the great feast, and in Persian Eyd-e Ghorban. It recalls Ibrahim (Abraham), who was ready to sacrifice his son, and to whom God sent a ram instead. Days before, the animals already live in the house, henna on their foreheads. My hosts told me that in their family there is one lamb for every son. They had two sons, so there were two rams. By old custom the meat is shared: for the family, for relatives and neighbours, and for those in need. The first thing on the grill is boulfaf, liver skewers wrapped in caul fat, with mint tea and fresh bread. An incredibly gripping atmosphere between devotion, work and celebration!",
+   "fa": "مراکش، ۲۰ دسامبر ۲۰۰۷ · برای عید قربان مهمان یک خانوادهٔ مراکشی بودم. این عید در عربی «عیدالاضحی» و در مراکش «العید الکبیر» یعنی عید بزرگ نام دارد. یادآور ابراهیم است که آمادهٔ قربانی کردن پسرش بود و خداوند به‌جای او قوچی فرستاد. از چند روز پیش، دام‌ها با حنا بر پیشانی در خانه‌اند. میزبانانم گفتند در خانوادهٔ آن‌ها برای هر پسر یک بره قربانی می‌شود؛ دو پسر داشتند، پس دو قوچ. به رسم کهن گوشت تقسیم می‌شود: برای خانواده، برای خویشان و همسایگان و برای نیازمندان. نخستین غذا «بولفاف» است، سیخ جگر پیچیده در چربی، با چای نعنا و نان تازه. فضایی شگفت‌انگیز میان نیایش، کار و جشن!"
+  }
  },
- {
-  "datei": "miniatur-brot-und-pferd.jpg",
-  "w": 1200,
-  "h": 1600,
-  "kat": "Allgemein",
-  "de": "Miniatur: Der Alte, das Brot und das Pferd",
-  "en": "Miniature: the old man, the bread and the horse",
-  "fa": "مینیاتور: پیرمرد، نان و اسب"
- },
- {
-  "datei": "mehran-nameh.jpg",
-  "w": 893,
-  "h": 1600,
-  "kat": "Allgemein",
-  "de": "Mehran-Nameh – Buchumschlag",
-  "en": "Mehran-Nameh – book cover",
-  "fa": "مهران‌نامه"
- },
- {
-  "datei": "wanderer-am-meer.jpg",
-  "w": 893,
-  "h": 1600,
-  "kat": "Allgemein",
-  "de": "Der Wanderer zwischen Meer und Wüste",
-  "en": "The wanderer between sea and desert",
-  "fa": "رهرو میان دریا و بیابان"
- },
- {
-  "datei": "wanderer-aquarell.jpg",
-  "w": 893,
-  "h": 1600,
-  "kat": "Allgemein",
-  "de": "Der Wanderer – Aquarell",
-  "en": "The wanderer – watercolour",
-  "fa": "رهرو – آبرنگ"
- }
-]
+ "fotos": [
+  {
+   "datei": "mehran-mit-pferd.jpg",
+   "w": 1248,
+   "h": 832,
+   "kat": "Allgemein",
+   "de": "Mehran mit Pferd in der Steppe",
+   "en": "Mehran with a horse on the steppe",
+   "fa": "مهران و اسب در دشت"
+  },
+  {
+   "datei": "miniatur-brot-und-pferd.jpg",
+   "w": 1200,
+   "h": 1600,
+   "kat": "Allgemein",
+   "de": "Miniatur: Der Alte, das Brot und das Pferd",
+   "en": "Miniature: the old man, the bread and the horse",
+   "fa": "مینیاتور: پیرمرد، نان و اسب"
+  },
+  {
+   "datei": "mehran-nameh.jpg",
+   "w": 893,
+   "h": 1600,
+   "kat": "Allgemein",
+   "de": "Mehran-Nameh – Buchumschlag",
+   "en": "Mehran-Nameh – book cover",
+   "fa": "مهران‌نامه"
+  },
+  {
+   "datei": "wanderer-am-meer.jpg",
+   "w": 893,
+   "h": 1600,
+   "kat": "Allgemein",
+   "de": "Der Wanderer zwischen Meer und Wüste",
+   "en": "The wanderer between sea and desert",
+   "fa": "رهرو میان دریا و بیابان"
+  },
+  {
+   "datei": "wanderer-aquarell.jpg",
+   "w": 893,
+   "h": 1600,
+   "kat": "Allgemein",
+   "de": "Der Wanderer – Aquarell",
+   "en": "The wanderer – watercolour",
+   "fa": "رهرو – آبرنگ"
+  },
+  {
+   "datei": "opferfest-zwei-widder.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Die zwei Widder – einer für jeden Sohn der Familie",
+   "en": "The two rams – one for each son of the family",
+   "fa": "دو قوچ – یکی برای هر پسر خانواده"
+  },
+  {
+   "datei": "opferfest-widder-henna.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Mit Henna auf der Stirn geschmückt",
+   "en": "Adorned with henna on its forehead",
+   "fa": "با حنا بر پیشانی آراسته"
+  },
+  {
+   "datei": "opferfest-letzte-pflege.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Am Vorabend: Futter und eine letzte Pflege",
+   "en": "The night before: feed and a last bit of care",
+   "fa": "شب پیش از عید: علوفه و آخرین نوازش"
+  },
+  {
+   "datei": "opferfest-festgewand.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Im weißen Festgewand (Djellaba) am Morgen des Festes",
+   "en": "In a white festive djellaba on the morning of the feast",
+   "fa": "با جلابهٔ سفید در صبح عید"
+  },
+  {
+   "datei": "opferfest-handwerk.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Der Schlachter bei der Arbeit – alles geschieht im Hof des Hauses",
+   "en": "The butcher at work – everything happens in the courtyard",
+   "fa": "قصاب در کار – همه‌چیز در حیاط خانه"
+  },
+  {
+   "datei": "opferfest-boulfaf.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Boulfaf: Leberspieße im Netzfett – das erste Gericht des Festes",
+   "en": "Boulfaf: liver skewers wrapped in caul fat – the first dish of the feast",
+   "fa": "بولفاف: سیخ جگر پیچیده در چربی – نخستین غذای عید"
+  },
+  {
+   "datei": "opferfest-festmahl.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Festmahl mit Fladenbrot, Msemen und Minztee",
+   "en": "Feast with flatbread, msemen and mint tea",
+   "fa": "سفرهٔ عید با نان، مسمن و چای نعنا"
+  },
+  {
+   "datei": "marrakesch-menara-strassenschild.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Straßenschild im Viertel Menara, Marrakesch",
+   "en": "Street sign in the Menara district, Marrakesh",
+   "fa": "تابلوی خیابان در محلهٔ منارهٔ مراکش"
+  },
+  {
+   "datei": "marrakesch-gewuerzladen.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Gewürzladen in der Medina",
+   "en": "Spice shop in the medina",
+   "fa": "دکان ادویه در مدینه"
+  },
+  {
+   "datei": "marrakesch-jemaa-el-fna-zuschauer.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Jemaa el-Fna: Alle drängen sich um einen Erzähler",
+   "en": "Jemaa el-Fna: everyone crowds around a storyteller",
+   "fa": "میدان جامع‌الفنا: همه گرد یک قصه‌گو"
+  },
+  {
+   "datei": "marrakesch-jemaa-el-fna-teestand.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Teestand mit Kupferkessel auf dem Jemaa el-Fna",
+   "en": "Tea stall with a copper urn on Jemaa el-Fna",
+   "fa": "بساط چای با سماور مسی در جامع‌الفنا"
+  },
+  {
+   "datei": "marrakesch-gnawa-musiker.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Musiker im Kapuzenmantel auf dem Platz",
+   "en": "A musician in a hooded cloak on the square",
+   "fa": "نوازنده‌ای با شنل کلاه‌دار در میدان"
+  },
+  {
+   "datei": "marrakesch-chebakia-minztee.jpg",
+   "w": 1600,
+   "h": 1200,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Nachts: Chebakia-Honiggebäck und Gläser mit frischer Minze",
+   "en": "At night: chebakia honey pastries and glasses of fresh mint",
+   "fa": "شب: شیرینی شباکیه و لیوان‌های نعنای تازه"
+  },
+  {
+   "datei": "marokko-brot-khobz.jpg",
+   "w": 1600,
+   "h": 1067,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Khobz – das runde marokkanische Brot (2014)",
+   "en": "Khobz – round Moroccan bread (2014)",
+   "fa": "خبز – نان گرد مراکشی (۲۰۱۴)"
+  },
+  {
+   "datei": "marrakesch-stoerche.jpg",
+   "w": 1600,
+   "h": 1067,
+   "kat": "Marokko 2007 · Opferfest",
+   "de": "Störche auf der alten Lehmmauer, Marrakesch (2014)",
+   "en": "Storks on the old mud wall, Marrakesh (2014)",
+   "fa": "لک‌لک‌ها بر دیوار کاه‌گلی کهن مراکش (۲۰۱۴)"
+  }
+ ]
+}
