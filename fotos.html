@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fotoalbum – Mit Mehran unterwegs | آلبوم عکس سفرهای مهران</title>
-<meta name="description" content="Fotoalbum von Mit Mehran unterwegs: Fotografie und Bildkunst von Mehran – Reisen, Wanderer, persische Miniaturen. Zum Vergrößern antippen.">
+<meta name="description" content="Fotoalbum von Mit Mehran unterwegs: Fotografie von Mehran – Opferfest (Aïd el-Kbir) in Marrakesch 2007, Jemaa el-Fna, Bildkunst und Reisen. Zum Vergrößern antippen.">
 <link rel="canonical" href="https://mehranunterwegs.de/fotos.html">
 <meta property="og:title" content="Fotoalbum – Mit Mehran unterwegs"><meta property="og:description" content="Fotografie und Bildkunst von Mehran."><meta property="og:image" content="https://mehranunterwegs.de/fotos/gross/mehran-nameh.jpg"><meta property="og:type" content="website">
 <link rel="icon" href="favicon.png"><link rel="stylesheet" href="fonts/fonts.css">
@@ -14,7 +14,7 @@ h1{color:var(--gold);font-size:2.1em;margin:.3em 0 0;letter-spacing:.02em}.sub{o
 .langs button,.kats button{font:inherit;font-size:15px;background:transparent;color:var(--creme);border:1px solid rgba(255,198,92,.5);border-radius:999px;padding:4px 12px;margin:2px;cursor:pointer}
 .langs button[aria-pressed="true"],.kats button[aria-pressed="true"]{background:var(--gold);color:var(--esp)}
 .kats{margin:0 0 16px}
-.grid{columns:3 260px;column-gap:14px}
+.cols{columns:3 260px;column-gap:14px}.kt{color:var(--gold);font-size:1.5em;margin:26px 0 8px;border-bottom:1px solid rgba(255,198,92,.35);padding-bottom:4px}.info{background:rgba(255,198,92,.08);border:1px solid rgba(255,198,92,.35);border-radius:14px;padding:10px 16px;margin:0 0 16px}.info summary{cursor:pointer;color:var(--gold);font-weight:600}.info p{margin:.6em 0 .2em}
 .grid a{display:block;break-inside:avoid;margin:0 0 14px;border-radius:14px;overflow:hidden;position:relative;border:1px solid rgba(255,198,92,.35);box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .25s,box-shadow .25s}
 .grid a:hover,.grid a:focus{transform:translateY(-3px);box-shadow:0 10px 28px rgba(200,85,61,.45)}
 .grid img{display:block;width:100%;height:auto}
@@ -32,20 +32,22 @@ footer{text-align:center;padding:26px 0 30px;font-size:15px;opacity:.9}
 <footer><div class="wrap">© Mehran · Mit Mehran unterwegs · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div></footer>
 <script type="module">
 import PhotoSwipeLightbox from 'https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe-lightbox.esm.min.js';
-const T={de:{ti:'Fotoalbum',su:'Bilder von unterwegs – zum Vergrößern antippen, zum Blättern wischen.',alle:'Alle',zur:'← Startseite',kat:{Allgemein:'Allgemein'}},
-en:{ti:'Photo album',su:'Pictures from the road – tap to enlarge, swipe to browse.',alle:'All',zur:'← Home',kat:{Allgemein:'General'}},
-fa:{ti:'آلبوم عکس',su:'تصویرهایی از سفر – برای بزرگ‌نمایی لمس کنید.',alle:'همه',zur:'→ صفحهٔ اصلی',kat:{Allgemein:'عمومی'}}};
-let F=[],L='de',K='';
+const T={de:{ti:'Fotoalbum',su:'Bilder von unterwegs – zum Vergrößern antippen, zum Blättern wischen.',alle:'Alle',zur:'← Startseite',kat:{Allgemein:'Allgemein','Marokko 2007 · Opferfest':'Marokko 2007 · Opferfest'},mehr:'Über dieses Fest'},
+en:{ti:'Photo album',su:'Pictures from the road – tap to enlarge, swipe to browse.',alle:'All',zur:'← Home',kat:{Allgemein:'General','Marokko 2007 · Opferfest':'Morocco 2007 · Feast of Sacrifice'},mehr:'About this feast'},
+fa:{ti:'آلبوم عکس',su:'تصویرهایی از سفر – برای بزرگ‌نمایی لمس کنید.',alle:'همه',zur:'→ صفحهٔ اصلی',kat:{Allgemein:'عمومی','Marokko 2007 · Opferfest':'مراکش ۲۰۰۷ · عید قربان'},mehr:'دربارهٔ این عید'}};
+let F=[],I={},L='de',K='';
 const $=id=>document.getElementById(id);
 function male(){const t=T[L];document.documentElement.lang=L;document.documentElement.dir=L==='fa'?'rtl':'ltr';
  $('ti').textContent=t.ti;$('su').textContent=t.su;$('zur').textContent=t.zur;
  const kats=[...new Set(F.map(f=>f.kat))];
  $('kats').innerHTML=kats.length>1?['',...kats].map(k=>`<button data-k="${k}" aria-pressed="${k===K}">${k?(t.kat[k]||k):t.alle}</button>`).join(''):'';
- $('grid').innerHTML=F.filter(f=>!K||f.kat===K).map(f=>`<a href="fotos/gross/${f.datei}" data-pswp-width="${f.w}" data-pswp-height="${f.h}" target="_blank"><img src="fotos/klein/${f.datei}" alt="${f[L]||f.de}" loading="lazy" width="600" height="${Math.round(600*f.h/f.w)}"><span>${f[L]||f.de}</span></a>`).join('');}
+ const bild=f=>`<a href="fotos/gross/${f.datei}" data-pswp-width="${f.w}" data-pswp-height="${f.h}" target="_blank"><img src="fotos/klein/${f.datei}" alt="${f[L]||f.de}" loading="lazy" width="600" height="${Math.round(600*f.h/f.w)}"><span>${f[L]||f.de}</span></a>`;
+ $('grid').innerHTML=kats.filter(k=>!K||k===K).map(k=>{const i=I[k]&&(I[k][L]||I[k].de);
+  return `<h2 class="kt">${t.kat[k]||k}</h2>`+(i?`<details class="info" ${K?'open':''}><summary>${t.mehr}</summary><p>${i}</p></details>`:'')+`<div class="cols">${F.filter(f=>f.kat===k).map(bild).join('')}</div>`}).join('');}
 document.querySelector('.langs').onclick=e=>{const b=e.target.closest('button');if(!b)return;L=b.dataset.l;document.querySelectorAll('.langs button').forEach(x=>x.setAttribute('aria-pressed',x===b));male()};
 $('kats').onclick=e=>{const b=e.target.closest('button');if(!b)return;K=b.dataset.k;male()};
-fetch('fotos.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{F=d;male()});
-const lb=new PhotoSwipeLightbox({gallery:'#grid',children:'a',pswpModule:()=>import('https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.esm.min.js')});
+fetch('fotos.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{if(Array.isArray(d))F=d;else{F=d.fotos;I=d.kategorien||{}}male()});
+const lb=new PhotoSwipeLightbox({gallery:'#grid',children:'.cols a',pswpModule:()=>import('https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.esm.min.js')});
 lb.on('uiRegister',()=>{lb.pswp.ui.registerElement({name:'caption',order:9,isButton:false,appendTo:'root',onInit:(el,p)=>{el.style.cssText='position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#fff3dc;font:18px Georgia,serif;text-shadow:0 1px 4px #000;padding:0 12px';p.on('change',()=>{el.textContent=p.currSlide.data.element?.querySelector('img')?.alt||''})}})});
 lb.init();
 </script>
