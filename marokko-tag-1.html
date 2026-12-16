@@ -35,6 +35,11 @@ blockquote{margin:1.6em 0;padding:18px 22px;background:light-dark(#f1e0c4,#3a241
 .facts{margin:2.4em 0;padding:clamp(18px,3vw,28px);border-radius:8px;background:#4a1c10;color:#fbeedb;border:1px solid var(--saffron)}
 .facts h2{margin-top:0;color:var(--gold2)}.facts h2::before{content:""}.facts strong{color:var(--gold2)}.facts li{margin:.4em 0}
 .soon{font-size:15px;color:var(--mute);border-top:1px solid var(--rule);padding-top:14px;margin-top:2em}
+.langs{max-width:760px;margin:10px auto 0;padding:0 max(5vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.langs button{font:600 15px Spectral,serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--saffron);background:transparent;color:var(--ink);cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--terra);color:#fbeedb}
+.langs button:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+[lang=fa]{font-family:Vazirmatn,sans-serif;line-height:2}[lang=fa] .etitle,[lang=fa] h2{font-family:Vazirmatn,sans-serif;font-weight:700}[lang=fa] .facts{text-align:right}
 @media(max-width:600px){body{font-size:17px}}
 </style>
 </head>
@@ -59,7 +64,8 @@ blockquote{margin:1.6em 0;padding:18px 22px;background:light-dark(#f1e0c4,#3a241
 </svg>
 <p class="kicker">Marokko · Tag 1 · Mittwoch, 17. Dezember 2025</p>
 </div></header>
-<nav class="top"><a href="naechte.html?modus=lesen#naechte">Alle Nächte</a><a href="index.html">Startseite</a></nav>
+<nav class="top"><a href="naechte.html?modus=lesen#naechte" data-k="all">Alle Nächte</a><a href="index.html" data-k="home">Startseite</a></nav>
+<div class="langs" role="group" aria-label="Sprache"><button data-l="de" aria-pressed="true">Deutsch</button><button data-l="en" aria-pressed="false">English</button><button data-l="fa" aria-pressed="false">فارسی</button></div>
 <main><div class="lang" data-l="de" lang="de">
 <h1 class="etitle">Suppe für einen Euro und Schnee in Afrika</h1>
 <p class="spruch">„Wer nach Afrika fliegt, um dem Winter zu entkommen, sollte vorher den Winter fragen, ob er nicht mitkommen will.“</p>
@@ -96,8 +102,88 @@ blockquote{margin:1.6em 0;padding:18px 22px;background:light-dark(#f1e0c4,#3a241
 <li><strong>Harira:</strong> marokkanische Suppe aus Linsen, Kichererbsen und Tomaten.</li>
 <li><strong>Hoher Atlas:</strong> Gebirge südlich von Marrakesch, im Winter oft mit Schnee bedeckt.</li>
 </ul></section>
-<p class="soon">Die Hörfassung, die englische und die persische Fassung und der Videocast folgen bald.</p>
+<p class="soon">Die Hörfassung und der Videocast folgen bald.</p>
+</div>
+<div class="lang" data-l="en" lang="en" hidden>
+<h1 class="etitle">Soup for One Euro and Snow in Africa</h1>
+<p class="spruch">“Anyone who flies to Africa to escape winter should first ask winter whether it would like to come along.”</p>
+<h2>Half Past Four in Cologne</h2>
+<p>It is half past four. In Cologne it is so dark that even the Christmas lights in the windows blink sleepily. I shower, eat breakfast and pack my backpack for the third time, although it was ready long ago. It is like praying, only with socks.</p>
+<p>Andrea is asleep. Andrea is still asleep. At some point she wakes up, perfectly calm, as if the world had been waiting for her. That is how it is with Andrea: she waits until the very last minute, and the last minute really does wait for her. It is the same every time, and every time I ask myself: will we make it?</p>
+<p>We make it. We take the tram to the station, and at six o’clock we are standing there, proud, as if we had slain a dragon. All we did was catch a tram.</p>
+<h2>The Trial at the Counter</h2>
+<p>The first train takes us to Belgium, to Brussels-Charleroi Airport. There the next trial awaits. Its name is not Sphinx. Its name is Luggage.</p>
+<p>You stand in the queue and try to make your backpack look smaller than it is. You pull in your stomach, as if that would help. Behind the counter sits someone who can weigh your soul with a single glance. Will he complain? Will he want extra money?</p>
+<p>That is when I think of Molla Nasreddin. Once he rode through town sitting backwards on his donkey. People laughed and asked him why. He said: “I am not sitting the wrong way round. The donkey is walking in the wrong direction.” That is exactly how I think at the counter: my backpack is not too big, the measuring frame is just too small.</p>
+<p>We get through without paying a single cent extra. Sometimes our greatest fear is only a shadow we cast ourselves.</p>
+<h2>Snow in Africa</h2>
+<p>Above the clouds everything is white and silent. Then the earth below turns brown and wide, and suddenly we see it: snow on the Atlas. White peaks in the middle of Africa. Andrea and I are as happy as children, as if someone had dusted icing sugar on a cake that was meant to bake in the sun.</p>
+<p>We land at Menara Airport in Marrakesh. I step out and wait for the warmth, for that air that hugs you like an aunt who hasn’t seen you in years. The aunt does not come. It is cold.</p>
+<p>As a boy from Abadan, I feel a very quiet, slightly embarrassed feeling. Back home the summers are so hot that the hens supposedly lay boiled eggs. And now here I stand in Africa, pulling my jacket tighter. Better not tell anyone. (Well, now I have.)</p>
+<p>At the airport we hear, in a single breath, “No photos here!” and “Take as many photos as you like!” Welcome to Morocco, where both can be true at the same time.</p>
+<p>The bus into town costs three euros per person. Andrea looks out of the window, and I think out loud about dinner: “I’m looking forward to my aubergines and my fish.” A man travels halfway around the world and thinks about aubergines. That’s me.</p>
+<h2>The Square of Storytellers</h2>
+<p>Our hotel is called Hotel Central, and it sits right on the most famous square in Africa, Djemaa el-Fna. A few words of knowledge: this square is almost a thousand years old. Here storytellers sat in circles, called halqa, and told their tales long before there was television. That is why in 2001 UNESCO named the square the first Masterpiece of the Oral Heritage of Humanity. So I am a storyteller standing on the square of storytellers. It feels like a fisherman seeing the sea for the first time.</p>
+<p>In the evening the square transforms. Lanterns, smoke, voices, juice stalls with pyramids of oranges. One man calls “Salam alaikum!”, another “Alhamdulillah!”, and they all mean you.</p>
+<p>We sit down at a stall and get harira, the Moroccan soup of lentils, chickpeas and tomatoes, for one euro. I hold the hot bowl in both hands, and at last it is here, the hug I was waiting for at the airport. It does not come from the sky. It comes from a soup pot.</p>
+<p>Afterwards we drink ginger tea. When we pay, I hear myself say: “This shouldn’t cost more than five euros.” The seller smiles, as if he had heard that sentence a thousand times, in a thousand languages.</p>
+<blockquote><p class="fa" lang="fa" dir="rtl">بشنو این نی چون شکایت می‌کند</p><p>Molana Rumi begins his great book with the reed flute, the ney. It laments because it was cut from its reed bed, and its lament becomes music. Perhaps that is exactly what travelling is: at half past four you are cut from your bed, and suddenly everything sounds different.</p></blockquote>
+<h2>Drums in the Night</h2>
+<p>Late at night we hear drums. In the middle of the square a crowd gathers around a glowing light. Strings ring out, hands clap, someone sings, and the crowd sings back. We push our way in, right up close to the light.</p>
+<p>Then a voice behind us calls out, loud and firm: “Ya Madame!”</p>
+<p>Andrea turns around.</p>
+<p class="tbc">To be continued …</p>
+<section class="facts"><h2>A Little Knowledge for the Day</h2><ul><li><strong>Djemaa el-Fna:</strong> the main square of Marrakesh, almost a thousand years old, named by UNESCO in 2001 a Masterpiece of the Oral Heritage of Humanity.</li><li><strong>Halqa:</strong> the circle of listeners around a storyteller, musician or performer.</li><li><strong>Harira:</strong> Moroccan soup of lentils, chickpeas and tomatoes.</li><li><strong>High Atlas:</strong> the mountain range south of Marrakesh, often covered in snow in winter.</li></ul></section>
+<p class="soon">The audio version and the videocast are coming soon.</p>
+</div>
+<div class="lang" data-l="fa" lang="fa" dir="rtl" hidden>
+<h1 class="etitle">سوپ یک‌یورویی و برف در آفریقا</h1>
+<p class="spruch">«کسی که برای فرار از زمستان به آفریقا پرواز می‌کند، بهتر است اول از خودِ زمستان بپرسد: تو هم می‌آیی؟»</p>
+<h2>ساعت چهار و نیمِ کلن</h2>
+<p>ساعت چهار و نیم صبح است. در کلن آن‌قدر تاریک است که حتی چراغ‌های کریسمسِ پشت پنجره‌ها هم خواب‌آلود چشمک می‌زنند. دوش می‌گیرم، صبحانه می‌خورم و برای بار سوم کوله‌ام را می‌بندم، با اینکه خیلی وقت است آماده است. مثل نماز است، فقط با جوراب.</p>
+<p>آندره‌آ خواب است. آندره‌آ هنوز خواب است. بالاخره بیدار می‌شود، آرامِ آرام، انگار دنیا منتظرش مانده. آندره‌آ همین است: تا دقیقهٔ آخر صبر می‌کند، و دقیقهٔ آخر هم واقعاً منتظرش می‌ماند. هر بار همین است، و هر بار از خودم می‌پرسم: می‌رسیم؟</p>
+<p>می‌رسیم. با تراموا به ایستگاه می‌رویم و ساعت شش آنجا ایستاده‌ایم، با غرور، انگار اژدهایی را کشته‌ایم. در حالی که فقط به یک تراموا رسیده‌ایم.</p>
+<h2>آزمونِ پشت باجه</h2>
+<p>با اولین قطار به بلژیک می‌رویم، به فرودگاه بروکسل-شارلروا. آنجا آزمون بعدی منتظرمان است. اسمش ابوالهول نیست، اسمش بار است.</p>
+<p>در صف ایستاده‌ای و سعی می‌کنی کوله‌ات را کوچک‌تر از آنچه هست نشان بدهی. شکمت را تو می‌دهی، انگار فایده‌ای دارد. پشت باجه کسی نشسته که با یک نگاه وزن روحت را تخمین می‌زند. غر می‌زند؟ پول اضافه می‌خواهد؟</p>
+<p>اینجاست که یاد ملانصرالدین می‌افتم. یک بار وارونه سوار خرش شد و از شهر گذشت. مردم خندیدند و پرسیدند چرا. گفت: «من وارونه ننشسته‌ام، خر دارد برعکس می‌رود.» من هم پشت باجه درست همین فکر را می‌کنم: کولهٔ من بزرگ نیست، قاب اندازه‌گیری کوچک است.</p>
+<p>بدون یک سنت اضافه رد می‌شویم. گاهی بزرگ‌ترین ترس فقط سایه‌ای است که خودمان می‌اندازیم.</p>
+<h2>برف در آفریقا</h2>
+<p>بالای ابرها همه‌چیز سفید و ساکت است. بعد زمین زیر پایمان قهوه‌ای و پهناور می‌شود، و ناگهان می‌بینیمش: برف روی اطلس. قله‌های سفید وسط آفریقا. من و آندره‌آ مثل بچه‌ها ذوق می‌کنیم، انگار کسی روی کیکی که قرار بود زیر آفتاب بپزد، پودر قند پاشیده باشد.</p>
+<p>در فرودگاه منارهٔ مراکش فرود می‌آییم. پیاده می‌شوم و منتظر گرما می‌مانم، منتظر هوایی که بغلت کند مثل خاله‌ای که سال‌ها ندیده‌ات. خاله نمی‌آید. هوا سرد است.</p>
+<p>به‌عنوان پسری از آبادان، حسی آرام و کمی شرمنده دارم. پیش ما تابستان آن‌قدر داغ است که می‌گویند مرغ‌ها تخم‌مرغ آب‌پز می‌گذارند. و حالا وسط آفریقا ایستاده‌ام و کاپشنم را محکم‌تر می‌بندم. بهتر است به کسی نگویم. (خب، حالا که گفتم.)</p>
+<p>در فرودگاه در یک نفس هم می‌شنویم «اینجا عکس نگیر!» و هم «هرچقدر دلت می‌خواهد عکس بگیر!». به مراکش خوش آمدید، جایی که هر دو می‌توانند هم‌زمان درست باشند.</p>
+<p>اتوبوس تا شهر نفری سه یورو است. آندره‌آ از پنجره بیرون را نگاه می‌کند و من بلند بلند به شام فکر می‌کنم: «دلم برای بادمجان و ماهی‌ام لک زده.» مردی نصف دنیا را سفر می‌کند و به بادمجان فکر می‌کند. من این‌طوری‌ام.</p>
+<h2>میدانِ قصه‌گوها</h2>
+<p>هتلمان اسمش هتل سنترال است و درست کنار مشهورترین میدان آفریقاست: جامع‌الفنا. چند کلمه برای دانستن: این میدان نزدیک به هزار سال قدمت دارد. اینجا قصه‌گوها در حلقه‌هایی که «حلقه» می‌نامندشان، قصه‌هایشان را می‌گفتند، خیلی پیش از آنکه تلویزیونی در کار باشد. به همین دلیل یونسکو در سال ۲۰۰۱ این میدان را نخستین شاهکار میراث شفاهی بشر نامید. پس من قصه‌گویی هستم که در میدان قصه‌گوها ایستاده. حس ماهیگیری را دارم که برای اولین بار دریا را می‌بیند.</p>
+<p>شب، میدان دگرگون می‌شود. فانوس‌ها، دود، صداها، دکه‌های آب‌میوه با هرم‌هایی از پرتقال. مردی فریاد می‌زند «سلام علیکم!»، دیگری «الحمدلله!»، و منظور همه‌شان تویی.</p>
+<p>پشت یک دکه می‌نشینیم و حریره می‌گیریم، سوپ مراکشی از عدس و نخود و گوجه، به قیمت یک یورو. کاسهٔ داغ را با هر دو دست می‌گیرم، و بالاخره آمد، همان آغوشی که در فرودگاه منتظرش بودم. از آسمان نیامد، از دیگ سوپ آمد.</p>
+<p>بعدش چای زنجبیل می‌نوشیم. موقع حساب کردن می‌شنوم که می‌گویم: «نباید بیشتر از پنج یورو بشود.» فروشنده لبخند می‌زند، انگار این جمله را هزار بار شنیده، به هزار زبان.</p>
+<blockquote><p class="fa" lang="fa" dir="rtl">بشنو این نی چون شکایت می‌کند</p><p>مولانا کتاب بزرگش را با نی آغاز می‌کند. نی می‌نالد چون از نیستان بریده‌اندش، و از ناله‌اش موسیقی می‌شود. شاید سفر هم همین است: ساعت چهار و نیم صبح از تختت می‌برندت، و ناگهان همه‌چیز صدای دیگری دارد.</p></blockquote>
+<h2>طبل‌ها در شب</h2>
+<p>دیروقت شب صدای طبل می‌شنویم. وسط میدان جمعیتی دور نوری سوزان حلقه زده‌اند. سیم‌ها می‌نوازند، دست‌ها می‌زنند، کسی می‌خواند و جمعیت جوابش را می‌دهد. خودمان را جلو می‌کشیم، تا نزدیکِ نور.</p>
+<p>آن‌وقت صدایی پشت سرمان بلند و محکم فریاد می‌زند: «یا مادام!»</p>
+<p>آندره‌آ برمی‌گردد.</p>
+<p class="tbc">ادامه دارد …</p>
+<section class="facts"><h2>دانستنی‌های کوچکِ امروز</h2><ul><li><strong>جامع‌الفنا:</strong> میدان اصلی مراکش با نزدیک به هزار سال قدمت؛ یونسکو در سال ۲۰۰۱ آن را شاهکار میراث شفاهی بشر نامید.</li><li><strong>حلقه:</strong> دایرهٔ شنوندگان دور یک قصه‌گو، نوازنده یا معرکه‌گیر.</li><li><strong>حریره:</strong> سوپ مراکشی از عدس، نخود و گوجه.</li><li><strong>اطلس بلند:</strong> رشته‌کوهی در جنوب مراکش که زمستان‌ها اغلب پوشیده از برف است.</li></ul></section>
+<p class="soon">نسخهٔ صوتی و ویدیوکست به‌زودی منتشر می‌شوند.</p>
 </div></main>
+<script>
+{
+ const K={de:['Marokko · Tag 1 · Mittwoch, 17. Dezember 2025','Alle Nächte','Startseite'],en:['Morocco · Day 1 · Wednesday, 17 December 2025','All Nights','Home'],fa:['مراکش · روز اول · چهارشنبه، ۲۶ آذر ۱۴۰۴','همهٔ شب‌ها','صفحهٔ اصلی']};
+ const show=l=>{
+  for(const d of document.querySelectorAll('main .lang'))d.hidden=d.dataset.l!==l;
+  for(const b of document.querySelectorAll('.langs button'))b.setAttribute('aria-pressed',b.dataset.l===l);
+  const k=document.querySelector('.kicker');k.textContent=K[l][0];k.dir=l==='fa'?'rtl':'ltr';
+  document.querySelector('[data-k=all]').textContent=K[l][1];document.querySelector('[data-k=home]').textContent=K[l][2];
+  document.documentElement.lang=l;
+  try{localStorage.setItem('marokko1-lang',l)}catch(e){}
+ };
+ for(const b of document.querySelectorAll('.langs button'))b.addEventListener('click',()=>show(b.dataset.l));
+ let s='de';try{s=new URLSearchParams(location.search).get('lang')||localStorage.getItem('marokko1-lang')||(/^fa/.test(navigator.language)?'fa':/^de/.test(navigator.language)?'de':'en')}catch(e){}
+ show(K[s]?s:'de');
+}
+</script>
 <script data-goatcounter="https://mehranunterwegs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="besuche.js" defer></script><script src="teilen.js" defer></script>
 <script src="navi.js" defer></script>
 </body>
