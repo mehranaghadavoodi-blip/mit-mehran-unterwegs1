@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mit Mehran unterwegs – Reiseblog, Reisevideos &amp; Fotos aus aller Welt | سفرهای مهران</title>
+<title>Mit Mehran unterwegs – Reiseblog, Reisevideos &amp; Fotos</title>
 <meta name="description" content="Mit Mehran unterwegs: Reisevideos, Reiseberichte und Fotos aus Korfu, Marokko, Sri Lanka, Bali, Vietnam, Ägypten und vielen weiteren Ländern – Geschichten ohne Hektik, direkt von unterwegs.">
 <meta name="theme-color" content="#3a1a10"><meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://mehranunterwegs.de/"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png">
@@ -258,7 +258,7 @@ rd('cf',u=>{document.getElementById('cal').src=u});
 // ---- Sprachen ----
 const UI={
 tag:'Reisen, Videos & Geschichten von unterwegs|Travel stories, videos & photos from around the world',
-reisen:'Reisen|Journeys|سفرها|الرحلات|Ταξίδια|Viajes|Perjalanan|Hành trình',blogs:'Blogs|Blogs|وبلاگ‌ها|المدونات|Blogs|Blogs|Blog|Blog',video:'Video Blog|Video Blog|ویدیو بلاگ|مدونة الفيديو|Βίντεο Blog|Videoblog|Blog Video|Video Blog',fotos:'Fotos|Photos|عکس‌ها|الصور|Φωτογραφίες|Fotos|Foto|Ảnh',akt:'Aktivitäten|Activities|فعالیت‌ها|الأنشطة|Δραστηριότητες|Actividades|Aktivitas|Hoạt động',
+reisen:'Reisen|Trips|سفرها|الرحلات|Ταξίδια|Viajes|Perjalanan|Hành trình',blogs:'Blogs|Blogs|وبلاگ‌ها|المدونات|Blogs|Blogs|Blog|Blog',video:'Video Blog|Video Blog|ویدیو بلاگ|مدونة الفيديو|Βίντεο Blog|Videoblog|Blog Video|Video Blog',fotos:'Fotos|Photos|عکس‌ها|الصور|Φωτογραφίες|Fotos|Foto|Ảnh',akt:'Aktivitäten|Activities|فعالیت‌ها|الأنشطة|Δραστηριότητες|Actividades|Aktivitas|Hoạt động',
 back:'← Start|← Home|← خانه|← الرئيسية|← Αρχική|← Inicio|← Beranda|← Trang chủ',
 hint1:'Globus drehen · Foto antippen|Drag the globe · tap the photo|کره را بچرخانید · روی عکس بزنید|دوّر الكرة · اضغط على الصورة|Γυρίστε τη σφαίρα · πατήστε τη φωτογραφία|Gira el globo · toca la foto|Putar globe · ketuk foto|Xoay quả địa cầu · chạm vào ảnh',
 hint2:'Neueste zuerst · Kugel antippen = vergrößern · Pin = Ort/Video|Newest first · tap a globe to enlarge · pin = place/video|جدیدترین اول · روی کره بزنید · پین = مکان/ویدیو|الأحدث أولاً · اضغط على الكرة لتكبيرها · الدبوس = المكان/الفيديو|Νεότερα πρώτα · πατήστε τη σφαίρα · καρφίτσα = τόπος/βίντεο|Lo nuevo primero · toca el globo · pin = lugar/vídeo|Terbaru dulu · ketuk globe · pin = tempat/video|Mới nhất trước · chạm quả cầu · ghim = địa điểm/video',
@@ -289,7 +289,7 @@ function buildList(){L.innerHTML='';
  [...T].sort((a,b)=>mx(b)-mx(a)).forEach(k=>{
  const nm=(k.nm||'').split('|'),title=nm[LANGS.indexOf(lang)]||nm[1]||nm[0],c=document.createElement('article');c.className='card';
  const tr=[...k.trips].sort((a,b)=>tk(b)-tk(a)),first=tr.find(x=>!x.plan)||tr[0],fu=first?(first.u||yq(first.t)):yq(nm[0]);
- const pl=tr.map(x=>`<li><span class="dt">${x.d||t('dsoon')}${x.plan?' · '+t('lp'):''}</span> <a target="_blank" rel="noopener" href="${x.u||yq(x.t)}">${x.t}</a>${x.n?` <span class="dt">· ${x.n} Videos</span>`:''}</li>`).join('');
+ const pl=tr.map(x=>`<li><span class="dt">${x.d||''}${x.plan?(x.d?' · ':'')+t('lp'):''}</span> <a target="_blank" rel="noopener" href="${x.u||yq(x.t)}">${x.t}</a>${x.n?` <span class="dt">· ${x.n} Videos</span>`:''}</li>`).join('');
  const pls=k.p.length?k.p.map(q=>({n:q[0],la:q[1],lo:q[2],u:q[3]||''})):[{n:title,la:k.c[0],lo:k.c[1],u:''}];
  const link=q=>q.u||(k.p.length?mapU(q.n,nm[0]):fu);
  const chips=k.p.length?pls.map(q=>`<a target="_blank" rel="noopener" href="${link(q)}">${pinI(q.u?'#f2b84b':k.plan?'#a7b45a':'#e8723a')}${q.n}</a>`).join(''):'';
