@@ -3,6 +3,7 @@
    Neue Nacht? Einfach unten in SERIE an der richtigen Stelle eintragen. */
 (function () {
   var SERIE = [
+    'aegypten-tag-1.html',
     'marokko-tag-1.html',
     'korfu-tag-2.html',
     'korfu-tag-3.html',
